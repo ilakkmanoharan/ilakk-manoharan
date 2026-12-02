@@ -24,7 +24,7 @@ export default function LemmaPilotPage() {
         <article className="rounded-xl border p-6">
           <h2 className="text-xl font-semibold">How proof search works</h2>
           <p className="mt-3 text-muted-foreground">
-            The prototype tries ranked symbolic moves against fixed Lean statements. It saves each candidate and compiler response. A learned move ranker is planned, with Lean retaining final proof verification.
+            The prototype tries ranked symbolic moves against fixed Lean statements. It saves each candidate and compiler response. A plug-in model scorer can rank those moves using feedback from prior attempts. Lean runs the final proof check.
           </p>
         </article>
         <article className="rounded-xl border p-6">
@@ -35,7 +35,7 @@ export default function LemmaPilotPage() {
         </article>
       </section>
       {[
-        { title: "Current work", entries: problems.slice(0, 2) },
+        { title: "Verified benchmarks", entries: problems.slice(0, 2) },
         { title: "Upcoming", entries: problems.slice(2) },
       ].map(({ title, entries }) => (
         <section className="mt-10" key={title}>

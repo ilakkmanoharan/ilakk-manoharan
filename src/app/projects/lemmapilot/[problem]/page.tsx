@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { base, problems, repo } from "../problems";
+import { base, problems } from "../problems";
 
 type Props = { params: Promise<{ problem: string }> };
 
@@ -47,7 +47,7 @@ export default async function ProblemPage({ params }: Props) {
       </dl>
       <div className="mt-6 flex flex-wrap gap-5 text-sm underline">
         <a href={entry.source}>Problem source</a>
-        <a href={repo + "/tree/main/activity"}>LemmaPilot activity archive</a>
+        <a href={entry.evidence}>Proofs and activity for this problem</a>
       </div>
     </main>
   );

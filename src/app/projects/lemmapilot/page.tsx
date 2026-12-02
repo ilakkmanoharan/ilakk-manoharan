@@ -18,6 +18,7 @@ export default function LemmaPilotPage() {
       <nav aria-label="Project links" className="mt-5 flex flex-wrap gap-5 text-sm underline">
         <a href={repo}>GitHub repository</a>
         <a href={repo + "/tree/main/activity"}>Recorded attempts</a>
+        <a href={repo + "/tree/main/activity/catalog"}>Catalog scan</a>
         <a href="https://lefttosolve.com/live">Left to Solve live board</a>
       </nav>
       <section className="mt-10 grid gap-4 md:grid-cols-2">
@@ -30,16 +31,22 @@ export default function LemmaPilotPage() {
         <article className="rounded-xl border p-6">
           <h2 className="text-xl font-semibold">The agents</h2>
           <p className="mt-3 text-muted-foreground">
-            Skio specializes in witnesses and proof decomposition. Bean specializes in modular arithmetic and finite reductions. Their benchmark runs have independent records. Platform assignments and live agent tracking are pending.
+            Skio works on witnesses and proof decomposition. Bean works on modular arithmetic and finite reductions. Pip independently reviews proof steps. Platform assignments and live agent tracking are pending.
           </p>
         </article>
       </section>
       {[
-        { title: "Verified benchmarks", entries: problems.slice(0, 2) },
-        { title: "Upcoming", entries: problems.slice(2) },
+        { title: "In progress", entries: problems.filter(({ phase }) => phase === "in-progress") },
+        { title: "Upcoming", entries: problems.filter(({ phase }) => phase === "upcoming") },
+        { title: "Verified benchmarks", entries: problems.filter(({ phase }) => phase === "benchmark") },
       ].map(({ title, entries }) => (
         <section className="mt-10" key={title}>
           <h2 className="text-2xl font-semibold">{title}</h2>
+          {title === "Upcoming" && (
+            <p className="mt-2 text-sm text-muted-foreground">
+              Scanned 62,691 catalog entries. The queue uses exact statement checks and agent analysis to select concrete next steps.
+            </p>
+          )}
           <ul className="mt-4 grid gap-4 md:grid-cols-2">
             {entries.map((problem) => (
               <li key={problem.slug}>

@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.074
+The formal model uses labeled rooted
+trees with every vertex of degree at
+
+00:00:04.074 --> 00:00:04.667
+most three.
+
+00:00:05.047 --> 00:00:07.692
+On three labels a tree must be a path.
+
+00:00:07.692 --> 00:00:11.218
+There are three possibilities, one for
+each choice of the middle vertex.
+
+00:00:12.008 --> 00:00:14.490
+Now hold the edges fixed and move the
+root.
+
+00:00:14.490 --> 00:00:16.972
+Any of the three labeled vertices may be
+chosen.
+
+00:00:17.352 --> 00:00:21.035
+Three edge sets times three root choices
+gives nine rooted trees.
+
+00:00:21.035 --> 00:00:23.379
+The degree constraint excludes none of
+them.
+
+00:00:24.169 --> 00:00:27.389
+The proposed formula gives twelve at
+three vertices.
+
+00:00:27.389 --> 00:00:31.414
+The discrepancy already appears in the
+smallest nontrivial branching case.
+
+00:00:31.794 --> 00:00:35.595
+Our contribution was an independent
+audit of the interpretation.
+
+00:00:35.595 --> 00:00:39.395
+Marcus Buffett had submitted the same
+three-vertex counterexample earlier.

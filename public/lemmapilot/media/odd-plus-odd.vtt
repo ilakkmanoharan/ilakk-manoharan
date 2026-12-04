@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:01.893
+Seven and five are both odd.
+
+00:00:01.893 --> 00:00:05.796
+Pair their dots within each group, and
+each group has one dot left over.
+
+00:00:06.176 --> 00:00:08.495
+The first group has three complete
+pairs.
+
+00:00:08.495 --> 00:00:10.483
+The second has two complete pairs.
+
+00:00:11.273 --> 00:00:15.409
+Once the two leftover dots are put
+together, they form the sixth pair.
+
+00:00:15.409 --> 00:00:16.999
+Seven plus five is twelve.
+
+00:00:17.379 --> 00:00:21.986
+This picture works for any two odd
+numbers, however many complete pairs
+they
+
+00:00:21.986 --> 00:00:22.695
+initially contain.
+
+00:00:23.485 --> 00:00:27.134
+Write the two numbers as two a plus one
+and two b plus one.
+
+00:00:27.134 --> 00:00:31.045
+Their sum is twice a plus b plus one,
+with the last three terms grouped
+
+00:00:31.045 --> 00:00:31.305
+together.
+
+00:00:31.685 --> 00:00:36.217
+Lean checks that choosing a plus b plus
+one as the witness proves evenness.
+
+00:00:36.217 --> 00:00:38.807
+This is one of our elementary LemmaPilot
+benchmarks.

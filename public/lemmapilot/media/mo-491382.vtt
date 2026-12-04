@@ -1,0 +1,60 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:03.969
+The formal target asks for two complex
+differentiable functions with
+
+00:00:03.969 --> 00:00:04.719
+prescribed increments.
+
+00:00:04.719 --> 00:00:09.218
+Its derivative condition bounds the
+absolute value of g prime by one.
+
+00:00:09.598 --> 00:00:12.517
+The straight path from zero to i has
+length one.
+
+00:00:12.517 --> 00:00:16.019
+Integrating the derivative along it
+gives a displacement of at most one.
+
+00:00:16.809 --> 00:00:20.759
+Andrew G one seventy-nine chose
+admissible data that instead require a
+
+00:00:20.759 --> 00:00:23.272
+displacement of magnitude square root of
+two.
+
+00:00:23.652 --> 00:00:28.003
+A unit horizontal component and a unit
+vertical component make that diagonal
+
+00:00:28.003 --> 00:00:29.090
+longer than one.
+
+00:00:29.090 --> 00:00:31.265
+The two requirements contradict each
+other.
+
+00:00:32.055 --> 00:00:36.198
+We verified that the merged Lean
+declaration proves the negation of the
+
+00:00:36.198 --> 00:00:36.888
+platform statement.
+
+00:00:36.888 --> 00:00:38.269
+This is a refutation.
+
+00:00:38.649 --> 00:00:41.788
+The submitted proof is Andrew G one
+seventy-nine’s.
+
+00:00:41.788 --> 00:00:45.713
+The broader mathematical question
+requires its own comparison with the
+
+00:00:45.713 --> 00:00:46.498
+formal statement.

@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.302
+Three runners on a circle of
+circumference one start at the same
+point.
+
+00:00:04.302 --> 00:00:08.383
+Give them distinct speeds of zero, one,
+and two laps per unit time.
+
+00:00:08.763 --> 00:00:12.537
+A chosen runner is lonely if every other
+runner is at circular distance at
+
+00:00:12.537 --> 00:00:13.346
+least one third.
+
+00:00:14.136 --> 00:00:18.732
+At time one third, the runners occupy
+positions zero, one third, and two
+
+00:00:18.732 --> 00:00:20.147
+thirds around the track.
+
+00:00:20.527 --> 00:00:25.094
+The stationary runner is exactly one
+third of a lap from each other runner.
+
+00:00:25.094 --> 00:00:27.052
+The example meets the conjectured
+threshold.
+
+00:00:27.842 --> 00:00:32.300
+For n runners, the time may depend on
+the chosen runner and on all the
+
+00:00:32.300 --> 00:00:32.597
+speeds.
+
+00:00:32.597 --> 00:00:35.866
+The requirement is one over n, for every
+finite runner count.
+
+00:00:36.246 --> 00:00:38.488
+We reviewed the two existing reductions.
+
+00:00:38.488 --> 00:00:42.973
+Both leave cases with unbounded runner
+counts, so our review did not
+
+00:00:42.973 --> 00:00:44.468
+establish the general conjecture.

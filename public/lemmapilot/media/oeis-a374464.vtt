@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.548
+Antti Karttunen asks whether only
+finitely many integers pass this test.
+
+00:00:04.548 --> 00:00:09.270
+Start with 351, and shift each prime
+factor to the next prime.
+
+00:00:09.650 --> 00:00:14.454
+The sum of the divisors becomes 2,808,
+which is eight times 351.
+
+00:00:14.454 --> 00:00:18.056
+Removing powers of two gives the same
+odd part.
+
+00:00:18.846 --> 00:00:23.070
+If a number is squarefree, each prime
+factor occurs just once.
+
+00:00:23.070 --> 00:00:28.062
+In this case, we proved the complete
+list: one, two, three, and six.
+
+00:00:28.442 --> 00:00:32.124
+The proof rules out any largest prime
+factor at least five.
+
+00:00:32.124 --> 00:00:36.142
+What remains is a squarefree divisor of
+six, and all four possibilities
+
+00:00:36.142 --> 00:00:36.476
+work.
+
+00:00:37.266 --> 00:00:41.331
+For the general problem, we showed in
+Lean that a single bound on every
+
+00:00:41.331 --> 00:00:42.492
+prime divisor would suffice.
+
+00:00:42.872 --> 00:00:46.319
+A primitive-divisor theorem then bounds
+each exponent as well.
+
+00:00:46.319 --> 00:00:48.999
+Finding the uniform prime bound remains
+open.

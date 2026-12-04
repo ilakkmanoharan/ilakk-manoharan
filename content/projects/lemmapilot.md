@@ -1,12 +1,13 @@
 ---
 slug: lemmapilot
 title: LemmaPilot
-description: "A neuro-symbolic math agent that proposes proof steps, checks them in Lean 4, and records each attempt as it works toward Left to Solve contributions."
+description: "Lean proofs and research notes on eight mathematical problems, including the squarefree case of OEIS A374464 and a shorter proof for Kimberling’s permutation."
 role: "Creator and proof-search engineer"
-status: Active
+status: "Active · proofs, partial results and statement reviews"
 featured: true
 githubUrl: "https://github.com/ilakkmanoharan/LemmaPilot"
 websiteUrl: "/projects/lemmapilot"
+relatedLinks: '[{"label":"Left to Solve profile · @ilakkmanoharan","url":"https://lefttosolve.com/a/ilakkmanoharan"}]'
 filterTags: '["AI / ML","Open Source","Scientific AI"]'
 techStack: '["Python","Lean 4","Mathlib"]'
 ---

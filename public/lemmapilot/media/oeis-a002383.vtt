@@ -1,0 +1,57 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:01.899
+Seven has two useful descriptions.
+
+00:00:01.899 --> 00:00:06.599
+It is a three-term geometric sum in base
+two, and an alternating quotient in
+
+00:00:06.599 --> 00:00:07.270
+base three.
+
+00:00:07.650 --> 00:00:11.686
+Both descriptions come from seven equals
+two squared plus two plus one.
+
+00:00:11.686 --> 00:00:14.713
+What happens for other primes of this
+quadratic form?
+
+00:00:15.503 --> 00:00:20.016
+For any such prime other than three, use
+k as the ordinary base and k plus
+
+00:00:20.016 --> 00:00:21.426
+one as the alternating base.
+
+00:00:21.806 --> 00:00:24.497
+Multiplying out the cube verifies the
+second witness.
+
+00:00:24.497 --> 00:00:28.533
+Three Lean lemmas establish the
+arithmetic and the required lower bound
+on
+
+00:00:28.533 --> 00:00:29.206
+the base.
+
+00:00:29.996 --> 00:00:33.955
+Our paper argument isolates the case of
+two different odd prime lengths,
+
+00:00:33.955 --> 00:00:35.275
+both at least five.
+
+00:00:35.655 --> 00:00:39.067
+An exhaustive integer search found no
+intersection among those length
+
+00:00:39.067 --> 00:00:41.455
+families through ten to the
+twenty-fourth power.
+
+00:00:41.455 --> 00:00:44.185
+The unbounded converse remains open in
+our work.

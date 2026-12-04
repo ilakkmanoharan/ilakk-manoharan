@@ -1,0 +1,48 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:05.208
+Every natural number has remainder zero,
+one, two, or three when divided by
+
+00:00:05.208 --> 00:00:05.592
+four.
+
+00:00:05.972 --> 00:00:10.443
+Squaring those four representatives
+gives zero, one, four, and nine.
+
+00:00:10.443 --> 00:00:14.020
+Their remainders are zero, one, zero,
+and one.
+
+00:00:14.810 --> 00:00:19.508
+To see why four cases suffice, write n
+as four q plus r and expand its
+
+00:00:19.508 --> 00:00:19.802
+square.
+
+00:00:20.182 --> 00:00:22.828
+Both terms containing q are multiples of
+four.
+
+00:00:22.828 --> 00:00:25.144
+Only r squared matters for the
+remainder.
+
+00:00:25.934 --> 00:00:28.046
+An even square leaves remainder zero.
+
+00:00:28.046 --> 00:00:30.157
+An odd square leaves remainder one.
+
+00:00:30.157 --> 00:00:32.269
+Remainders two and three never occur.
+
+00:00:32.649 --> 00:00:37.043
+Our Lean benchmark reduces the
+multiplication modulo four, then checks
+all
+
+00:00:37.043 --> 00:00:38.242
+four input cases.

@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.589
+Tangent numbers can be studied using a
+derivative operator: differentiate a
+
+00:00:04.589 --> 00:00:07.766
+polynomial, then multiply by one plus x
+squared.
+
+00:00:08.146 --> 00:00:10.861
+Starting with x gives one plus x
+squared.
+
+00:00:10.861 --> 00:00:14.593
+Applying the operator again gives two x
+plus two x cubed.
+
+00:00:14.593 --> 00:00:15.950
+Both coefficients are even.
+
+00:00:16.740 --> 00:00:20.588
+In the general two-step formula, the
+middle coefficient has an explicit
+
+00:00:20.588 --> 00:00:21.637
+factor of two.
+
+00:00:22.017 --> 00:00:24.657
+The outer terms contain products of
+consecutive integers.
+
+00:00:24.657 --> 00:00:28.947
+In each pair one integer is even, so the
+whole output is even.
+
+00:00:29.737 --> 00:00:33.540
+Each additional pair of coefficient
+steps supplies another factor of two.
+
+00:00:33.540 --> 00:00:38.035
+After two r steps, every coefficient is
+divisible by two to the r.
+
+00:00:38.415 --> 00:00:41.860
+We proved this for natural coefficient
+sequences in Lean.
+
+00:00:41.860 --> 00:00:45.688
+Connecting it to the full
+tangent-polynomial formalization is a
+separate
+
+00:00:45.688 --> 00:00:46.071
+step.
+
+00:00:46.071 --> 00:00:48.751
+Matt Gaiser holds the full platform
+proof.

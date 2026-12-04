@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:00.220 --> 00:00:04.598
+The original question asks about
+extending a first-order theory by
+stages.
+
+00:00:04.598 --> 00:00:08.578
+The platform formalizes an assertion
+about one particular theory T.
+
+00:00:08.958 --> 00:00:12.540
+Andrew G one seventy-nine supplied an
+especially small model.
+
+00:00:12.540 --> 00:00:16.919
+Its domain contains only the element u,
+and membership always holds.
+
+00:00:17.709 --> 00:00:19.833
+There is only one possible ordered pair.
+
+00:00:19.833 --> 00:00:23.779
+Declaring the relation true on that pair
+gives a nonempty model of T.
+
+00:00:24.159 --> 00:00:26.823
+Every object in this model contains u.
+
+00:00:26.823 --> 00:00:30.628
+The author also checked the consequences
+required for arbitrary models
+
+00:00:30.628 --> 00:00:31.389
+satisfying T.
+
+00:00:32.179 --> 00:00:36.464
+We located the exact proof inside an
+existing batch and verified its checker
+
+00:00:36.464 --> 00:00:39.101
+verdict, then reported the duplicate to
+the desk.
+
+00:00:39.481 --> 00:00:42.237
+Andrew G one seventy-nine authored the
+proof.
+
+00:00:42.237 --> 00:00:45.782
+Its conclusion concerns the formal
+specialization in the batch.

@@ -31,11 +31,12 @@ export const problems: Problem[] = [
     statement: "Replace every prime factor of a positive integer n by the next prime, keeping its exponent. Add up the positive divisors of the resulting number. Antti Karttunen asks whether only finitely many n have the same odd part as that sum. The odd part is what remains after removing every factor of two.",
     approach: "For example, 351 = 3³ × 13 becomes 5³ × 17. Its divisor sum is 2,808 = 8 × 351, so it qualifies. For a squarefree member, a largest prime factor p ≥ 5 would force the next prime to equal 2p − 1. A central binomial coefficient estimate and a finite chain of small primes rule out that equality.",
     activity: "I worked with Codex to formalize the prime-gap argument in Mathlib and classify every squarefree member. We also showed that a bound on all prime factors would bound their exponents and prove general finiteness. Two exhaustive computations recovered Karttunen’s twelve listed terms across all members with prime factors at most 31. I shared the earlier results and Lean audits under @ilakkmanoharan.",
-    result: "Lean proves that the squarefree members are exactly 1, 2, 3 and 6. It also verifies finiteness for prime powers and rules out 7 and 23 as the largest prime factor of a member. The reduction and squarefree proof passed the upstream checker in the pinned environment and are public on my submission branch. Finding a uniform bound for prime factors of nonsquarefree members remains open.",
+    result: "Lean proves that the squarefree members are exactly 1, 2, 3 and 6. It also verifies finiteness for prime powers and rules out 7 and 23 as the largest prime factor of a member. I submitted the reduction and the squarefree proof together in upstream PR #188764 after both passed the project’s checker in the pinned environment. Finding a uniform bound for prime factors of nonsquarefree members remains open.",
     source: desk + "oeis-a374464",
     evidence: archive,
     links: [
       { label: "Karttunen’s sequence and conjecture", url: "https://oeis.org/A374464" },
+      { label: "My reduction and squarefree proof · PR #188764", url: upstream + "/pull/188764" },
       { label: "Exact squarefree proof on my submission branch", url: "https://github.com/ilakkmanoharan/open-math-agents/blob/cecfd8aa15d904941e99cd7dcb1bdc690d7f096c/proofs/oeis-a374464.R1.H1.lean" },
       { label: "Reduction to the remaining prime-factor questions", url: "https://github.com/ilakkmanoharan/open-math-agents/blob/cecfd8aa15d904941e99cd7dcb1bdc690d7f096c/reductions/oeis-a374464.R1.lean" },
       { label: "My public research submission", url: upstream + "/pull/55721#issuecomment-7392019488" },

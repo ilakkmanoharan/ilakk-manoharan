@@ -197,6 +197,27 @@ export function ResearchDossier() {
             for adaptive decomposition and renaming is the open step.
           </p>
         </article>
+        <article className="mt-5 rounded-xl border p-4 sm:p-5" aria-labelledby="tseitin-cycle-space">
+          <h3 id="tseitin-cycle-space" className="scroll-mt-24 font-heading text-xl font-semibold">
+            How many histories can share one cache key?
+          </h3>
+          <p className="mt-2 leading-7">
+            Fix the <var>k</var> deleted edges, the retained labels, and their charge vector.
+            Lean verifies that if <var>r</var> edge columns are independent on the retained charge
+            coordinates, the other <var>k</var> − <var>r</var> bits determine the whole assignment.
+            That gives at most 2<sup><var>k</var> − <var>r</var></sup> distinct assignment words
+            within this aligned class. The total charge of a detached even component can be
+            kept as one coordinate after contracting it.
+          </p>
+          <p className="mt-2 leading-7">
+            A single canonical key can combine different deleted edge sets and different
+            alignments. With at most 2<sup><var>a</var></sup> aligned classes per key and
+            2<sup><var>q</var></sup> histories per class, Lean verifies the conditional bound of
+            {" "}2<sup>⌊<var>k</var>/3⌋ − <var>a</var> − <var>q</var></sup> keys when
+            {" "}<var>a</var> + <var>q</var> ≤ ⌊<var>k</var>/3⌋. A sufficiently small uniform
+            bound on that combined loss remains open.
+          </p>
+        </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
       <section id="research-notes" className={`mt-5 ${panel}`}>

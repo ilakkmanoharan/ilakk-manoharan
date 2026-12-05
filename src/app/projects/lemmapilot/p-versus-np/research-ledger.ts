@@ -345,6 +345,11 @@ export const otherNotes = [
 
 export const checkedResearch = [
   {
+    "sha": "91e2e4dbef0872a1bfd7c93ccd56110bd4763405",
+    "timestamp": "2026-12-05T19:23:53Z",
+    "subject": "Check cycle-space bounds on Tseitin cache history multiplicity"
+  },
+  {
     "sha": "910132acadf69850845de9a0a19cabfae2dea21b",
     "timestamp": "2026-12-05T18:04:35Z",
     "subject": "Check expansion and odd Tseitin search histories in Lean"

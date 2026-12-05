@@ -1172,3 +1172,17 @@ theorem learned_path_conflict {f learned : CNF} {source sink : Nat}
 #print axioms learned_path_conflict
 
 end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+/-- Equal features force equal scores for any deterministic static ranker,
+    including a neural network and a degree heuristic. -/
+theorem matched_feature_scores {Edge Feature Score : Type}
+    (features : Edge → Feature) (rank : Feature → Score) {real decoy : Edge}
+    (matched : features real = features decoy) :
+    rank (features real) = rank (features decoy) :=
+  congrArg rank matched
+
+#print axioms matched_feature_scores
+
+end SatBoundary.ImplicationCache

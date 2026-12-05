@@ -81,3 +81,26 @@ the cost of discovering candidate resolutions in general SAT.
 Lean checks `learned_path_conflict` independently of ranking. An entailed
 learned graph path from a forced true variable to a forced false variable
 certifies UNSAT. This is a soundness result, not a general SAT time bound.
+
+## Degree-matched distractors
+
+Run `python3 matched_graph_ranker.py`. Each instance has one conflicting
+chain and four disconnected chains of the same length. Each distractor
+chain has exactly the same multiset of endpoint degree features as the
+conflicting chain. Endpoint units are withheld, and ties retain shuffled order.
+
+Mean checked resolutions over 20 seeds:
+
+| Chain links | Shuffled | Neural | Degree heuristic |
+|---|---:|---:|---:|
+| 32 | 155.90 | 157.85 | 157.15 |
+| 128 | 638.05 | 638.30 | 637.25 |
+| 512 | 2556.15 | 2557.20 | 2556.60 |
+
+The heuristic favors endpoint degrees near one. The neural model is the
+same static ranker trained on the earlier degree-distinct family. Both score
+all candidates before sorting. This measures resolutions, not wall-clock
+performance. The neural advantage disappeared on these matched instances.
+Lean's `matched_feature_scores` shows that any deterministic ranker using
+only identical features must assign the same score. No bound for general
+SAT follows from these benchmarks.

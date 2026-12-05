@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T21:47:40Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/43f3955565a5287d439940333d6f10382150cc01",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean verified a read/write/stop bit machine for tagged numeral scanning, exact bit comparison and lookup in a supplied trie, each with a linear transition bound. The staged decoder, checker and solver use those operations and return the same decision as the encoded solver on every packet. Scan, trie and staged execution agreed on all 16 cases, including eight UNSAT instances. On the dense UNSAT case with separators of 8–11 variables, their medians were 281.6 ms, 14.6 ms and 21.0 ms, including decoding and checking."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "Lean verifies the individual transition bounds and the staged solver’s answer equivalence. Parser control, certificate traversals, table generation, trie insertion, allocation and addressing still run on the host. The earlier combined bit-cost ledger has yet to be proved as an end-to-end machine execution bound."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Put parser and checker control, table enumeration, and trie allocation in an explicit memory model. Extract the full trace and account for address and allocation operations against the combined bound."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T21:07:31Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/3be40f2c1d305bfb2bcba4aafa4c62113733f760",

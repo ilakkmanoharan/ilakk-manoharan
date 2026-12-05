@@ -364,6 +364,11 @@ export const otherNotes = [
 
 export const checkedResearch = [
   {
+    "sha": "01307c9c154baf0efc31cf813adc6d28b28ab23f",
+    "timestamp": "2026-12-05T20:28:30Z",
+    "subject": "Check Tseitin alignment counts and a rigid-root collision"
+  },
+  {
     "sha": "91e2e4dbef0872a1bfd7c93ccd56110bd4763405",
     "timestamp": "2026-12-05T19:23:53Z",
     "subject": "Check cycle-space bounds on Tseitin cache history multiplicity"

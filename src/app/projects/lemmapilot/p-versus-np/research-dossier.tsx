@@ -218,6 +218,31 @@ export function ResearchDossier() {
             bound on that combined loss remains open.
           </p>
         </article>
+        <article className="mt-5 rounded-xl border p-4 sm:p-5" aria-labelledby="tseitin-alignments">
+          <h3 id="tseitin-alignments" className="scroll-mt-24 font-heading text-xl font-semibold">
+            Deleted edges and residual alignments
+          </h3>
+          <p className="mt-2 leading-7">
+            A labelled surviving component determines the deletion bits of every edge touching it.
+            The only hidden bits belong to edges with both endpoints outside. In a
+            maximum-degree-<var>d</var> graph, <var>u</var> outside vertices hide at most
+            ⌊<var>du</var>/2⌋ bits. Expansion bounds <var>u</var> by <var>k/h</var> after
+            {" "}<var>k</var> deletions while a majority component survives.
+          </p>
+          <p className="mt-2 leading-7">
+            An alignment of surviving graphs extends to a vertex permutation that maps at most
+            {" "}<var>k</var> + <var>m</var> original edges to nonedges, where <var>m</var> bounds
+            the hidden bits. If at most <var>A</var> permutations meet this defect budget, the
+            encoding gives at most <var>A</var>·2<sup><var>m</var></sup> aligned deletion classes.
+            The needed uniform bound on <var>A</var> remains open.
+          </p>
+          <p className="mt-2 leading-7">
+            Lean checks why root rigidity alone falls short. Two adaptive histories on the rigid
+            Frucht graph delete different three-edge sets and reach the same signed residual after
+            renaming. Both keep all 12 vertices connected. The aligning permutation moves every
+            vertex and maps only two original edges to nonedges.
+          </p>
+        </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
       <section id="research-notes" className={`mt-5 ${panel}`}>

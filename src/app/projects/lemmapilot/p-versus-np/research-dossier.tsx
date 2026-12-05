@@ -4,6 +4,7 @@ import { activityOnly, checkedResearch, otherNotes, ownNotes } from "./research-
 const leftRoot = "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP";
 const profile = "https://lefttosolve.com/a/ilakkmanoharan";
 const researchPR = "https://github.com/ilakkmanoharan/LemmaPilot/pull/2";
+const cookLevinBridge = "https://github.com/ilakkmanoharan/LemmaPilot/tree/e2c2eab4f90bfeb234fe6b841566db3f019b0194/research/pnp-cook-levin-bridge";
 const link = "font-medium underline underline-offset-4";
 const panel = "scroll-mt-24 rounded-2xl border p-5 sm:p-7";
 const heading = "font-heading text-2xl font-semibold";
@@ -105,6 +106,14 @@ export function ResearchDossier() {
             <p className="mt-2 text-sm leading-6">A correct solver with polynomially many events and polynomial work per event would decide 3-SAT in polynomial time. A parallel implementation with polynomial time and polynomial resources also needs a polynomial-cost sequential simulation.</p>
           </li>
         </ol>
+        <h3 id="cook-levin" className="mt-8 scroll-mt-24 font-semibold">Cook–Levin in the Left to Solve model</h3>
+        <p className="mt-2 text-sm leading-6">
+          On December 5, 2026, Lean 4.33.1 checked the conclusion <code>P = NP</code> from two explicit premises for a concrete encoded <code>ThreeSAT</code> language. The language must be NP-hard by polynomial-time reductions and have a polynomial-time decider. The proof imports Left to Solve’s pinned definitions and uses a port of Joshua Tan’s TM2 composition proof and AItoBit’s proof of <code>P ⊆ NP</code>.
+        </p>
+        <p className="mt-2 text-sm leading-6">
+          Tan’s full tableau proof also checks on the pinned toolchain in its original verifier model. Lean checked the verifier’s bitstring recoding and its exact length. To derive NP-hardness for this 3-SAT encoding, two adapters remain. The input adapter must preserve the original polynomial witness bound and run in polynomial time. The output adapter must convert the dense tableau to width-three CNF in polynomial time and preserve satisfiability.
+        </p>
+        <p className="mt-2 text-sm"><a className={link} href={cookLevinBridge}>Lean source, axiom audit and reproduction steps</a></p>
         <h3 className="mt-8 font-semibold">Left to Solve reductions toward P ≠ NP</h3>
         <p className="mt-2 text-sm leading-6">These independently credited routes address the opposite target. Status reflects the public snapshot on December 5, 2026.</p>
         <div className="mt-3 grid gap-3 lg:grid-cols-3">

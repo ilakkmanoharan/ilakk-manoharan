@@ -123,3 +123,22 @@ had identical residuals. Lean checks the concrete delayed-merge pattern:
 `matching_pair_merges` verifies that both matching branches yield the
 same formula after the next split. This illustrates what one-step scoring
 misses. No bound for general SAT follows.
+
+## Two-step neural split lookahead
+
+A toy sigmoid ranker was trained with immediate and two-step residual
+merge indicators. For each proposed first split, the two-step feature
+tries each other variable as a common second split and counts identical
+surviving residuals across the two first-level branches. It uses
+substitution, rejects explicit empty clauses, and does not propagate units.
+The features compute exact lookahead information, so the ranker provides
+no demonstrated speedup over using those features directly.
+
+On equality chains with 2 and 3 variables, two candidate splits exposed
+a two-step merge. Chains with 4, 8, and 16 variables exposed none. Lean
+checks equality_block_delays_merge and equality_block_merges_at_end:
+opposite coherent branches force opposite values on each remaining block
+variable, and after the block is assigned both leave the same outside
+condition. Unit propagation can bypass this lookahead limit on equalities.
+No universal bound on the number of visited residuals or total work was
+established.

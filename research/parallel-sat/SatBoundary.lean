@@ -1289,3 +1289,30 @@ theorem delayed_merge :
 #print axioms delayed_merge
 
 end SatBoundary.SharedVariableExample
+
+namespace SatBoundary.AdaptiveOrdering
+
+/-- Two surviving equality-block branches remain semantically different
+    while at least one variable in the block is still unassigned. -/
+theorem equality_block_delays_merge {α : Type} (remaining : α → Prop)
+    (witness : ∃ i, remaining i) :
+    ¬ ∀ a : α → Bool,
+      (∀ i, remaining i → a i = false) ↔ (∀ i, remaining i → a i = true) := by
+  intro same
+  obtain ⟨i, hi⟩ := witness
+  have impossible := ((same (fun _ => false)).mp (fun _ _ => rfl)) i hi
+  contradiction
+
+/-- Once all block variables are assigned, both matching paths leave the
+    same condition on the rest of the input. -/
+theorem equality_block_merges_at_end {α : Type} (remaining : α → Prop)
+    (empty : ∀ i, ¬ remaining i) (a : α → Bool) (rest : Prop) :
+    ((∀ i, remaining i → a i = false) ∧ rest) ↔
+      ((∀ i, remaining i → a i = true) ∧ rest) := by
+  exact ⟨fun h => ⟨fun i hi => False.elim (empty i hi), h.2⟩,
+    fun h => ⟨fun i hi => False.elim (empty i hi), h.2⟩⟩
+
+#print axioms equality_block_delays_merge
+#print axioms equality_block_merges_at_end
+
+end SatBoundary.AdaptiveOrdering

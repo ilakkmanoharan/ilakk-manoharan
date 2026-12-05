@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T23:27:00Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/f3c10e736917195fc7a3a61d460e879c830247ab",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "One Lean RAM interpreter now logs control, allocation, addressed reads and index operations. It checks coverage, separators, clause multiplicities and width from compiled flat records, and allocates and queries the child indexes. Lean proves equality with the reference decisions on every bit string and checks the combined 254c(n+1)^(k+4) bound for the emitted checker and scheduled index work."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The checker consumes flat words during execution, while the host still decodes the input and compiles those records. Support construction, clause-word encoding, and row/key generation and evaluation remain outside the interpreter. The bound does not yet cover the full trace from input bits to decision."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Emit checker records directly from the arena cursor and compile row enumeration, key extraction and clause evaluation to RAM instructions. Then bound record generation and bit-level execution in a single proof."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T22:55:20Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/cb59f8a9b898ed1a9323f5920545665dce9de894",

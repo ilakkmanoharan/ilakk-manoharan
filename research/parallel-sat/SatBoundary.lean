@@ -1186,3 +1186,106 @@ theorem matched_feature_scores {Edge Feature Score : Type}
 #print axioms matched_feature_scores
 
 end SatBoundary.ImplicationCache
+
+namespace SatBoundary.TaskBound
+
+private theorem mem_keys_of_length (key : List Bool) :
+    key ∈ InputCache.keys key.length := by
+  induction key with
+  | nil => simp [InputCache.keys]
+  | cons bit tail ih =>
+    cases bit <;> simp [InputCache.keys, ih]
+
+/-- A surviving representative is uniquely determined, up to its residual, by its
+    values on a list covering the boundary. The list can include additional variables. -/
+theorem frontier_length_le (f : CNF) (assigned : Nat → Bool)
+    (boundaryVars : List Nat) (parents : List Assignment)
+    (covers : ∀ v, boundary f assigned v → v ∈ boundaryVars)
+    (live : ∀ a ∈ parents, survives f assigned a)
+    (distinct : (parents.map (residual f assigned)).Nodup) :
+    parents.length ≤ 2 ^ boundaryVars.length := by
+  let key (a : Assignment) := boundaryVars.map a
+  have keyDistinct : (parents.map key).Nodup := by
+    apply List.pairwise_map.mpr
+    apply List.Pairwise.imp_of_mem _ (List.pairwise_map.mp distinct)
+    intro a c ha hc different same
+    have agree : ∀ v, boundary f assigned v → a v = c v := by
+      intro v hv
+      exact List.map_inj_left.mp same v (covers v hv)
+    have equal := residual_eq_of_agree_on_boundary f assigned a c
+      (live a ha) (live c hc) agree
+    exact different equal
+  have subset : parents.map key ⊆ InputCache.keys boundaryVars.length := by
+    intro bits hbits
+    rcases List.mem_map.mp hbits with ⟨a, _, rfl⟩
+    simpa [key] using mem_keys_of_length (key a)
+  simpa [InputCache.keys_length] using keyDistinct.length_le_of_subset subset
+
+/-- The two children generated from every retained representative, before pruning. -/
+def children (v : Nat) (parents : List Assignment) : List Assignment :=
+  parents.flatMap fun a =>
+    [fun x => if x = v then false else a x, fun x => if x = v then true else a x]
+
+private theorem children_length (v : Nat) (parents : List Assignment) :
+    (children v parents).length = 2 * parents.length := by
+  induction parents with
+  | nil => simp [children]
+  | cons a rest ih =>
+    simp only [children, List.flatMap_cons, List.length_append, List.length_cons,
+      List.length_nil] at ih ⊢
+    omega
+
+private theorem sum_le_length_mul (xs : List Nat) (cap : Nat)
+    (bounded : ∀ x ∈ xs, x ≤ cap) : xs.sum ≤ xs.length * cap := by
+  induction xs with
+  | nil => simp
+  | cons x rest ih =>
+    have head := bounded x (by simp)
+    have tail := ih (fun y hy => bounded y (by simp [hy]))
+    simp only [List.sum_cons, List.length_cons, Nat.add_mul, Nat.one_mul]
+    omega
+
+/-- Count the root and every generated child in a fixed variable order.
+    At each cut the retained assignments must survive and have pairwise distinct
+    residuals. The theorem allows early pruning, represented by empty frontiers. -/
+theorem fixed_order_task_bound (f : CNF) (order : List Nat) (b : Nat)
+    (parents : Fin order.length → List Assignment)
+    (boundaryVars : Fin order.length → List Nat)
+    (covers : ∀ i v, boundary f (fun x => (order.take i.val).contains x) v →
+      v ∈ boundaryVars i)
+    (width : ∀ i, (boundaryVars i).length ≤ b)
+    (live : ∀ i a, a ∈ parents i →
+      survives f (fun x => (order.take i.val).contains x) a)
+    (distinct : ∀ i,
+      ((parents i).map (residual f (fun x => (order.take i.val).contains x))).Nodup) :
+    1 + (List.ofFn fun i => (children order[i] (parents i)).length).sum ≤
+      1 + 2 * order.length * 2 ^ b := by
+  let counts := List.ofFn fun i => (children order[i] (parents i)).length
+  have bound := sum_le_length_mul counts (2 * 2 ^ b) (by
+    intro count hcount
+    rcases List.mem_ofFn.mp hcount with ⟨i, rfl⟩
+    rw [children_length]
+    apply Nat.mul_le_mul_left
+    exact Nat.le_trans (frontier_length_le f _ (boundaryVars i) (parents i)
+      (covers i) (live i) (distinct i)) (Nat.pow_le_pow_right (by decide) (width i)))
+  have size : counts.length = order.length := List.length_ofFn
+  rw [size] at bound
+  simpa only [counts, ← Nat.mul_assoc, Nat.mul_comm order.length 2] using
+    Nat.add_le_add_left bound 1
+
+#print axioms fixed_order_task_bound
+
+end SatBoundary.TaskBound
+
+namespace SatBoundary.SharedVariableExample
+
+/-- Immediate duplicate detection misses the merge after the matching pair. -/
+theorem delayed_merge :
+    residual formula (assignedThrough 1) (values false false false) ≠
+      residual formula (assignedThrough 1) (values false true false) := by
+  rw [x_false, x_true]
+  decide
+
+#print axioms delayed_merge
+
+end SatBoundary.SharedVariableExample

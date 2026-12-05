@@ -104,3 +104,22 @@ performance. The neural advantage disappeared on these matched instances.
 Lean's `matched_feature_scores` shows that any deterministic ranker using
 only identical features must assign the same score. No bound for general
 SAT follows from these benchmarks.
+
+## Neural split ranking and delayed residual merges
+
+A toy sigmoid neuron was trained on 3, 6, and 9 pairs to rank splits by
+whether their two immediate residuals are identical. The sole feature was
+the result of an exact comparison of the two simplified residuals, so this
+experiment tests the scoring objective and supplies no speed advantage over
+the comparison itself. On 16, 64, and 256 guarded-unit pairs
+(not x OR y) AND (x OR y), splitting on x was an immediate merge and the
+ranker chose an immediate merge at each tested size.
+
+On independent equality pairs x = y, none of the 32, 128, or 512 candidate
+splits at the root produced identical children. All scores tied. After
+assigning the matching value to the partner, both surviving branches
+had identical residuals. Lean checks the concrete delayed-merge pattern:
+`delayed_merge` proves the first two residuals differ, and
+`matching_pair_merges` verifies that both matching branches yield the
+same formula after the next split. This illustrates what one-step scoring
+misses. No bound for general SAT follows.

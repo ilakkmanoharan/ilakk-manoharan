@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T21:07:31Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/3be40f2c1d305bfb2bcba4aafa4c62113733f760",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean verified a canonical bit encoding for the CNF and decomposition, and proved that every returned SAT decision is correct for the decoded CNF. In the combined bit-cost ledger, decoding, checking and trie solving cost at most 55c(n+1)^(k+4), where n is the actual encoded length and k fixes the logarithmic cap on bag size. Scan and trie agreed on eight branching cases with different edge separators and table densities. At separators of 8–11 variables, dense tables took 549.2 ms with scans and 18.9 ms with the trie. Sparse tables took 2.75 ms and 2.40 ms. Both solver timings include decoding and validation."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The theorem uses explicit bit-cost charges for the three stages. Verifying their execution on a particular bit machine remains open. Polynomial SAT solving still requires a supplied valid narrow decomposition. The benchmark uses synthetic satisfiable formulas."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Give the three stages an instrumented bit-machine semantics and prove the simulation. Add UNSAT benchmarks that vary separator size, density, and branching depth independently."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T20:26:47Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/abd560b36d21cdb728d943ffa88d25f70aafbd73",

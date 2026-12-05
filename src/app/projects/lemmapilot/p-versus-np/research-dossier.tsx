@@ -178,6 +178,25 @@ export function ResearchDossier() {
             <a href="/lemmapilot/media/high-girth-tseitin-explainer.mp4">Download the explainer</a>
           </video>
         </article>
+        <article className="mt-5 rounded-xl border p-4 sm:p-5" aria-labelledby="tseitin-expansion">
+          <h3 id="tseitin-expansion" className="scroll-mt-24 font-heading text-xl font-semibold">
+            Expansion and the surviving odd component
+          </h3>
+          <p className="mt-2 leading-7">
+            For an <var>n</var>-vertex graph with edge expansion <var>h</var>, fewer than
+            <var>hn</var>/2 edge deletions leave a component with more than half the vertices.
+            At a bridge in the odd component, one edge value keeps the larger side odd and the other side even.
+            Both values preserve odd charge at a nonbridge.
+          </p>
+          <p className="mt-2 leading-7">
+            The Lean accounting gives at least 2<sup>⌊<var>k</var>/3⌋</sup> surviving histories
+            after <var>k</var> deletions in the odd-component prefix of a 3-edge-connected graph,
+            given the partition counts for that prefix. If each canonical key represents at most
+            2<sup><var>s</var></sup> histories, at least 2<sup>⌊<var>k</var>/3⌋ − <var>s</var></sup>
+            {" "}keys remain when <var>s</var> ≤ ⌊<var>k</var>/3⌋. Bounding that multiplicity
+            for adaptive decomposition and renaming is the open step.
+          </p>
+        </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
       <section id="research-notes" className={`mt-5 ${panel}`}>

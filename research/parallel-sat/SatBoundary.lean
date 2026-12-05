@@ -1110,3 +1110,43 @@ theorem learn_binary_conflict_from_padded :
 #print axioms learn_binary_conflict_from_padded
 
 end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- An arbitrarily long hidden implication chain. Each link is represented
+    by two ternary clauses, with opposite signs on a shared guard. -/
+def hiddenChain (length guard : Nat) : CNF :=
+  [[(0, true)], [(length, false)]] ++
+    (List.range length).flatMap (fun i =>
+      [[(i, false), (i+1, true), (guard, true)],
+       [(i, false), (i+1, true), (guard, false)]])
+
+theorem hiddenChain_unsat (length guard : Nat) :
+    ¬ ∃ a, Satisfies a (hiddenChain length guard) := by
+  rintro ⟨a, ha⟩
+  have start : a 0 = true := by simpa using ha [(0, true)] (by simp [hiddenChain])
+  have lastFalse : a length = false := by
+    simpa using ha [(length, false)] (by simp [hiddenChain])
+  have link (i : Nat) (hi : i < length) : a i = true → a (i+1) = true := by
+    intro ht
+    have pos : [(i, false), (i+1, true)] ++ [(guard, true)] ∈ hiddenChain length guard := by
+      apply List.mem_append_right
+      exact List.mem_flatMap.mpr ⟨i, List.mem_range.mpr hi, by simp⟩
+    have neg : [(i, false), (i+1, true)] ++ [(guard, false)] ∈ hiddenChain length guard := by
+      apply List.mem_append_right
+      exact List.mem_flatMap.mpr ⟨i, List.mem_range.mpr hi, by simp⟩
+    have hc := learn_common_clause [(i, false), (i+1, true)] guard pos neg a ha
+    simpa [ht] using hc [(i, false), (i+1, true)] (by simp)
+  have reaches (i : Nat) (hi : i ≤ length) : a i = true := by
+    induction i with
+    | zero => exact start
+    | succ i ih => exact link i (by omega) (ih (by omega))
+  have lastTrue := reaches length (Nat.le_refl _)
+  rw [lastTrue] at lastFalse
+  contradiction
+
+#print axioms hiddenChain_unsat
+
+end SatBoundary.ImplicationCache

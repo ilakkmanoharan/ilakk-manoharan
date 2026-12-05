@@ -40,3 +40,23 @@ between x and NOT x, so this example can be closed without branching.
 
 This concrete success does not provide a polynomial bound on the number or
 width of useful learned clauses for arbitrary CNFs.
+
+## Neural ranking on a hidden implication chain
+
+Lean checked `SatBoundary.ImplicationCache.hiddenChain_unsat` for every
+chain length. The formula forces the first variable true and the last false.
+Each link is hidden by a pair of clauses with opposite guard literals.
+One resolution per link exposes the implication, and propagation proves
+UNSAT. For a guard distinct from the chain variables, the link clauses
+are ternary and a hash table keyed by pivot and common clause can match
+the pairs directly.
+
+In a local toy experiment, one sigmoid neuron was trained on chains of
+length 4, 8, and 16 to rank the link whose source is the current frontier.
+It selected every correct link on lengths 32, 128, and 512 after shuffling
+the remaining candidates. Every selected pair was checked against the
+generated parent clauses. Rescoring all remaining links took 528, 8256,
+and 131328 scores, respectively. The frontier indicator already exposes
+the chain structure, so this experiment tests scheduling and offers no
+evidence of an advantage over direct lookup. Lean checks the chain
+argument independently of the experiment. No general SAT bound follows.

@@ -1,3 +1,4 @@
+import { VerifiedResults } from "./verified-results";
 import { activityOnly, checkedResearch, otherNotes, ownNotes } from "./research-ledger";
 
 const leftRoot = "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP";
@@ -53,7 +54,7 @@ export function ResearchDossier() {
   return (
     <>
       <nav aria-label="Problem sections" className="mb-6 flex flex-wrap gap-2 text-sm">
-        {["Statement", "Reductions", "Lean", "Research notes"].map((label) => (
+        {["Statement", "Reductions", "Lean", "Verified results", "Research notes"].map((label) => (
           <a key={label} href={`#${label.toLowerCase().replaceAll(" ", "-")}`} className="rounded-full border px-4 py-2 font-medium hover:bg-muted focus-visible:outline-2">
             {label}
           </a>
@@ -298,6 +299,7 @@ export function ResearchDossier() {
         </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
+      <VerifiedResults />
       <section id="research-notes" className={`mt-5 ${panel}`}>
         <h2 className={heading}>Research notes</h2>
         <p className="mt-3 leading-7">

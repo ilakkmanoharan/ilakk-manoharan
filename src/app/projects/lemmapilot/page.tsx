@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { base, problems, repo } from "./problems";
 import { interests } from "./interests";
+import pnpCatalogue from "./p-versus-np/verified-results.json";
 import { getProgress, trackedProblem } from "./progress";
 
 export const metadata: Metadata = {
@@ -40,6 +41,22 @@ export default async function LemmaPilotPage() {
           <a className="underline underline-offset-4" href={repo + "/blob/main/activity/catalog-review.md"}>Catalog review</a>
         </nav>
       </header>
+      <section className="mt-8 rounded-xl border p-5" aria-labelledby="pnp-proof-catalogue">
+        <h2 id="pnp-proof-catalogue" className="font-heading text-2xl font-semibold">
+          Lean-verified P versus NP research
+        </h2>
+        <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
+          {pnpCatalogue.modules.length} checked modules, {pnpCatalogue.namedTheorems} named theorems,
+          and {pnpCatalogue.examples} checked examples across SAT solvers, resolution, RUP, DRAT,
+          and Tseitin caching. The catalogue links each result to its Lean source.
+        </p>
+        <Link
+          className="mt-3 inline-block font-medium underline underline-offset-4"
+          href={base + "/p-versus-np#verified-results"}
+        >
+          Browse the proof catalogue
+        </Link>
+      </section>
       <section className="mt-12 scroll-mt-24" id="top-interests">
         <h2 className="font-heading text-2xl font-semibold tracking-tight">Top interests</h2>
         <ul className="mt-4 grid gap-4 md:grid-cols-2">

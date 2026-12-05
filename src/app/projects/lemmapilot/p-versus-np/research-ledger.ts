@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T20:26:47Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/abd560b36d21cdb728d943ffa88d25f70aafbd73",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean checked a bound of 48c(n+1)^4 in the decomposition checker's explicit bit-cost ledger, with input encoding length n and a fixed token-cost scale c. Both native Lean solvers agreed on all 14 branching instances. On the SAT case with a 12-variable separator and 13-variable bags, the trie took 37.7 ms and scans took 3.18 s, both including validation. The checker alone took about 0.004 ms."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The bit-cost theorem bounds the checker ledger for a supplied encoding. Parser and native runtime costs still need an implementation-level proof. The benchmark uses a common separator across the tree. Polynomial SAT work still requires a supplied narrow valid decomposition."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Benchmark trees with different separators on different edges and vary table density. Verify the encoding and connect the checker and index ledgers to a single machine-level cost specification."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T19:19:07Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/7aacfeea1d1c1a875d9aa630587cc0ffb25ad763",

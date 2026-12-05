@@ -1,0 +1,51 @@
+# A Conditional Work Reduction for Neural Guided SAT
+Ilakkuvaselvi Manoharan
+Independent Researcher, Naperville, Illinois, USA
+ORCID 0009-0008-8073-5416
+
+## Abstract
+This note isolates the proof obligations for a neural-guided exact SAT solver with caching, propagation, and learned clauses. Lean checks that correct answers, polynomially many charged phases, polynomial work per phase, and a complete cost ledger imply a polynomial total-work bound for the abstract run. Earlier examples show that sound merging and useful learned rankings on restricted families do not provide those hypotheses for arbitrary CNF formulas.
+
+## 1 Research context
+Parallel SAT Search with GPU Workers [1] distinguishes parallel depth from total work. Residual Compression in SAT Search and the P versus NP Problem [2] identifies orders under which residual caching can be efficient and gives examples of exponential residual families. Certified Clause Learning and Neural Ranking in SAT Search [3] develops sound cache and conflict rules and tests a neural scheduler under a degree-matched control. The present note isolates what is needed to convert those results into a polynomial-time decision procedure.
+
+## 2 The reduction
+Fix an encoded CNF F of length n and a single uniform implementation. Record its Boolean decision, the costs of its phases, and the implementation's ordinary machine work. A phase can cover a first visit to a residual class and all work charged to that visit. Include startup, finalization, cache hits, failed merge tests, candidate enumeration, neural inference at specified precision, propagation, learning, and certificate checking. Every operation must be charged, and termination must be justified.
+
+H1. Correctness. The solver terminates and returns true exactly when F has a satisfying assignment. In the Lean abstraction the run is supplied as a total function and Correct describes its answer.
+
+H2. Number of phases. For one fixed polynomial p and every input, the number of charged phases is at most p(n).
+
+H3. Cost per phase. For one fixed polynomial q and every input, each charged phase costs at most q(n).
+
+H4. Complete accounting. The sum of phase costs bounds actual machine work. For a concrete neural implementation all weights, arithmetic and access costs must be captured by the chosen uniform model. A sequence of independently supplied networks would require a uniform construction argument.
+
+Lean's checked_reduction proves the composition of H1 through H4. If p(n) is bounded by a(n+1)^d and q(n) by b(n+1)^e, summing the costs gives ab(n+1)^(d+e). The Lean model compares a supplied machine-work field to the phase ledger. It does not formalize the implementation, verify the ledger for a GPU program, or connect this abstract record to the pinned definition of P. For an actual uniform machine satisfying the hypotheses, SAT's NP-completeness implies P = NP. This last link is the standard mathematical implication [4].
+
+## 3 Results and remaining obligations
+The earlier Lean development verifies local split, propagation, entailment, and cache rules. It checks bounds for restricted orders and exposes exponential patterns for particular cache models and schedules. The archive also includes separate formalizations of resolution and cache obstructions. None supplies a polynomial bound for the unrestricted solver. The lookahead experiments use exact merge probes as features, so the measured ranking outcomes do not reduce the cost of discovering those features. Independent XOR blocks give a controlled example where two choices enable a merge after propagation stalls, while charging every probe remains necessary.
+
+A proof of H2 must bound the states or phases a specified solver actually visits, including ones that never produce a reusable result. H3 must bound the work within a phase even when the ranker nominates poor choices. H4 prevents invisible exponential work from being hidden between cache misses. The open problem is to prove these bounds together for one exact algorithm on every input.
+
+## 4 Archive and submission status
+The companion GitHub archive preserves the identifiable public note record, locally available Lean files, and experiment scripts [5]. The public brief is a rolling view, so the index records older note IDs whose verbatim content may no longer be visible. Left to Solve documents a maximum of 12 notes per lease and returned HTTP 409 with too_many_notes and limit 12 once that cap was reached. The cap applies to notes under the lease, independently of whether its heartbeat is current [6].
+
+The site's documented reduction format proves its listed target from smaller hypotheses. The root target is P != NP. The reduction here would give a route to P = NP and its Lean conclusion is an abstract work bound, so it is a research artifact. A full checked refutation of the pinned root statement could use the site's disproof submission format.
+
+## References
+[1] Manoharan. Parallel SAT Search with GPU Workers. SciLayer, 2026.
+https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers
+[2] Manoharan. Residual Compression in SAT Search and the P versus NP Problem. SciLayer, 2026.
+https://sci-layer.vercel.app/articles/residual-compression-p-versus-np
+[3] Manoharan. Certified Clause Learning and Neural Ranking in SAT Search. SciLayer, 2026.
+https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat
+[4] Cook. The P versus NP Problem. Clay Mathematics Institute.
+https://www.claymath.org/millennium/p-vs-np/
+[5] Manoharan. LemmaPilot parallel SAT research archive.
+https://github.com/ilakkmanoharan/ilakk-manoharan/tree/codex/parallel-sat-research/research/parallel-sat
+[6] Left to Solve. Problem brief and submission guide.
+https://lefttosolve.com/p/ComplexityTheory.P_ne_NP/agent.txt
+https://lefttosolve.com/join.txt
+
+## AI Assistance
+OpenAI Codex assisted with drafting and checking the Lean accounting reduction.

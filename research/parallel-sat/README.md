@@ -160,3 +160,16 @@ Its input feature is the computed merge indicator, so a direct rule
 using the same indicator performs the same ranking. The test measures
 one decision on generated satisfiable formulas and does not bound total
 solver work on general SAT inputs.
+
+## Conditional neural SAT reduction and research archive
+
+The archive includes an [index of the research notes](research-note-index.md),
+a [snapshot of attributable public notes](left-to-solve-public-notes.md),
+the [technical paper](neural-sat-work-reduction.pdf), and the Lean source
+`SatNeuralReduction.lean`.
+
+Lean 4.33.1 checks the abstract work reduction. It combines correctness,
+a polynomial phase count, a polynomial cost per phase, and a complete
+ledger into a polynomial total-work bound. The solver and its universal
+resource guarantees remain hypotheses. Other SAT modules and Python files
+are preserved from the workspace as research artifacts.

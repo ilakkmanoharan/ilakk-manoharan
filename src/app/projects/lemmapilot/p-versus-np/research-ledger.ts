@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T18:16:42Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/a38d211546f950b6cb2f1d2fe1c75edb5c5b0139",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean verified that the decomposition checker accepts exactly when the bags satisfy running intersection and clause coverage, the placed clauses preserve the original clause multiset, and the bag-size cap holds. Lean also proved that equal intersection keys are exactly the compatible row pairs. All three implementations agreed on 12 equality-ring and XOR-chain instances with bag sizes up to three. Indexed joins had a lower median than scans on all 12 in this run. On the size-64 UNSAT XOR chain, the medians were 0.577 ms indexed, 0.611 ms scanned, and 125.914 ms neural."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The two table solvers received the supplied decomposition. The neural solver received the same CNF alone. Timings cover these Python implementations and omit decomposition preparation and neural training. Lean verifies the checker and key criterion. The Python hash table and the checker’s bit-operation cost remain outside the formal work bound."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Connect an executable indexed join to the Lean table specification, prove its work bound with a deterministic index, and benchmark larger bags and separators while including the checker cost."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T17:37:58Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/d99a3ecf65d258e6eaeb1193333c8269c0a69f26",

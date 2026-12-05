@@ -20,8 +20,20 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T08:41:00Z",
     "id": null,
-    "kind": "Boundary",
-    "summary": "Examined a fixed learned-clause width cap w and an O(log n)-bit interface per component or stage. If those interfaces fully identify residual classes and there are polynomially many stages, distinct normalized clause insertions are O(n^w) and first visits are polynomial. A runtime proof still needs polynomial work between progress events. Lean checked the additive progress budget and positive_clause_cannot_drop_variable: a bare positive disjunction does not entail a positive clause omitting any original variable, witnessed by setting only that variable true. The width cap can prevent recording a shortened conflict description, and no universal interface or per-event cost bound was established."
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean checked the additive progress bound. With a fixed learned-clause width cap w, there are O(n^w) distinct normalized clause insertions. If O(log n)-bit interfaces fully identify residual classes within each of polynomially many stages, the number of first visits is polynomial too. Lean also checked positive_clause_cannot_drop_variable. Setting just the omitted variable to true satisfies the original positive disjunction and falsifies the shortened clause."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "A width cap can leave some conflicts without a short clause the solver can record. For arbitrary CNF, it remains open whether these interfaces fully identify residual classes and whether the solver can bound work between progress events by a polynomial."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Start with CNFs that have a supplied decomposition of logarithmic width. Define the residual key for each stage, prove in Lean that equal keys preserve the same remaining SAT decision, and bound key construction, cache lookups, and clause checks between progress events. Then test which guarantees survive when the solver must find the decomposition itself."
+      }
+    ]
   },
   {
     "timestamp": "2026-12-05T08:40:00Z",

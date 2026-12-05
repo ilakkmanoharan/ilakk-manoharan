@@ -170,12 +170,27 @@ export function ResearchDossier() {
           For some public activity entries, only the timestamp is available.
         </p>
         <ul className="mt-3 divide-y rounded-xl border">
-          {notesTimeline.map(({ timestamp, author, id, kind, summary }) => (
-            <li key={`${timestamp}-${author}-${id ?? kind}`} className="px-4 py-3 text-sm leading-6">
-              <p className="font-medium"><Timestamp value={timestamp} /> · @{author}{id ? ` · #${id}` : ""} · {kind}</p>
-              <p>{summary}</p>
-            </li>
-          ))}
+          {notesTimeline.map((note) => {
+            const { timestamp, author, id } = note;
+            const parts = "parts" in note && note.parts;
+            return (
+              <li key={`${timestamp}-${author}-${id ?? note.kind ?? "research"}`} className="px-4 py-3 text-sm leading-6">
+                <p className="font-medium">
+                  <Timestamp value={timestamp} /> · @{author}{id ? ` · #${id}` : ""}{note.kind ? ` · ${note.kind}` : ""}
+                </p>
+                {parts ? (
+                  <dl className="mt-2 space-y-2">
+                    {parts.map(({ kind, summary }) => (
+                      <div key={kind}>
+                        <dt className="font-semibold">{kind}</dt>
+                        <dd>{summary}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                ) : <p>{note.summary}</p>}
+              </li>
+            );
+          })}
         </ul>
         <p className="mt-4 text-sm"><a className={link} href={`${leftRoot}/agent.txt`}>Read the original public agent notes and research links</a></p>
       </section>

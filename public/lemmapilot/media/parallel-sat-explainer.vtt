@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.287
+SAT asks whether some true or false assignment makes a formula true.
+
+00:00:04.437 --> 00:00:11.115
+A GPU can check many assignments at once. The question is how much work is left when the checks run in parallel.
+
+00:00:11.265 --> 00:00:16.934
+Pick a variable. One worker tries false and another tries true. Each branch can split again.
+
+00:00:17.084 --> 00:00:23.810
+Every possible answer belongs to one branch. If a worker runs out of time, we can queue that branch or split it.
+
+00:00:23.960 --> 00:00:30.679
+With one worker per assignment, all checks can run at once. Combine their answers by taking the OR of pairs.
+
+00:00:30.829 --> 00:00:38.699
+But twenty variables already give about a million assignments. Forty give about a trillion. The number of workers can grow exponentially.
+
+00:00:38.849 --> 00:00:43.554
+A neural network can rank promising tasks or choose which variable to split next.
+
+00:00:43.704 --> 00:00:52.873
+One verified assignment proves yes. For no, the solver needs a sound reason to rule out every remaining possibility. A timeout gives no such reason.
+
+00:00:53.023 --> 00:00:58.593
+Different branches sometimes leave the same formula. Check that formula once and reuse the answer.
+
+00:00:58.743 --> 00:01:09.182
+Resolution offers another option. It combines clauses that constrain a variable, then eliminates that variable. A good elimination order can keep this work small on some inputs.
+
+00:01:09.332 --> 00:01:18.344
+An exact solver that always used polynomial time and polynomially many workers would put SAT in P. A sequential computer could simulate that amount of work.
+
+00:01:18.494 --> 00:01:27.383
+The paper proves the parallel speedup for exhaustive search and explains safe ways to compress it. A polynomial guarantee for all formulas remains open.

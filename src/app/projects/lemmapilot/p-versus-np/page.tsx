@@ -70,6 +70,22 @@ export default function Page() {
           </p>
         </section>
       </article>
+
+      <section className="mt-8 max-w-3xl" aria-labelledby="parallel-sat-video">
+        <h2 id="parallel-sat-video" className="font-heading text-2xl font-semibold">Video explanation</h2>
+        <video
+          controls
+          playsInline
+          preload="metadata"
+          poster="/lemmapilot/media/parallel-sat-explainer.jpg"
+          aria-labelledby="parallel-sat-video"
+          className="mt-3 aspect-video w-full rounded-lg bg-black"
+        >
+          <source src="/lemmapilot/media/parallel-sat-explainer.mp4" type="video/mp4" />
+          <track kind="captions" srcLang="en" label="English" src="/lemmapilot/media/parallel-sat-explainer.vtt" />
+          <a href="/lemmapilot/media/parallel-sat-explainer.mp4">Download the explainer video</a>
+        </video>
+      </section>
     </InterestPage>
   );
 }

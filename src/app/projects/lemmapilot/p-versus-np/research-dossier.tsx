@@ -120,6 +120,21 @@ export function ResearchDossier() {
           <li>In functional pigeonhole, choosing any hole for the first row leaves the same smaller grid after renaming. The merged row model counts <var>n</var>(<var>n</var> + 1)/2 hole choices across expanded grids.</li>
           <li>The adaptive frontier theorem gives at least 2<sup><var>d</var></sup> cache keys if both branches survive to depth <var>d</var> and all frontier residuals are pairwise non-isomorphic. A family forcing these conditions for every adaptive splitter remains open.</li>
         </ul>
+        <article className="mt-5 rounded-xl border p-4" aria-labelledby="tseitin-cache">
+          <h3 id="tseitin-cache" className="font-semibold">Asymmetric Tseitin formulas</h3>
+          <p className="mt-2 leading-7">
+            Lean verifies that the cubic Frucht graph has no nonidentity vertex automorphisms. In its
+            odd-charge Tseitin formula, assigning all three edges of a triangle true or all three false
+            leads to the same connected, labelled CNF after unit propagation. The two branches can
+            therefore share an exact cache key.
+          </p>
+          <p className="mt-2 leading-7">
+            Lean also counts exactly 2<sup><var>k</var></sup> distinct labelled charge vectors on a fixed
+            set of <var>k</var> edges that can be removed leaf by leaf. To prove a lower bound for every
+            adaptive splitter, we still need to show that sufficiently many such states are reached
+            and stay distinct after component decomposition and renaming.
+          </p>
+        </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
       <section id="research-notes" className={`mt-5 ${panel}`}>

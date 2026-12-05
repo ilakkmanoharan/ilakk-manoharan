@@ -254,6 +254,11 @@ export const otherNotes = [
 
 export const checkedResearch = [
   {
+    "sha": "2d5a56bd4468d2eeeaf0576c2752aad5eb7647a6",
+    "timestamp": "2026-12-05T17:14:42Z",
+    "subject": "Check asymmetric Tseitin cache collisions in Lean"
+  },
+  {
     "sha": "855817f18695e91ef53afc465a5808221c829da6",
     "timestamp": "2026-12-05T16:57:50Z",
     "subject": "Verify the adaptive renaming-cache frontier criterion"

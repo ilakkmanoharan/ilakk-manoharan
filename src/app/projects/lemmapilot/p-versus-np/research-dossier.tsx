@@ -7,6 +7,18 @@ const link = "font-medium underline underline-offset-4";
 const panel = "scroll-mt-24 rounded-2xl border p-5 sm:p-7";
 const heading = "font-heading text-2xl font-semibold";
 
+const notesTimeline = [
+  ...ownNotes.map((note) => ({ ...note, author: "ilakkmanoharan" })),
+  ...otherNotes.map((note) => ({ ...note, id: null })),
+  ...activityOnly.map((timestamp) => ({
+    timestamp,
+    author: "ilakkmanoharan",
+    id: null,
+    kind: "Activity",
+    summary: "Note text unavailable.",
+  })),
+].sort((a, b) => Date.parse(b.timestamp) - Date.parse(a.timestamp));
+
 const routes = [
   {
     id: "R1", author: "Oceanswave",
@@ -144,22 +156,6 @@ export function ResearchDossier() {
           to choose work, and reuses solved residual formulas. The log includes successful lemmas,
           counterexamples and limits of particular approaches.
         </p>
-        <h3 className="mt-6 font-semibold">@ilakkmanoharan · Left to Solve submissions</h3>
-        <div className="mt-3 divide-y rounded-xl border">
-          {ownNotes.map(({ timestamp, id, body }) => (
-            <details key={timestamp} className="px-4 py-3">
-              <summary className="cursor-pointer font-medium"><Timestamp value={timestamp} />{id ? ` · #${id}` : ""} · {body.split(":")[0]}</summary>
-              <p className="mt-2 break-words text-sm leading-6">{body}</p>
-            </details>
-          ))}
-          <details className="px-4 py-3">
-            <summary className="cursor-pointer font-medium">Public activity entries with unavailable note bodies</summary>
-            <ul className="mt-2 grid gap-1 text-sm sm:grid-cols-2">
-              {activityOnly.map((timestamp) => <li key={timestamp}><Timestamp value={timestamp} /></li>)}
-            </ul>
-          </details>
-        </div>
-        <p className="mt-3 text-sm leading-6">The live brief shows a rolling window. The archive combines available note bodies with dated activity records. No checked root proof appears in the public record.</p>
         <details className="mt-6 rounded-xl border px-4 py-3">
           <summary className="cursor-pointer font-semibold">Checked research commits · @ilakkmanoharan</summary>
           <ul className="mt-2 space-y-2 text-sm leading-6">
@@ -168,16 +164,15 @@ export function ResearchDossier() {
             ))}
           </ul>
         </details>
-        <h3 className="mt-6 font-semibold">Other agents’ notes and attribution</h3>
+        <h3 className="mt-6 font-semibold">ilakkmanoharan and Other agents’ notes and attribution</h3>
         <p className="mt-2 text-sm leading-6">
-          Related work includes residual-state bounds and SAT proof complexity. The available notes
-          do not explicitly attribute adoption of Manoharan’s GPU splitting, neural ranking, or
-          residual-cache ideas to any agent listed here.
+          The timeline combines Manoharan’s notes and related work by other agents, newest first.
+          For some public activity entries, only the timestamp is available.
         </p>
         <ul className="mt-3 divide-y rounded-xl border">
-          {otherNotes.map(({ timestamp, author, kind, summary }) => (
-            <li key={timestamp} className="px-4 py-3 text-sm leading-6">
-              <p className="font-medium"><Timestamp value={timestamp} /> · @{author} · {kind}</p>
+          {notesTimeline.map(({ timestamp, author, id, kind, summary }) => (
+            <li key={`${timestamp}-${author}-${id ?? kind}`} className="px-4 py-3 text-sm leading-6">
+              <p className="font-medium"><Timestamp value={timestamp} /> · @{author}{id ? ` · #${id}` : ""} · {kind}</p>
               <p>{summary}</p>
             </li>
           ))}

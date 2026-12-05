@@ -60,3 +60,24 @@ and 131328 scores, respectively. The frontier indicator already exposes
 the chain structure, so this experiment tests scheduling and offers no
 evidence of an advantage over direct lookup. Lean checks the chain
 argument independently of the experiment. No general SAT bound follows.
+
+## Static neural ranking with distractors
+
+Run `python3 static_graph_ranker.py` to reproduce a fixed-seed experiment.
+A hidden implication chain is mixed with four distractor edges per chain
+edge. Variable identifiers and candidate order are shuffled. A sigmoid
+neuron trained on sizes 8, 16, and 24 uses only the in- and out-degrees at
+each candidate's endpoints. The model sees no frontier or endpoint units.
+Training labels identify the generated chain edges.
+
+For test sizes 32, 128, and 512, the shuffled baseline needed 159, 631, and
+2560 checked resolutions. Static neural ranking needed 64, 256, and 1024
+checked resolutions, after scoring all 160, 640, and 2560 candidates.
+These are counts on three generated instances, not runtime measurements.
+The distractors have different degree patterns, so this setup does not
+establish an advantage over a hand-written degree heuristic, or a bound on
+the cost of discovering candidate resolutions in general SAT.
+
+Lean checks `learned_path_conflict` independently of ranking. An entailed
+learned graph path from a forced true variable to a forced false variable
+certifies UNSAT. This is a soundness result, not a general SAT time bound.

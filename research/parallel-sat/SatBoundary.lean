@@ -1150,3 +1150,25 @@ theorem hiddenChain_unsat (length guard : Nat) :
 #print axioms hiddenChain_unsat
 
 end SatBoundary.ImplicationCache
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+/-- Verify a found conflict path without trusting the order used to learn it. -/
+theorem learned_path_conflict {f learned : CNF} {source sink : Nat}
+    (sound : Entails f learned)
+    (start : [(source, true)] ∈ f) (stop : [(sink, false)] ∈ f)
+    (path : Path learned (source, true) (sink, true)) :
+    ¬ ∃ a, Satisfies a f := by
+  rintro ⟨a, ha⟩
+  have hs : a source = true := by simpa using ha _ start
+  have ht : a sink = false := by simpa using ha _ stop
+  have reached := path_sound path a (sound a ha) hs
+  change a sink = true at reached
+  rw [ht] at reached
+  contradiction
+
+#print axioms learned_path_conflict
+
+end SatBoundary.ImplicationCache

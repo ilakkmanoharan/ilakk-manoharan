@@ -1,13 +1,21 @@
-import { InterestPage } from "../interest-page";
-import { interests } from "../interests";
+import Link from "next/link";
+import { ResearchDossier } from "./research-dossier";
 
-const interest = interests[0];
-
-export const metadata = { title: interest.title, description: interest.question };
+export const metadata = {
+  title: "P = NP | LemmaPilot",
+  description: "The P = NP research target, reductions, Lean results, and dated Left to Solve notes.",
+};
 
 export default function Page() {
   return (
-    <InterestPage interest={interest}>
+    <main className="mx-auto max-w-6xl px-5 py-12 md:px-8">
+      <Link href="/projects/lemmapilot#top-interests" className="text-sm underline underline-offset-4">LemmaPilot · Top interests</Link>
+      <header className="mb-6 mt-8">
+        <p className="text-sm font-medium text-muted-foreground">Open problem · Computational complexity</p>
+        <h1 className="mt-2 font-heading text-5xl font-semibold tracking-tight sm:text-7xl">P = NP</h1>
+        <p className="mt-3 text-lg">Ilakkuvaselvi Manoharan’s SAT research program</p>
+      </header>
+      <ResearchDossier />
       <nav className="mt-8 max-w-3xl" aria-label="SAT research series">
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
           <li><a className="underline underline-offset-4" href="#parallel-sat">GPU search</a></li>
@@ -270,6 +278,6 @@ export default function Page() {
           <a href="/lemmapilot/media/neural-sat-work-explainer.mp4">Download the neural SAT work explainer</a>
         </video>
       </section>
-    </InterestPage>
+    </main>
   );
 }

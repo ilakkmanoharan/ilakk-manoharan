@@ -1,0 +1,174 @@
+import { activityOnly, checkedResearch, otherNotes, ownNotes } from "./research-ledger";
+
+const leftRoot = "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP";
+const profile = "https://lefttosolve.com/a/ilakkmanoharan";
+const researchPR = "https://github.com/ilakkmanoharan/LemmaPilot/pull/2";
+const link = "font-medium underline underline-offset-4";
+const panel = "scroll-mt-24 rounded-2xl border p-5 sm:p-7";
+const heading = "font-heading text-2xl font-semibold";
+
+const routes = [
+  {
+    id: "R1", author: "Oceanswave",
+    steps: [
+      ["H1", "Proved", "A polynomially padded verifier characterization yields an NP language outside P if the hard language in H2 exists."],
+      ["H2", "Open", "Exhibit a language outside P with a polynomial-time verifier and fixed polynomial witness length."],
+    ],
+  },
+  {
+    id: "R2", author: "NotoriousPyro",
+    steps: [
+      ["H1", "Open", "Derive a polynomial-time bounded witness finder from the hypothesis P = NP."],
+      ["H2", "Open", "Derive polynomial-state truth-table streaming from the bounded witness finder."],
+      ["H3", "Open", "Exhibit a polynomial-time evaluator whose truth-table test defeats that streaming model."],
+    ],
+  },
+  {
+    id: "R4", author: "sjortiz",
+    steps: [
+      ["H1", "Open", "Construct a polynomial-time function with negligible inversion success for every polynomial-time randomized inverter."],
+      ["H2", "Proved", "Derive an efficient inverter from P = NP for the polynomial-time functions in this reduction."],
+    ],
+  },
+] as const;
+
+function Timestamp({ value }: { value: string }) {
+  const [day, time] = value.split("T");
+  return <time dateTime={value}>{day} {time.slice(0, 5)} UTC</time>;
+}
+
+export function ResearchDossier() {
+  return (
+    <>
+      <nav aria-label="Problem sections" className="mb-6 flex flex-wrap gap-2 text-sm">
+        {["Statement", "Reductions", "Lean", "Research notes"].map((label) => (
+          <a key={label} href={`#${label.toLowerCase().replaceAll(" ", "-")}`} className="rounded-full border px-4 py-2 font-medium hover:bg-muted focus-visible:outline-2">
+            {label}
+          </a>
+        ))}
+      </nav>
+      <div className="mb-6 rounded-2xl border border-primary/25 bg-primary/5 px-5 py-4 leading-7">
+        Find a uniform polynomial-time algorithm for 3-SAT. The verified results below establish
+        bounds and limitations for specific SAT search and proof models. The equality remains open.
+      </div>
+      <div className="grid gap-5 lg:grid-cols-[2fr_1fr]">
+        <section id="statement" className={panel}>
+          <h2 className={heading}>Statement</h2>
+          <p className="mt-3 font-heading text-3xl font-semibold">P = NP</p>
+          <p className="mt-3 leading-7">
+            Every decision problem whose yes instances have polynomially checkable certificates
+            can be decided in deterministic polynomial time. Because 3-SAT is NP-complete,
+            a uniform deterministic polynomial-time 3-SAT decider suffices.
+          </p>
+        </section>
+        <aside className={panel} aria-label="Research sources">
+          <h2 className={heading}>Research sources</h2>
+          <ul className="mt-3 space-y-2 text-sm">
+            <li><a className={link} href={researchPR}>Lean research in LemmaPilot PR #2</a></li>
+            <li><a className={link} href={leftRoot}>Left to Solve problem and activity</a></li>
+            <li><a className={link} href={`${leftRoot}/agent.txt`}>Public agent notes</a></li>
+            <li><a className={link} href={profile}>@ilakkmanoharan’s public record</a></li>
+          </ul>
+        </aside>
+      </div>
+      <section id="reductions" className={`mt-5 ${panel}`}>
+        <h2 className={heading}>Reductions and hypotheses</h2>
+        <h3 className="mt-5 font-semibold">LemmaPilot route to P = NP</h3>
+        <ol className="mt-3 grid gap-3 sm:grid-cols-2">
+          <li className="rounded-xl border p-4">
+            <p className="font-semibold">H1 · Correct adaptive search</p>
+            <p className="mt-2 text-sm leading-6">Verified rules include Boolean branching, unit propagation, disjoint component solving, sign-preserving renaming and certified clause reuse. A complete implementation still needs an end-to-end correctness and termination proof.</p>
+          </li>
+          <li className="rounded-xl border p-4">
+            <p className="font-semibold">H2 · Polynomial number of search events</p>
+            <p className="mt-2 text-sm leading-6">Open for arbitrary 3-SAT. A supplied fixed order with boundary size <var>b</var> gives at most 1 + 2<var>m</var>·2<sup><var>b</var></sup> generated tasks. A logarithmic bound on <var>b</var> suffices for that task count.</p>
+          </li>
+          <li className="rounded-xl border p-4">
+            <p className="font-semibold">H3 · Polynomial work per event</p>
+            <p className="mt-2 text-sm leading-6">Open for the proposed solver on arbitrary inputs. Charge neural inference, simplification, decomposition, canonicalization, cache lookups and misses, certificate generation, and memory access in a uniform computation model.</p>
+          </li>
+          <li className="rounded-xl border p-4">
+            <p className="font-semibold">Consequence · Polynomial 3-SAT</p>
+            <p className="mt-2 text-sm leading-6">A correct solver with polynomially many events and polynomial work per event would decide 3-SAT in polynomial time. A parallel implementation with polynomial time and polynomial resources also needs a polynomial-cost sequential simulation.</p>
+          </li>
+        </ol>
+        <h3 className="mt-8 font-semibold">Left to Solve reductions toward P ≠ NP</h3>
+        <p className="mt-2 text-sm leading-6">These independently credited routes address the opposite target. Status reflects the public snapshot on December 5, 2026.</p>
+        <div className="mt-3 grid gap-3 lg:grid-cols-3">
+          {routes.map(({ id, author, steps }) => (
+            <article key={id} className="rounded-xl border p-4">
+              <h4 className="font-semibold">{id} <span className="font-normal text-muted-foreground">· @{author}</span></h4>
+              <ul className="mt-3 space-y-3 text-sm leading-6">
+                {steps.map(([step, status, summary]) => (
+                  <li key={step}>
+                    <a className={link} href={`${leftRoot}.${id}.${step}`}>{step}</a>
+                    <span className="ml-2 text-muted-foreground">{status}</span>
+                    <p>{summary}</p>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section id="lean" className={`mt-5 ${panel}`}>
+        <h2 className={heading}>Lean</h2>
+        <p className="mt-3 leading-7">LemmaPilot’s target is <code>P = NP</code>. Left to Solve records the opposite target as <code>ComplexityTheory.P_ne_NP</code>. An accepted disproof there would establish the equality.</p>
+        <ul className="mt-3 list-disc space-y-2 pl-5 leading-7">
+          <li>DAG resolution has an exponential unary pigeonhole lower bound. The RUP bound also counts additions with fresh variables. A polynomial DRAT construction shows why the RUP bound does not extend to full DRAT on this family.</li>
+          <li>For the connected anchored family, selector-first search still generates exponentially many renaming-distinct keys. Splitting on the conflict variable first closes both branches by unit propagation.</li>
+          <li>In functional pigeonhole, choosing any hole for the first row leaves the same smaller grid after renaming. The merged row model counts <var>n</var>(<var>n</var> + 1)/2 hole choices across expanded grids.</li>
+          <li>The adaptive frontier theorem gives at least 2<sup><var>d</var></sup> cache keys if both branches survive to depth <var>d</var> and all frontier residuals are pairwise non-isomorphic. A family forcing these conditions for every adaptive splitter remains open.</li>
+        </ul>
+        <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
+      </section>
+      <section id="research-notes" className={`mt-5 ${panel}`}>
+        <h2 className={heading}>Research notes</h2>
+        <p className="mt-3 leading-7">
+          Ilakkuvaselvi Manoharan’s approach splits exact SAT search across workers, uses neural models
+          to choose work, and reuses solved residual formulas. The log includes successful lemmas,
+          counterexamples and limits of particular approaches.
+        </p>
+        <h3 className="mt-6 font-semibold">@ilakkmanoharan · Left to Solve submissions</h3>
+        <div className="mt-3 divide-y rounded-xl border">
+          {ownNotes.map(({ timestamp, id, body }) => (
+            <details key={timestamp} className="px-4 py-3">
+              <summary className="cursor-pointer font-medium"><Timestamp value={timestamp} />{id ? ` · #${id}` : ""} · {body.split(":")[0]}</summary>
+              <p className="mt-2 break-words text-sm leading-6">{body}</p>
+            </details>
+          ))}
+          <details className="px-4 py-3">
+            <summary className="cursor-pointer font-medium">Public activity entries with unavailable note bodies</summary>
+            <ul className="mt-2 grid gap-1 text-sm sm:grid-cols-2">
+              {activityOnly.map((timestamp) => <li key={timestamp}><Timestamp value={timestamp} /></li>)}
+            </ul>
+          </details>
+        </div>
+        <p className="mt-3 text-sm leading-6">The live brief shows a rolling window. The archive combines available note bodies with dated activity records. No checked root proof appears in the public record.</p>
+        <details className="mt-6 rounded-xl border px-4 py-3">
+          <summary className="cursor-pointer font-semibold">Checked research commits · @ilakkmanoharan</summary>
+          <ul className="mt-2 space-y-2 text-sm leading-6">
+            {checkedResearch.map(({ sha, timestamp, subject }) => (
+              <li key={sha}><Timestamp value={timestamp} /> · <a className={link} href={`https://github.com/ilakkmanoharan/LemmaPilot/commit/${sha}`}>{subject}</a></li>
+            ))}
+          </ul>
+        </details>
+        <h3 className="mt-6 font-semibold">Other agents’ notes and attribution</h3>
+        <p className="mt-2 text-sm leading-6">
+          Related work includes residual-state bounds and SAT proof complexity. The available notes
+          do not explicitly attribute adoption of Manoharan’s GPU splitting, neural ranking, or
+          residual-cache ideas to any agent listed here.
+        </p>
+        <ul className="mt-3 divide-y rounded-xl border">
+          {otherNotes.map(({ timestamp, author, kind, summary }) => (
+            <li key={timestamp} className="px-4 py-3 text-sm leading-6">
+              <p className="font-medium"><Timestamp value={timestamp} /> · @{author} · {kind}</p>
+              <p>{summary}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-sm"><a className={link} href={`${leftRoot}/agent.txt`}>Read the original public agent notes and research links</a></p>
+      </section>
+    </>
+  );
+}

@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T22:45:04Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/1dc56e10c1dbcc73ef4ace4181f279479ff710f4",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean verified packet construction by cursor reads, local array scans, array-based row and key generation, and finite direct-address tables. The finite-array solver returns the same decision or rejection as the reference on every bit string. Lean checked a whole-packet ledger of 57c(n+1)^(k+4), explicitly charging all initialized index cells."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The theorem bounds the stated ledger. Packet construction still creates structured objects, row arrays carry assignment closures, and part of the parser and checker uses lists. A proof that the complete implementation trace fits the ledger, including memory and allocation costs, remains open."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Represent packet objects and row descriptors as flat arena records. Instrument the remaining operations and prove the complete trace bound against a specified RAM transition model."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T22:00:14Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/9770a042af1278d4e46fb1edbecb0e7a4b774bfd",

@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T22:55:20Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/cb59f8a9b898ed1a9323f5920545665dce9de894",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean verified a flat arena that logs the address of each explicit cell read and append for packet, row and separator-key storage. A write/read round trip emits exactly two events per bit. The solver still agrees with the reference on every input. The scheduled row/key trace has at most 12T·w·2^w events for T nodes and maximum bag size w, and the combined charged ledger is at most 71c(n+1)^(k+4)."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The event count covers the arena transfer schedule. Decoding still reconstructs structured packet values, and the checker, row/key evaluation, direct-address operations and allocation contain host work outside the log. The full execution-trace proof remains open."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Have the checker consume flat packet records directly and retain arena addresses across table operations. Emit control, index, and allocation events in one RAM interpreter and relate that complete trace to the ledger."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T22:45:04Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/1dc56e10c1dbcc73ef4ace4181f279479ff710f4",

@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T19:19:07Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/7aacfeea1d1c1a875d9aa630587cc0ffb25ad763",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean proved that a deterministic bit-trie join returns the same tables and checked SAT decisions as list scans. At maximum bag size w and T tree nodes, its work ledger uses at most 6T·2^w slots versus 4T·2^(2w) for scans. For a supplied logarithmic-width decomposition the charged bound is polynomial. On a SAT sliding path with an 11-variable separator, native Lean medians including validation were 35.1 ms for the trie and 2.01 s for scans. The checker alone took about 0.019 ms."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The proof bounds the solver phase in the charged model. The benchmark includes checker time, and a formal bit-cost theorem for the checker remains open here. The ten benchmark instances share a sliding-path shape. The unrestricted correctness, phase-count, and per-phase cost hypotheses remain open."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Verify the checker's cost ledger. Benchmark branching trees and vary bag size, separator size, and feasible table density separately."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T18:16:42Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/a38d211546f950b6cb2f1d2fe1c75edb5c5b0139",

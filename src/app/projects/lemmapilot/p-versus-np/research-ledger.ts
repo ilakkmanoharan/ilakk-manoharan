@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T22:00:14Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/9770a042af1278d4e46fb1edbecb0e7a4b774bfd",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Lean verified an explicit grammar stack, a checker worklist, and a sparse bit-addressed RAM for trie terminal cells. Interpreting each edge’s RAM trace yields the same answers as trie lookup, and the solver returns the same decision as the encoded solver. Grammar steps, checker node visits, and RAM reads and writes together fit the existing 55(n+1)^(k+4) ledger, with a full bit-address charge per RAM event."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The trace covers parser grammar checks, checker scheduling, and RAM index operations. Packet construction, local checker scans, row and key generation, and a concrete RAM implementation remain outside the trace. The end-to-end machine bound remains open."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Have the parser stack construct packet cells directly. Instrument the local checker and row/key routines, then prove that the explicit address interface has an implementation within the combined ledger."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T21:47:40Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/43f3955565a5287d439940333d6f10382150cc01",

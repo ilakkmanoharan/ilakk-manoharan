@@ -4,7 +4,7 @@ import { activityOnly, checkedResearch, otherNotes, ownNotes } from "./research-
 const leftRoot = "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP";
 const profile = "https://lefttosolve.com/a/ilakkmanoharan";
 const researchPR = "https://github.com/ilakkmanoharan/LemmaPilot/pull/2";
-const cookLevinBridge = "https://github.com/ilakkmanoharan/LemmaPilot/tree/e2c2eab4f90bfeb234fe6b841566db3f019b0194/research/pnp-cook-levin-bridge";
+const cookLevinBridge = "https://github.com/ilakkmanoharan/LemmaPilot/tree/1c6a04a6e457dca9fc1ce4fd86edbd44f734b871/research/pnp-cook-levin-bridge";
 const link = "font-medium underline underline-offset-4";
 const panel = "scroll-mt-24 rounded-2xl border p-5 sm:p-7";
 const heading = "font-heading text-2xl font-semibold";
@@ -111,7 +111,10 @@ export function ResearchDossier() {
           On December 5, 2026, Lean 4.33.1 checked the conclusion <code>P = NP</code> from two explicit premises for a concrete encoded <code>ThreeSAT</code> language. The language must be NP-hard by polynomial-time reductions and have a polynomial-time decider. The proof imports Left to Solve’s pinned definitions and uses a port of Joshua Tan’s TM2 composition proof and AItoBit’s proof of <code>P ⊆ NP</code>.
         </p>
         <p className="mt-2 text-sm leading-6">
-          Tan’s full tableau proof also checks on the pinned toolchain in its original verifier model. Lean checked the verifier’s bitstring recoding and its exact length. To derive NP-hardness for this 3-SAT encoding, two adapters remain. The input adapter must preserve the original polynomial witness bound and run in polynomial time. The output adapter must convert the dense tableau to width-three CNF in polynomial time and preserve satisfiability.
+          Tan’s full tableau proof checks on the pinned toolchain in its original verifier model. Lean now checks a TM2 input recoder that takes at most 4n + 2 transitions for n tagged symbols, and its composition with the original verifier. It also checks that enforcing the original witness bound preserves the language under the tableau’s larger cap, with a separate case for empty inputs.
+        </p>
+        <p className="mt-2 text-sm leading-6">
+          Lean verified a finite program for evaluating the witness polynomial from a preloaded length and a separate machine for comparing unary lengths. The remaining input-side proof must connect length extraction, these routines and dispatch to the original verifier in one polynomial-time machine. The output adapter must still convert the dense tableau to width-three CNF in polynomial time and preserve satisfiability.
         </p>
         <p className="mt-2 text-sm"><a className={link} href={cookLevinBridge}>Lean source, axiom audit and reproduction steps</a></p>
         <h3 className="mt-8 font-semibold">Left to Solve reductions toward P ≠ NP</h3>

@@ -86,6 +86,60 @@ export default function Page() {
           <a href="/lemmapilot/media/parallel-sat-explainer.mp4">Download the explainer video</a>
         </video>
       </section>
+
+      <article className="mt-12 max-w-3xl space-y-6 border-t pt-8 leading-7" aria-labelledby="certified-clause-learning">
+        <header>
+          <h2 id="certified-clause-learning" className="font-heading text-3xl font-semibold">
+            Certified Clause Learning and Neural Ranking in SAT Search
+          </h2>
+          <p className="mt-3">
+            Ilakkuvaselvi Manoharan’s third SAT note builds on <cite>Parallel SAT Search with GPU Workers</cite>
+            {" "}and <cite>Residual Compression in SAT Search and the P versus NP Problem</cite>. It asks
+            which search decisions a solver can safely reuse, and whether a neural ranker can find useful
+            clauses sooner.
+          </p>
+          <p className="mt-3 text-sm">
+            <a
+              className="font-medium underline underline-offset-4"
+              href="https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat"
+            >
+              Read Certified Clause Learning and Neural Ranking in SAT Search on SciLayer
+            </a>
+          </p>
+        </header>
+
+        <section className="space-y-3">
+          <h3 className="font-heading text-xl font-semibold">Learning clauses and reusing conflicts</h3>
+          <p>
+            A partial assignment can leave a smaller formula, called a residual. If a solver has already
+            proved a residual unsatisfiable, it can sometimes reuse that result after renaming variables
+            and checking how the clauses relate. Lean verifies the rules for this reuse, for removing
+            branches that violate learned clauses, and for certifying conflicts with paths through an
+            implication graph.
+          </p>
+          <p>
+            In one example, two wider clauses hide each link of an implication chain. Resolution exposes
+            the links, and the recovered chain connects a variable forced true to one forced false. The
+            path certifies that the formula is unsatisfiable.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h3 className="font-heading text-xl font-semibold">What the neural ranker learned</h3>
+          <p>
+            A ranker that saw only the number of edges entering and leaving each endpoint found a conflict
+            with fewer checked resolutions on three generated instances. Its advantage disappeared when
+            the distractor chains had the same degree features as the conflicting chain. On the
+            512-link matched instances, the neural ranker and a simple degree heuristic both averaged
+            about 2,557 checked resolutions over 20 runs.
+          </p>
+          <p>
+            These experiments measure checked resolutions on generated instances. The broader question
+            remains whether an exact solver can find, rank, and verify its candidates within a
+            polynomial worst-case work bound on every SAT input.
+          </p>
+        </section>
+      </article>
     </InterestPage>
   );
 }

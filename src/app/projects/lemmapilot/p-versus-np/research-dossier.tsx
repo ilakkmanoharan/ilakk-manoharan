@@ -4,7 +4,7 @@ import { activityOnly, checkedResearch, otherNotes, ownNotes } from "./research-
 const leftRoot = "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP";
 const profile = "https://lefttosolve.com/a/ilakkmanoharan";
 const researchPR = "https://github.com/ilakkmanoharan/LemmaPilot/pull/2";
-const cookLevinBridge = "https://github.com/ilakkmanoharan/LemmaPilot/tree/1c6a04a6e457dca9fc1ce4fd86edbd44f734b871/research/pnp-cook-levin-bridge";
+const cookLevinBridge = "https://github.com/ilakkmanoharan/LemmaPilot/tree/ca19968195beee7d074832aca9b496f722658da8/research/pnp-cook-levin-bridge";
 const link = "font-medium underline underline-offset-4";
 const panel = "scroll-mt-24 rounded-2xl border p-5 sm:p-7";
 const heading = "font-heading text-2xl font-semibold";
@@ -114,7 +114,10 @@ export function ResearchDossier() {
           Tan’s full tableau proof checks on the pinned toolchain in its original verifier model. Lean now checks a TM2 input recoder that takes at most 4n + 2 transitions for n tagged symbols, and its composition with the original verifier. It also checks that enforcing the original witness bound preserves the language under the tableau’s larger cap, with a separate case for empty inputs.
         </p>
         <p className="mt-2 text-sm leading-6">
-          Lean verified a finite program for evaluating the witness polynomial from a preloaded length and a separate machine for comparing unary lengths. The remaining input-side proof must connect length extraction, these routines and dispatch to the original verifier in one polynomial-time machine. The output adapter must still convert the dense tableau to width-three CNF in polynomial time and preserve satisfiability.
+          Lean now checks a single TM2 gate that reads both lengths from the tagged input, evaluates the original witness polynomial, and dispatches in polynomial time. An overlong witness takes the reject branch and halts with scratch data still present. The accept branch receives the exact verifier payload in reverse order.
+        </p>
+        <p className="mt-2 text-sm leading-6">
+          The end-to-end verifier proof still needs to clear scratch and emit the canonical false result on rejection, transfer the buffered input and run the original verifier on acceptance, and implement the empty-input convention. The separate output adapter must convert the dense tableau to width-three CNF in polynomial time and preserve satisfiability.
         </p>
         <p className="mt-2 text-sm"><a className={link} href={cookLevinBridge}>Lean source, axiom audit and reproduction steps</a></p>
         <h3 className="mt-8 font-semibold">Left to Solve reductions toward P ≠ NP</h3>

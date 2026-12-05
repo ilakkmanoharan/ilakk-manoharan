@@ -383,6 +383,11 @@ export const otherNotes = [
 
 export const checkedResearch = [
   {
+    "sha": "fce3dfea8116fbe4d4af18544f088135fe2c7667",
+    "timestamp": "2026-12-05T21:07:47Z",
+    "subject": "Check robust-asymmetry bounds on Tseitin residual alignments"
+  },
+  {
     "sha": "01307c9c154baf0efc31cf813adc6d28b28ab23f",
     "timestamp": "2026-12-05T20:28:30Z",
     "subject": "Check Tseitin alignment counts and a rigid-root collision"

@@ -243,6 +243,36 @@ export function ResearchDossier() {
             vertex and maps only two original edges to nonedges.
           </p>
         </article>
+        <article className="mt-5 rounded-xl border p-4 sm:p-5" aria-labelledby="tseitin-robust-alignment">
+          <h3 id="tseitin-robust-alignment" className="scroll-mt-24 font-heading text-xl font-semibold">
+            Robust asymmetry bounds actual residual alignments
+          </h3>
+          <p className="mt-2 leading-7">
+            Suppose a permutation loses at least γ original edges per vertex it moves. After
+            {" "}<var>k</var> deletions with at most <var>m</var> exterior edges, an alignment
+            moves at most <var>s</var> = ⌊(<var>k</var> + <var>m</var>)/γ⌋ vertices.
+            If the connected residual has <var>u</var> vertices and <var>s</var> &lt; <var>u</var>,
+            at least one residual vertex keeps its label.
+          </p>
+          <p className="mt-2 leading-7">
+            For a fixed set of <var>j</var> moved vertices, follow residual edges from the
+            fixed labels. Each step has at most <var>d</var> possible images in a
+            maximum-degree-<var>d</var> host, so there are at most <var>d</var><sup><var>j</var></sup>
+            {" "}embeddings for that set. Lean checks the summed bound
+            {" "}<var>W</var> = ∑<sub>j≤s</sub> binom(<var>u</var>,<var>j</var>)<var>d</var><sup><var>j</var></sup>
+            {" "}and the resulting <var>W</var>·2<sup><var>m</var></sup> bound on aligned deletion classes.
+          </p>
+          <p className="mt-2 leading-7">
+            An exponential cache lower bound still requires the support, exterior-deletion,
+            and cycle-space losses together to stay below the history exponent for every splitter.
+            For cubic graphs with γ ≤ 3, Lean checks that this particular upper estimate
+            already reaches 2<sup>⌊<var>k</var>/3⌋</sup> in the proper-support regime, before
+            adding either of the other losses. A sharper count of actual alignments is needed.
+          </p>
+          <p className="mt-3 text-sm">
+            <a className={link} href="https://doi.org/10.4230/LIPIcs.CCC.2021.12">Robustly self-ordered expander constructions</a>
+          </p>
+        </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
       <section id="research-notes" className={`mt-5 ${panel}`}>

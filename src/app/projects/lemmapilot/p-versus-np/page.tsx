@@ -6,5 +6,70 @@ const interest = interests[0];
 export const metadata = { title: interest.title, description: interest.question };
 
 export default function Page() {
-  return <InterestPage interest={interest} />;
+  return (
+    <InterestPage interest={interest}>
+      <article className="mt-12 max-w-3xl space-y-6 border-t pt-8 leading-7" aria-labelledby="parallel-sat">
+        <header>
+          <h2 id="parallel-sat" className="font-heading text-3xl font-semibold">Can GPUs make SAT easy?</h2>
+          <p className="mt-3">
+            In <cite>Parallel SAT Search with GPU Workers</cite>, Ilakkuvaselvi Manoharan asks what happens
+            when we use GPUs to check many possible solutions at once. The paper shows how parallel
+            search can reduce waiting time and explains what it would take to reduce the total work.
+          </p>
+          <p className="mt-3 text-sm">
+            <a className="font-medium underline underline-offset-4" href="https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers">
+              Read Parallel SAT Search with GPU Workers on SciLayer
+            </a>
+          </p>
+        </header>
+
+        <section className="space-y-3">
+          <h3 className="font-heading text-xl font-semibold">Splitting the search across GPU workers</h3>
+          <p>
+            SAT asks whether assigning true or false to the variables in a Boolean formula can make the
+            whole formula true. A solver can choose an unassigned variable and create two tasks, one for
+            each value. Every satisfying assignment belongs to one of those branches, so the split
+            preserves every possible solution.
+          </p>
+          <p>
+            The paper proposes giving GPU workers a time budget and splitting unfinished tasks into smaller
+            ones. A neural network could rank branches or help choose the next variable. When a worker
+            reaches its time limit, the solver can queue the unresolved task or split it again. One verified
+            assignment settles a satisfiable instance. For an unsatisfiable instance, the solver must rule
+            out every remaining branch.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h3 className="font-heading text-xl font-semibold">Shorter runtime can still take exponential work</h3>
+          <p>
+            A formula with <var>m</var> variables has 2<sup><var>m</var></sup> complete assignments.
+            With one worker per assignment, the solver can check them simultaneously and combine the
+            results in <var>m</var> more rounds by taking the OR of pairs of results. This gives polynomial
+            parallel time with exponentially many workers. Going from 20 variables to 40 multiplies the
+            number of assignments by more than a million.
+          </p>
+          <p>
+            The paper studies two ways to reduce the work. <strong>Residual merging</strong> combines
+            branches that leave the same formula after substitution. <strong>Resolution</strong> eliminates
+            a variable by combining clauses that can force it to take conflicting values. Both preserve
+            satisfiability. The paper proves a polynomial bound for resolution when a suitable variable
+            order keeps the number of interacting variables small.
+          </p>
+        </section>
+
+        <section className="space-y-3">
+          <h3 className="font-heading text-xl font-semibold">What would settle P versus NP?</h3>
+          <p>
+            An exact SAT solver that used both polynomial parallel time and polynomially many processors
+            on every input would prove P = NP. A sequential computer could simulate that amount of
+            parallel work in polynomial time. The paper identifies a condition that would give this result.
+            After each round, compress the search while preserving whether any satisfying assignment exists
+            and keep the compression itself within polynomial resource bounds. GPU scheduling and neural
+            guidance give ways to organize the search. The worst-case compression guarantee remains open.
+          </p>
+        </section>
+      </article>
+    </InterestPage>
+  );
 }

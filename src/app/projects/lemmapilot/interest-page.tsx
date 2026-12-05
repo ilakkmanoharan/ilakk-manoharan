@@ -1,8 +1,9 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { InterestAnimation } from "./interest-animation";
 import type { Interest } from "./interests";
 
-export function InterestPage({ interest }: { interest: Interest }) {
+export function InterestPage({ interest, children }: { interest: Interest; children?: ReactNode }) {
   return (
     <main className="mx-auto max-w-5xl px-5 py-12 md:px-8 md:py-16">
       <Link href="/projects/lemmapilot#top-interests" className="text-sm underline underline-offset-4">
@@ -24,6 +25,7 @@ export function InterestPage({ interest }: { interest: Interest }) {
           ))}
         </ul>
       </section>
+      {children}
     </main>
   );
 }

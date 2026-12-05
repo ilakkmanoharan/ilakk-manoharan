@@ -277,6 +277,11 @@ export default function Page() {
           <track kind="captions" srcLang="en" label="English" src="/lemmapilot/media/neural-sat-work-explainer.vtt" />
           <a href="/lemmapilot/media/neural-sat-work-explainer.mp4">Download the neural SAT work explainer</a>
         </video>
+        <p className="mt-3 text-sm">
+          <a className="font-medium underline underline-offset-4" href="https://youtu.be/zvQTQDq8ok0">
+            Watch the neural SAT explainer on YouTube
+          </a>
+        </p>
       </section>
     </main>
   );

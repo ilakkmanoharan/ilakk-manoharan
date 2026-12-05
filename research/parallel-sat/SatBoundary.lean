@@ -1058,3 +1058,29 @@ theorem dense_boundary (f : CNF) (assigned : Nat → Bool)
 #print axioms dense_boundary
 
 end SatBoundary.AdaptiveOrdering
+
+namespace SatBoundary.AdaptiveOrdering
+
+open ResidualSubsumption
+
+/-- A variable that occurs only with one polarity can be set to satisfy
+    that polarity without losing an existing satisfying assignment. -/
+theorem set_pure_literal (f : CNF) (v : Nat) (polarity : Bool)
+    (pure : ∀ c ∈ f, ∀ l ∈ c, l.1 = v → l.2 = polarity) :
+    (∃ a, Satisfies a f) ↔ (∃ a, Satisfies a f ∧ a v = polarity) := by
+  constructor
+  · rintro ⟨a, ha⟩
+    let b : Assignment := fun u => if u = v then polarity else a u
+    refine ⟨b, ?_, by simp [b]⟩
+    intro c hc
+    obtain ⟨l, hl, hv⟩ := ha c hc
+    refine ⟨l, hl, ?_⟩
+    by_cases eq : l.1 = v
+    · simpa [b, eq] using (pure c hc l hl eq).symm
+    · simpa [b, eq] using hv
+  · rintro ⟨a, h, _⟩
+    exact ⟨a, h⟩
+
+#print axioms set_pure_literal
+
+end SatBoundary.AdaptiveOrdering

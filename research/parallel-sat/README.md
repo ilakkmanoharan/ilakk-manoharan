@@ -13,3 +13,17 @@ SAT algorithms or on the number of residual classes an algorithm must visit.
 
 Related work: [Parallel SAT Search with GPU Workers](https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers).
 The main Left to Solve target remains open.
+
+## Simplification before adaptive branching
+
+Lean checked `SatBoundary.AdaptiveOrdering.set_pure_literal`. If a variable
+occurs in only one polarity, assigning it to satisfy that polarity preserves
+satisfiability. Repeated scans take polynomial work because each successful
+pass eliminates a variable.
+
+On the dense all-positive pair family above, every variable is pure. The
+solver can therefore settle the input before branching. The eight ternary
+clauses in the padded binary-conflict example have no pure literal, no unit
+clause, and no strict clause-subsumption deletion. These simplifications can
+stall on an unsatisfiable residual. The result gives no universal bound on
+subsequent branching or total work.

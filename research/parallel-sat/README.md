@@ -142,3 +142,21 @@ variable, and after the block is assigned both leave the same outside
 condition. Unit propagation can bypass this lookahead limit on equalities.
 No universal bound on the number of visited residuals or total work was
 established.
+
+## Unit propagation and two-step lookahead on XOR triples
+
+Run `python3 parity_lookahead.py`. The input is independent ternary XOR
+blocks encoded as CNF. Unit propagation stalls at the root and after
+one split. Probing a second split on either remaining variable of the
+same block exposes equal propagated residuals across the first branches.
+Lean checks the relevant Boolean identities in `xor_one_choice_stalls`
+and `xor_two_choices_merge`. The Python experiment separately checks
+the absence of unit clauses and the two matching candidates on each run.
+
+Over 20 seeds at sizes 4, 16, and 32 blocks, shuffled order selected a
+merge candidate first 4, 2, and 0 times. The sigmoid ranker selected one
+20 times at each size, after probing 11, 47, and 95 candidates per trial.
+Its input feature is the computed merge indicator, so a direct rule
+using the same indicator performs the same ranking. The test measures
+one decision on generated satisfiable formulas and does not bound total
+solver work on general SAT inputs.

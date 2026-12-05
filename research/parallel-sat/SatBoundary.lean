@@ -1316,3 +1316,19 @@ theorem equality_block_merges_at_end {α : Type} (remaining : α → Prop)
 #print axioms equality_block_merges_at_end
 
 end SatBoundary.AdaptiveOrdering
+
+namespace SatBoundary.AdaptiveOrdering
+
+/-- One assignment leaves either partner value possible in an XOR constraint. -/
+theorem xor_one_choice_stalls (x y : Bool) :
+    ∃ z, (x != y) = z := ⟨x != y, rfl⟩
+
+/-- Complementing both chosen inputs leaves the forced output unchanged. -/
+theorem xor_two_choices_merge (x y : Bool) :
+    ((!x) != (!y)) = (x != y) := by
+  cases x <;> cases y <;> decide
+
+#print axioms xor_one_choice_stalls
+#print axioms xor_two_choices_merge
+
+end SatBoundary.AdaptiveOrdering

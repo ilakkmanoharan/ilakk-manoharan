@@ -188,6 +188,9 @@ export function ResearchDossier() {
                     ))}
                   </dl>
                 ) : <p>{note.summary}</p>}
+                {"source" in note && note.source && (
+                  <p className="mt-2"><a className={link} href={note.source}>View the Lean proof and research notes on GitHub</a></p>
+                )}
               </li>
             );
           })}

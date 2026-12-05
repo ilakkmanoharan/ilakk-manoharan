@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-05T17:37:58Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/d99a3ecf65d258e6eaeb1193333c8269c0a69f26",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Following up on the 08:41 UTC plan, Lean checked an exact SAT solver for a supplied binary tree decomposition. At a given node, two assignments with the same bag key have the same subtree SAT decision. The root table decides satisfiability. If the maximum bag size is at most k·floor(log₂(n+1)) for fixed k and combined input size n, the list-scan model gives charged work at most 4c(n+1)^(2k+4), where c fixes the cost per scan slot."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The solver assumes valid supplied bags and clause placements. The work theorem counts charged list scans. Parsing, decomposition validation, and the compiled runtime sit outside the Lean model. Arbitrary CNFs may lack a logarithmic-width primal decomposition."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Verify a checker for the supplied bags and clause placements. Then index child tables by the assignment on shared variables and compare that implementation with list scans and the neural branching baseline on the same narrow instances."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T15:26:00Z",
     "id": null,
     "kind": "Result",

@@ -307,6 +307,11 @@ export const otherNotes = [
 
 export const checkedResearch = [
   {
+    "sha": "fbb7fbe093347747cf5dca1aba5daf493ce57d4e",
+    "timestamp": "2026-12-05T17:45:43Z",
+    "subject": "Check high-girth Tseitin cache collisions"
+  },
+  {
     "sha": "2d5a56bd4468d2eeeaf0576c2752aad5eb7647a6",
     "timestamp": "2026-12-05T17:14:42Z",
     "subject": "Check asymmetric Tseitin cache collisions in Lean"

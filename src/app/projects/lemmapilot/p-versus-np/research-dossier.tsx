@@ -147,6 +147,37 @@ export function ResearchDossier() {
             and stay distinct after component decomposition and renaming.
           </p>
         </article>
+        <article className="mt-5 rounded-xl border p-4 sm:p-5" aria-labelledby="high-girth-tseitin">
+          <h3 id="high-girth-tseitin" className="scroll-mt-24 font-heading text-xl font-semibold">
+            What high girth buys a Tseitin cache
+          </h3>
+          <p className="mt-2 leading-7">
+            Setting an edge to true flips the required parity at both endpoints. Lean verifies that
+            two assignments on the same fixed edges give identical labelled charges exactly when
+            their differing edges touch each vertex an even number of times. Fixing <var>k</var> edges
+            below the girth gives 2<sup><var>k</var></sup> distinct labelled charge vectors.
+          </p>
+          <p className="mt-2 leading-7">
+            In the 32-vertex asymmetric cubic fixture, fixing five edges of a shortest cycle gives
+            32 distinct charge vectors. All six edges give 32 vectors across 64 assignments. Lean
+            checks that the all-zero and all-one histories reach the same connected CNF after six
+            forced assignments. The all-policy cache lower bound remains open.
+          </p>
+          <p className="mt-3 text-sm">
+            <a className={link} href="https://sci-layer.vercel.app/articles/high-girth-tseitin-cache">
+              Read the technical note on SciLayer
+            </a>
+          </p>
+          <video
+            className="mt-4 aspect-video w-full max-w-3xl rounded-lg bg-black"
+            controls playsInline preload="metadata" aria-label="High Girth and Cache Collisions explainer"
+            poster="/lemmapilot/media/high-girth-tseitin-explainer.jpg"
+          >
+            <source src="/lemmapilot/media/high-girth-tseitin-explainer.mp4" type="video/mp4" />
+            <track kind="captions" srcLang="en" label="English" src="/lemmapilot/media/high-girth-tseitin-explainer.vtt" />
+            <a href="/lemmapilot/media/high-girth-tseitin-explainer.mp4">Download the explainer</a>
+          </video>
+        </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
       <section id="research-notes" className={`mt-5 ${panel}`}>

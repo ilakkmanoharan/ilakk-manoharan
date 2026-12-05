@@ -8,6 +8,14 @@ export const metadata = { title: interest.title, description: interest.question 
 export default function Page() {
   return (
     <InterestPage interest={interest}>
+      <nav className="mt-8 max-w-3xl" aria-label="SAT research series">
+        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
+          <li><a className="underline underline-offset-4" href="#parallel-sat">GPU search</a></li>
+          <li><a className="underline underline-offset-4" href="#residual-caching">Residual caching</a></li>
+          <li><a className="underline underline-offset-4" href="#certified-clause-learning">Clause learning and neural ranking</a></li>
+        </ul>
+      </nav>
+
       <article className="mt-12 max-w-3xl space-y-6 border-t pt-8 leading-7" aria-labelledby="parallel-sat">
         <header>
           <h2 id="parallel-sat" className="font-heading text-3xl font-semibold">Can GPUs make SAT easy?</h2>
@@ -86,6 +94,67 @@ export default function Page() {
           <a href="/lemmapilot/media/parallel-sat-explainer.mp4">Download the explainer video</a>
         </video>
       </section>
+
+      <article className="mt-12 max-w-3xl space-y-6 border-t pt-8 leading-7" aria-labelledby="residual-caching">
+        <header>
+          <h2 id="residual-caching" className="font-heading text-3xl font-semibold">
+            A Lean-verified task bound for SAT residual caching
+          </h2>
+          <p className="mt-3">
+            Different partial assignments can leave the same Boolean formula after simplification.
+            A solver can keep one representative per remaining formula, called a residual CNF.
+            Ilakkuvaselvi Manoharan’s second SAT paper describes when this merging bounds the search.
+          </p>
+        </header>
+
+        <section className="space-y-3" aria-labelledby="residual-task-bound">
+          <h3 id="residual-task-bound" className="font-heading text-xl font-semibold">
+            What the bound counts
+          </h3>
+          <p>
+            Lean verifies an upper bound of <strong>1 + 2<var>m</var> · 2<sup><var>b</var></sup></strong>
+            {" "}generated tasks. The count includes the root and both children of every retained
+            assignment, before any pruning or merging.
+          </p>
+          <ul className="list-disc space-y-1 pl-5">
+            <li>The solver follows a supplied fixed order with <var>m</var> branching rounds.</li>
+            <li>At each cut, at most <var>b</var> assigned variables appear in original clauses that still contain an unassigned variable.</li>
+            <li>Every retained assignment satisfies all fully assigned clauses, and retained assignments have distinct residual CNFs.</li>
+          </ul>
+          <p>
+            Surviving assignments with the same boundary values leave the same residual. There are
+            at most 2<sup><var>b</var></sup> boundary patterns at each cut, so each round has at most
+            that many retained assignments. The bound depends on the supplied order and does not
+            establish a polynomial runtime for arbitrary SAT instances.
+          </p>
+        </section>
+
+        <section className="space-y-3" aria-labelledby="residual-caching-video">
+          <h3 id="residual-caching-video" className="font-heading text-xl font-semibold">
+            When two SAT branches become one
+          </h3>
+          <video
+            controls
+            playsInline
+            preload="metadata"
+            poster="/lemmapilot/media/sat-residual-caching-explainer.jpg"
+            aria-labelledby="residual-caching-video"
+            className="aspect-video w-full rounded-lg bg-black"
+          >
+            <source src="/lemmapilot/media/sat-residual-caching-explainer.mp4" type="video/mp4" />
+            <track kind="captions" srcLang="en" label="English" src="/lemmapilot/media/sat-residual-caching-explainer.vtt" />
+            <a href="/lemmapilot/media/sat-residual-caching-explainer.mp4">Download the residual caching explainer</a>
+          </video>
+          <p className="text-sm text-muted-foreground">Narrated explainer with English captions.</p>
+        </section>
+
+        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium" aria-label="Residual caching resources">
+          <li><a className="underline underline-offset-4" href="https://www.math-challenge.org/en/projects/fixed-order-sat-residual-caching-in-lean">Math-Challenge project</a></li>
+          <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/residual-compression-p-versus-np">SciLayer paper</a></li>
+          <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf">Paper PDF</a></li>
+          <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/SatBoundary.lean?v=3aae484">SatBoundary.lean</a></li>
+        </ul>
+      </article>
 
       <article className="mt-12 max-w-3xl space-y-6 border-t pt-8 leading-7" aria-labelledby="certified-clause-learning">
         <header>

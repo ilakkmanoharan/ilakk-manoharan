@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.314
+A SAT solver can follow two different branches and still end up with the same remaining formula.
+
+00:00:05.714 --> 00:00:11.864
+If it recognizes that match, it can solve the remaining formula once. How many tasks can this save?
+
+00:00:12.264 --> 00:00:17.976
+Take a or b, and x or y. Assign a, b, and x in that order, leaving y unassigned.
+
+00:00:18.376 --> 00:00:24.731
+Both branches shown satisfy the first clause and set x to false, so both leave the same residual: y.
+
+00:00:25.131 --> 00:00:33.023
+A boundary variable is already assigned but appears in an original clause alongside an unassigned variable. Here, only x is on the boundary.
+
+00:00:33.423 --> 00:00:41.554
+Lean checks that surviving branches with the same boundary values leave the same residual. Surviving means all fully assigned clauses are satisfied.
+
+00:00:41.954 --> 00:00:47.528
+Fix a variable order of length m. At each cut, suppose at most b variables cover the boundary.
+
+00:00:47.928 --> 00:00:56.286
+There are at most two to the b boundary patterns. Equal patterns give equal residuals, so at most that many representatives survive after merging.
+
+00:00:56.686 --> 00:01:03.127
+Each retained representative can generate two children. Multiply by the m rounds, then add one for the root.
+
+00:01:03.527 --> 00:01:09.901
+The Lean theorem gives one plus two m times two to the b as the upper bound, counting children before pruning or merging.
+
+00:01:10.301 --> 00:01:17.061
+With twenty branching rounds and a boundary of at most three variables, the bound is three hundred twenty-one generated tasks.
+
+00:01:17.461 --> 00:01:25.624
+For logarithmic boundary width this count is polynomial. A runtime bound also needs to account for the work per task and for obtaining a suitable order.
+
+00:01:26.024 --> 00:01:34.132
+Lean checks the task count under these assumptions. The theorem does not guarantee a small boundary or polynomial runtime for every SAT input.
+
+00:01:34.532 --> 00:01:40.361
+The Math-Challenge project and the SciLayer paper link to the Lean source. Look for fixed order task bound.

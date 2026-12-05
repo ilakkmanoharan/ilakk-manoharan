@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.185
+How can a SAT solver learn from a failed branch? And can a neural network help it find useful clues sooner?
+
+00:00:06.585 --> 00:00:12.758
+Ilakkuvaselvi Manoharan's third paper in the series tests those ideas with Lean proofs and controlled experiments.
+
+00:00:13.158 --> 00:00:22.007
+Suppose two clauses contain the same condition C, but one adds z and the other adds not z. If C is false, the two clauses force opposite values of z.
+
+00:00:22.407 --> 00:00:27.844
+So C must be true. The solver can learn C and use it to prune any branch that makes C false.
+
+00:00:28.244 --> 00:00:36.704
+A residual is the formula left after substituting assigned values. If it is unsatisfiable, adding more clauses keeps it unsatisfiable.
+
+00:00:37.104 --> 00:00:45.928
+The paper checks when a solver can reuse a conflict, including after renaming variables. It also checks implication paths that force a contradiction.
+
+00:00:46.328 --> 00:00:56.402
+In the first graph experiment, one chain connects a variable forced true to one forced false. Each link is hidden behind two clauses, and distractor edges compete for attention.
+
+00:00:56.802 --> 00:01:06.273
+A small neural ranker saw only how many edges enter and leave each endpoint. With degree-distinct distractors, it found the conflict after fewer checked resolutions.
+
+00:01:06.673 --> 00:01:17.596
+Then the researchers replaced the distractors with four chains of the same length. Each distractor had exactly the same set of degree features, with the same frequencies, as the conflicting chain.
+
+00:01:17.996 --> 00:01:27.308
+The forced endpoints were still withheld. A real link and a matched distractor with identical features receive the same score. The model has no feature that tells them apart.
+
+00:01:27.708 --> 00:01:37.478
+On the largest matched instances, shuffled order, neural ranking, and a simple degree heuristic all averaged about twenty-five hundred and fifty-seven checked resolutions.
+
+00:01:37.878 --> 00:01:48.059
+The early advantage depended on a feature that separated the original distractors. These numbers count checked resolutions. Both rankers also scored all candidates before sorting.
+
+00:01:48.459 --> 00:01:58.401
+Lean verifies the pruning rules and conflict certificates independently of the ranker. The experiments show how the quality of a ranking depends on the information its inputs contain.
+
+00:01:58.801 --> 00:02:07.262
+A proof that P equals NP would still need an exact solver with a polynomial bound on total work for every SAT input. That guarantee remains open.

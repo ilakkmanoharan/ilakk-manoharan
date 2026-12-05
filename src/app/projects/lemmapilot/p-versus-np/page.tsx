@@ -140,6 +140,24 @@ export default function Page() {
           </p>
         </section>
       </article>
+
+      <section className="mt-8 max-w-3xl" aria-labelledby="certified-sat-video">
+        <h2 id="certified-sat-video" className="font-heading text-2xl font-semibold">
+          Video explanation of clause learning and neural ranking
+        </h2>
+        <video
+          controls
+          playsInline
+          preload="metadata"
+          poster="/lemmapilot/media/certified-sat-explainer.jpg"
+          aria-labelledby="certified-sat-video"
+          className="mt-3 aspect-video w-full rounded-lg bg-black"
+        >
+          <source src="/lemmapilot/media/certified-sat-explainer.mp4" type="video/mp4" />
+          <track kind="captions" srcLang="en" label="English" src="/lemmapilot/media/certified-sat-explainer.vtt" />
+          <a href="/lemmapilot/media/certified-sat-explainer.mp4">Download the clause learning explainer</a>
+        </video>
+      </section>
     </InterestPage>
   );
 }

@@ -27,3 +27,16 @@ clauses in the padded binary-conflict example have no pure literal, no unit
 clause, and no strict clause-subsumption deletion. These simplifications can
 stall on an unsatisfiable residual. The result gives no universal bound on
 subsequent branching or total work.
+
+## Learning after pure-literal simplification stalls
+
+Lean checked that each variable occurs in both polarities in the padded
+conflict and every input clause is ternary. The theorem
+`SatBoundary.ImplicationCache.learn_binary_conflict_from_padded` shows that
+the eight input clauses entail the four binary clauses of the original
+conflict. One resolution step per pair (C OR z), (C OR NOT z) recovers C.
+The recovered binary clauses give implication paths in both directions
+between x and NOT x, so this example can be closed without branching.
+
+This concrete success does not provide a polynomial bound on the number or
+width of useful learned clauses for arbitrary CNFs.

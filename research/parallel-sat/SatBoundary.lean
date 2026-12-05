@@ -1084,3 +1084,29 @@ theorem set_pure_literal (f : CNF) (v : Nat) (polarity : Bool)
 #print axioms set_pure_literal
 
 end SatBoundary.AdaptiveOrdering
+
+namespace SatBoundary.ImplicationCache
+
+open ResidualSubsumption
+
+def paddedConflict : CNF :=
+  ConflictCaching.binaryConflict.flatMap
+    (fun c => [c ++ [(2, true)], c ++ [(2, false)]])
+
+example : ∀ v : Fin 3, ∀ polarity : Bool,
+    paddedConflict.any (fun c => c.contains (v.val, polarity)) = true := by decide
+
+example : paddedConflict.all (fun c => c.length == 3) = true := by decide
+
+/-- Four resolution steps recover the binary conflict from eight ternary clauses. -/
+theorem learn_binary_conflict_from_padded :
+    Entails paddedConflict ConflictCaching.binaryConflict := by
+  intro a ha c hc
+  have extension (sign : Bool) : c ++ [(2, sign)] ∈ paddedConflict := by
+    apply List.mem_flatMap.mpr
+    exact ⟨c, hc, by cases sign <;> simp⟩
+  exact learn_common_clause c 2 (extension true) (extension false) a ha c (by simp)
+
+#print axioms learn_binary_conflict_from_padded
+
+end SatBoundary.ImplicationCache

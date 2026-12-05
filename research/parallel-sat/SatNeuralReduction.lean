@@ -57,3 +57,31 @@ theorem checked_reduction {Input : Type} (sat : Input → Prop)
 #print axioms checked_reduction
 
 end SatNeuralReduction
+
+namespace SatNeuralReduction
+
+/-- In a binary search, only expanded cache misses schedule children.
+    If every scheduled task is processed at most once, this bounds probes. -/
+theorem probes_from_expanded_misses (probes misses scheduled expanded : Nat)
+    (hprobes : probes ≤ scheduled) (hscheduled : scheduled ≤ 1 + 2 * expanded)
+    (hexpanded : expanded ≤ misses) : probes ≤ 1 + 2 * misses := by
+  omega
+
+/-- A conservative phase model. At most n+1 passes each perform at most
+    c*(n+1)^3 work. Ranking, key traversal, and stack operations are
+    included in the charged passes when the model is applied. -/
+theorem phase_work_model (n c : Nat) (passes : List Nat)
+    (count : passes.length ≤ n+1)
+    (each : ∀ cost ∈ passes, cost ≤ c*(n+1)^3) :
+    passes.sum ≤ c*(n+1)^4 := by
+  calc
+    passes.sum ≤ passes.length * (c*(n+1)^3) := sum_le_count_mul _ _ each
+    _ ≤ (n+1) * (c*(n+1)^3) := Nat.mul_le_mul_right _ count
+    _ = c*(n+1)^4 := by
+      rw [show (4 : Nat) = 3+1 by decide, Nat.pow_add, Nat.pow_one]
+      ac_rfl
+
+#print axioms probes_from_expanded_misses
+#print axioms phase_work_model
+
+end SatNeuralReduction

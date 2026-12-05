@@ -173,3 +173,21 @@ a polynomial phase count, a polynomial cost per phase, and a complete
 ledger into a polynomial total-work bound. The solver and its universal
 resource guarantees remain hypotheses. Other SAT modules and Python files
 are preserved from the workspace as research artifacts.
+
+## Executable neural SAT solver
+
+Run `python3 neural_dimacs_solver.py input.cnf` for a DIMACS SAT decision
+or use `--policy occurrence` for the baseline. Both policies apply unit
+propagation and exact residual memoization in a binary trie. The neural
+policy scores features from the current residual using a fixed small
+network trained on synthetic examples. The solver uses an explicit stack
+and does not depend on Python recursion depth.
+
+A deterministic differential check against complete enumeration passed
+on 700 generated CNFs under both policies. On the selector hard family,
+at sizes 4, 8, 12 the selector-trained policy had 32, 512, 8192 misses.
+The cost-trained policy had two at every tested size. This contrast is
+specific to the family and rankings. Lean checks probes_from_expanded_misses
+and phase_work_model, which bound probe accounting and a charged phase
+under explicit assumptions. These do not verify the Python implementation
+or supply a polynomial miss bound for every CNF.

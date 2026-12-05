@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { base, problems, repo } from "./problems";
+import { interests } from "./interests";
 import { getProgress, trackedProblem } from "./progress";
 
 export const metadata: Metadata = {
@@ -39,6 +40,20 @@ export default async function LemmaPilotPage() {
           <a className="underline underline-offset-4" href={repo + "/blob/main/activity/catalog-review.md"}>Catalog review</a>
         </nav>
       </header>
+      <section className="mt-12 scroll-mt-24" id="top-interests">
+        <h2 className="font-heading text-2xl font-semibold tracking-tight">Top interests</h2>
+        <ul className="mt-4 grid gap-4 md:grid-cols-2">
+          {interests.map((interest) => (
+            <li key={interest.slug}>
+              <Link href={base + "/" + interest.slug} className="group block h-full rounded-xl border border-border p-5 hover:border-primary/50 focus-visible:outline-2">
+                <span className="text-sm font-medium text-muted-foreground">Open problem · $1 million prize</span>
+                <h3 className="mt-2 font-heading text-xl font-semibold group-hover:underline">{interest.title}</h3>
+                <p className="mt-2 leading-relaxed text-muted-foreground">{interest.question}</p>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
       {sections.map(({ title, phase }) => {
         const group = entries.filter((entry) => entry.phase === phase);
         if (!group.length) return null;

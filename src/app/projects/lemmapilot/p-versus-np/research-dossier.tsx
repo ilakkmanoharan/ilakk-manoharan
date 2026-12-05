@@ -273,6 +273,29 @@ export function ResearchDossier() {
             <a className={link} href="https://doi.org/10.4230/LIPIcs.CCC.2021.12">Robustly self-ordered expander constructions</a>
           </p>
         </article>
+        <article className="mt-5 rounded-xl border p-4 sm:p-5" aria-labelledby="tseitin-boundary-supports">
+          <h3 id="tseitin-boundary-supports" className="scroll-mt-24 font-heading text-xl font-semibold">
+            Boundary constraints on the moved support
+          </h3>
+          <p className="mt-2 leading-7">
+            In a host with no four-cycle, two fixed neighbors force the common neighbor to
+            keep its label. At a fixed anchor, injectivity also forces a neighbor to stay put
+            if all other host neighbors keep theirs. These tests eliminate candidate moved
+            supports before an alignment is counted.
+          </p>
+          <p className="mt-2 leading-7">
+            A surviving support of size <var>j</var> has at most (<var>d</var> − 1)<sup><var>j</var></sup>
+            {" "}embeddings along an anchored order in a degree-<var>d</var> host. At the root step,
+            the moved child cannot keep its original label. On later steps, the predecessor of the
+            parent already occupies one of the available neighbor images.
+          </p>
+          <p className="mt-2 leading-7">
+            Lean checks that after three specific deletions in the 32-vertex cubic fixture,
+            no nonempty support of size at most three passes the tests. That gives zero
+            alignment loss within this range. A uniform support cutoff and a bound on the
+            combined alignment, exterior, and cycle-space losses remain open.
+          </p>
+        </article>
         <p className="mt-4"><a className={link} href={researchPR}>Inspect the checked Lean files and their hypotheses</a></p>
       </section>
       <section id="research-notes" className={`mt-5 ${panel}`}>

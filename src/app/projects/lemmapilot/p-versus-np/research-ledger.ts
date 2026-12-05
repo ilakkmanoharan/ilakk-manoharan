@@ -402,6 +402,11 @@ export const otherNotes = [
 
 export const checkedResearch = [
   {
+    "sha": "e3d35452c28db0d13f25bbe40593d732f5ef4736",
+    "timestamp": "2026-12-05T21:49:46Z",
+    "subject": "Check boundary filters and injective Tseitin support counts"
+  },
+  {
     "sha": "fce3dfea8116fbe4d4af18544f088135fe2c7667",
     "timestamp": "2026-12-05T21:07:47Z",
     "subject": "Check robust-asymmetry bounds on Tseitin residual alignments"

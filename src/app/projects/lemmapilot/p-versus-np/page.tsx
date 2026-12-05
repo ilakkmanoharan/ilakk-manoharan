@@ -227,6 +227,49 @@ export default function Page() {
           <a href="/lemmapilot/media/certified-sat-explainer.mp4">Download the clause learning explainer</a>
         </video>
       </section>
+      <article className="mt-12 max-w-3xl space-y-6 border-t pt-8 leading-7" aria-labelledby="neural-sat-work">
+        <header>
+          <h2 id="neural-sat-work" className="font-heading text-3xl font-semibold">
+            An Exact Neural Guided SAT Solver and Its Work Bounds
+          </h2>
+          <p className="mt-3">
+            The latest note puts neural split selection into an executable SAT solver. A small network
+            ranks variables in the current formula. Unit propagation assigns forced values, and an exact
+            cache reuses decisions when different branches leave the same residual.
+          </p>
+          <p className="mt-3 text-sm">
+            <a className="font-medium underline underline-offset-4" href="https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds">
+              Read the paper on SciLayer
+            </a>
+          </p>
+        </header>
+        <p>
+          Both tested policies agreed with exhaustive search on 700 small formulas. On the size-12
+          selector instance, the selector-trained network incurred 8,192 cache misses. The cost-trained
+          network found the independent contradiction with two misses. The difference shows how much the
+          ranking mattered on this family.
+        </p>
+        <p>
+          Lean checks the step from per-phase costs and a phase count to a bound on total work. A proof
+          that the solver meets those bounds on every SAT input remains open.
+        </p>
+      </article>
+
+      <section className="mt-8 max-w-3xl" aria-labelledby="neural-sat-work-video">
+        <h2 id="neural-sat-work-video" className="font-heading text-2xl font-semibold">Video explainer</h2>
+        <video
+          controls
+          playsInline
+          preload="metadata"
+          poster="/lemmapilot/media/neural-sat-work-explainer.jpg"
+          aria-labelledby="neural-sat-work-video"
+          className="mt-3 aspect-video w-full rounded-lg bg-black"
+        >
+          <source src="/lemmapilot/media/neural-sat-work-explainer.mp4" type="video/mp4" />
+          <track kind="captions" srcLang="en" label="English" src="/lemmapilot/media/neural-sat-work-explainer.vtt" />
+          <a href="/lemmapilot/media/neural-sat-work-explainer.mp4">Download the neural SAT work explainer</a>
+        </video>
+      </section>
     </InterestPage>
   );
 }

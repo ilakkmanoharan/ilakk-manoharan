@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.035
+We implemented a SAT solver that uses a small neural network to choose its next split. The network ranks choices while the exact search decides the formula.
+
+00:00:09.435 --> 00:00:16.622
+The solver propagates forced values, simplifies the formula, and remembers earlier answers for identical residuals.
+
+00:00:17.022 --> 00:00:25.633
+After a split, unit propagation assigns values that the remaining clauses force. The solver then looks up the simplified formula in a binary trie.
+
+00:00:26.033 --> 00:00:34.064
+If a different branch leaves exactly the same formula, it can reuse the cached answer. The shared result saves work only when those repeats occur.
+
+00:00:34.464 --> 00:00:44.950
+We checked both policies against exhaustive search on seven hundred small formulas. On a separate selector family, the training objective changed which conflict the network found first.
+
+00:00:45.350 --> 00:00:54.589
+At size twelve, the selector-trained ranker produced over eight thousand cache misses. The cost-trained ranker reached the independent contradiction with only two misses.
+
+00:00:54.989 --> 00:01:04.866
+Each expanded cache miss schedules at most two child tasks. Lean checked the resulting probe bound, and checked how a bound on each phase combines with a bound on the number of phases.
+
+00:01:05.266 --> 00:01:15.112
+The proof charges the work done between cache misses, including candidate scoring and key construction. It gives a polynomial total when both bounds and the accounting assumptions hold.
+
+00:01:15.512 --> 00:01:25.739
+This experiment shows how much a ranking can change the work on one family. A proof of P equals NP would require one exact solver to finish in polynomial time on every input.
+
+00:01:26.139 --> 00:01:31.501
+The implementation, Lean checks, and research notes are available in the LemmaPilot archive.

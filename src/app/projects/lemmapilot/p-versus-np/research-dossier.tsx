@@ -1,3 +1,4 @@
+import claimRegister from "./claim-register.json";
 import { VerifiedResults } from "./verified-results";
 import { activityOnly, checkedResearch, otherNotes, ownNotes } from "./research-ledger";
 
@@ -65,7 +66,7 @@ export function ResearchDossier() {
   return (
     <>
       <nav aria-label="Problem sections" className="mb-6 flex flex-wrap gap-2 text-sm">
-        {["Statement", "Reductions", "Research results", "Paper", "GPU harness", "Lean", "Verified results", "Research notes"].map((label) => (
+        {["Statement", "Reductions", "Research results", "Claim register", "Paper", "GPU harness", "Lean", "Verified results", "Research notes"].map((label) => (
           <a key={label} href={`#${label.toLowerCase().replaceAll(" ", "-")}`} className="rounded-full border px-4 py-2 font-medium hover:bg-muted focus-visible:outline-2">
             {label}
           </a>
@@ -171,6 +172,36 @@ export function ResearchDossier() {
           <a className={link} href="https://github.com/ilakkmanoharan/open-math-agents/pull/1">Research draft PR</a>
           <a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/blob/568653ab84fc530df357bc3d72485ea20f925b26/research/P-VERSUS-NP-RESULTS.md">Repository summary</a>
         </p>
+      </section>
+      <section id="claim-register" className={`mt-5 ${panel}`}>
+        <h2 className={heading}>P versus NP claim register</h2>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Ilakkuvaselvi Manoharan · <a className={link} href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a> · December 6, 2026
+        </p>
+        <p className="mt-3 leading-7">
+          The register lists 23 main claims. Each entry identifies whether Lean checked the result,
+          whether the result depends on stated hypotheses, or whether it comes from an experiment.
+          P versus NP remains open.
+        </p>
+        <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a className={link} href="https://sci-layer.vercel.app/articles/lemmapilot-pnp-claim-register">Read the SciLayer paper</a></li>
+          <li><a className={link} href="https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf">Download the PDF</a></li>
+          <li><a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/blob/codex/pnp-gpu-harness/research/PNP-CLAIM-REGISTER.md">GitHub write-up</a></li>
+        </ul>
+        {claimRegister.map((section) => (
+          <div key={section.title} className="mt-7">
+            <h3 className="font-heading text-xl font-semibold">{section.title}</h3>
+            <ol start={section.claims[0].number} className="mt-3 list-decimal space-y-3 pl-6 text-sm leading-6">
+              {section.claims.map((claim) => (
+                <li key={claim.number} className="pl-1">
+                  <strong>{claim.title}.</strong>{" "}
+                  <span className="font-medium text-muted-foreground">{claim.status}.</span>{" "}
+                  {claim.body}
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
       </section>
       <section id="paper" className={`mt-5 ${panel}`}>
         <h2 className={heading}>Paper and explainer</h2>

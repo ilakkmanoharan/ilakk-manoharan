@@ -1,0 +1,160 @@
+[
+  {
+    "title": "The route to P = NP",
+    "claims": [
+      {
+        "number": 1,
+        "status": "Lean-proved",
+        "title": "Exact search rules",
+        "body": "Boolean splitting, unit propagation, disjoint-component solving, sign-preserving renaming, and certified clause additions preserve SAT semantics under their stated conditions."
+      },
+      {
+        "number": 2,
+        "status": "Lean-proved",
+        "title": "TM2 verifier adapter",
+        "body": "The adapter checks the original polynomial witness bound, rejects overlong witnesses, forwards the exact verifier payload on acceptance, and handles empty input."
+      },
+      {
+        "number": 3,
+        "status": "Lean-proved, conditional",
+        "title": "Cook–Levin bridge",
+        "body": "A polynomial-time dense-tableau-to-canonical-3-SAT converter and a polynomial-time canonical 3-SAT decider imply P = NP in the pinned Lean model. Both hypotheses remain open in this development."
+      },
+      {
+        "number": 4,
+        "status": "Open",
+        "title": "General solver",
+        "body": "The proposed neural-guided solver still needs end-to-end correctness and termination, a polynomial bound on search events, and a polynomial bound on total charged work for arbitrary 3-SAT."
+      }
+    ]
+  },
+  {
+    "title": "Splitting, caching, and work",
+    "claims": [
+      {
+        "number": 5,
+        "status": "Lean-proved",
+        "title": "Parallel exhaustive search",
+        "body": "A fully expanded depth-n binary search has 2^n leaves. If a worker checks at most one leaf per round, W workers and T rounds satisfy WT ≥ 2^n."
+      },
+      {
+        "number": 6,
+        "status": "Lean-proved, conditional",
+        "title": "Fixed-order caching",
+        "body": "A supplied order with boundary size b over m rounds generates at most 1 + 2m·2^b tasks under the stated frontier rules."
+      },
+      {
+        "number": 7,
+        "status": "Lean-proved",
+        "title": "Explicit CNF projection",
+        "body": "A selector projection has a linear-size shared circuit, while an equivalent CNF over just the retained variables needs at least 2^m clauses in the checked family. Dependent constraints must share the same hidden assignment."
+      },
+      {
+        "number": 8,
+        "status": "Lean-proved",
+        "title": "Learning and cache reuse",
+        "body": "Entailed clauses preserve models. Mutual subsumption after sound learning certifies a merge. Resolution exposes implication paths hidden by ternary padding. Exact semantic comparison with an empty-clause formula decides UNSAT."
+      },
+      {
+        "number": 9,
+        "status": "Lean-proved, conditional",
+        "title": "Supplied decomposition",
+        "body": "The checker and table solver are correct under the supplied-certificate interface. For T nodes and maximum bag size w, the checked work models bound scan joins by 4T·2^(2w) and trie joins by 6T·2^w. Separate RAM bounds cover parts of the execution."
+      },
+      {
+        "number": 10,
+        "status": "Lean-proved, conditional",
+        "title": "Scheduling and cache work",
+        "body": "With K possible keys and local, comparison, and scheduling costs L, C, and S, the abstract run costs at most (1 + 2K)(L + KC + S). The stated quadratic premises yield 6c(n+1)^6."
+      },
+      {
+        "number": 11,
+        "status": "Lean-proved",
+        "title": "Connected labelled-key lower bound",
+        "body": "A 3n+4-clause family forces at least 2^n exact labelled keys for the specified selector-first policy with unit propagation and component decomposition."
+      },
+      {
+        "number": 12,
+        "status": "Lean-proved",
+        "title": "Renaming collapse and repair",
+        "body": "The original family's 2^n final labelled residuals share one key under sign-preserving renaming. Asymmetric tags restore at least 2^n keys with adaptive choice among selectors and arbitrary clause and literal reordering."
+      },
+      {
+        "number": 13,
+        "status": "Lean-proved",
+        "title": "Core-first bypass",
+        "body": "The width-three pigeonhole replacement is unsatisfiable. Assigning just the core variables exposes a conflict. A depth-k core-first binary request tree has at most 2^(k+1) − 1 requests, independent of selector padding."
+      }
+    ]
+  },
+  {
+    "title": "Resolution, RUP, and DRAT",
+    "claims": [
+      {
+        "number": 14,
+        "status": "Lean-proved",
+        "title": "Guarded proof replay",
+        "body": "The checked compilation, slicing, and trimming preserve the refutation within the budget A + (M + 1)·2^s. The lower-bound transfer concerns the combined budget."
+      },
+      {
+        "number": 15,
+        "status": "Lean-proved",
+        "title": "Pigeonhole DAG resolution",
+        "body": "Repeated restrictions preserve the required derivation structure. Unary pigeonhole formulas require at least 2^m inference lines when m ≥ 1 and 144m ≤ n. The development also checks extensions to specified bounded-fan-in semantic rules."
+      },
+      {
+        "number": 16,
+        "status": "Lean-proved",
+        "title": "RUP additions with fresh variables",
+        "body": "For a additions, the checked projection yields 2^m ≤ a·n(n+1) under the stated conditions, and a ≥ 2^⌊n/288⌋ for n ≥ 9216."
+      },
+      {
+        "number": 17,
+        "status": "Lean-proved",
+        "title": "RAT and DRAT",
+        "body": "RAT pivot repair preserves satisfiability. Fixing a fresh pivot can invalidate RAT projection. The same unary pigeonhole family has a checked Cook-style DRAT refutation with at most 12n^4 additions."
+      }
+    ]
+  },
+  {
+    "title": "Tseitin cores and adaptive search",
+    "claims": [
+      {
+        "number": 18,
+        "status": "Lean-proved",
+        "title": "Odd cores and charge collisions",
+        "body": "Odd total charge makes the Tseitin CNF unsatisfiable. Cubic incidence gives width-three clauses. For a fixed deleted edge set, equal labelled charges correspond to even-incidence disagreement. Two checked histories on the 32-vertex fixture reach the same labelled residual."
+      },
+      {
+        "number": 19,
+        "status": "Lean-proved, conditional",
+        "title": "Surviving histories and alignments",
+        "body": "Expansion and bridge accounting bound the surviving histories under the partition hypotheses. For a fixed labelled residual, alignments to a key inject into its charge-preserving automorphisms. A rigid residual has at most one alignment per labelled pattern."
+      },
+      {
+        "number": 20,
+        "status": "Lean-proved, conditional",
+        "title": "Forest rank and contraction",
+        "body": "With m assigned edges, n contracted buckets, c components, and known bucket totals, a fixed alignment has at most 2^(m−n+c) histories. Contracted nullity equals the nullity after augmenting the original deleted-edge graph with a spanning tree in each contracted bucket."
+      },
+      {
+        "number": 21,
+        "status": "Lean-proved, conditional",
+        "title": "Conditional key count",
+        "body": "With b guaranteed forks, at most 2^a alignment classes per key, and nullity at most q, there are at least 2^(b−a−q) keys if a+q ≤ b. Under the deletion bookkeeping, the exponent equals r−a−g, where r is forest rank and g counts bridge steps."
+      },
+      {
+        "number": 22,
+        "status": "Computational check",
+        "title": "Benchmarks and finite census",
+        "body": "CPU simulations measured scheduling, cache costs, and branching-order effects. On the 32-vertex fixture, all 17,296 three-edge deletion patterns had distinct surviving graph structures, one structural alignment each, and zero forest nullity."
+      },
+      {
+        "number": 23,
+        "status": "Open",
+        "title": "Every adaptive splitter",
+        "body": "A growing expander family with a positive linear r−a−g margin for every adaptive splitter with decomposition and renaming has yet to be established. P versus NP remains open."
+      }
+    ]
+  }
+]

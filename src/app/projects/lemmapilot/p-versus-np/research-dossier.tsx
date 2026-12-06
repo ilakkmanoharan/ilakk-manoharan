@@ -65,7 +65,7 @@ export function ResearchDossier() {
   return (
     <>
       <nav aria-label="Problem sections" className="mb-6 flex flex-wrap gap-2 text-sm">
-        {["Statement", "Reductions", "Research results", "Lean", "Verified results", "Research notes"].map((label) => (
+        {["Statement", "Reductions", "Research results", "Paper", "Lean", "Verified results", "Research notes"].map((label) => (
           <a key={label} href={`#${label.toLowerCase().replaceAll(" ", "-")}`} className="rounded-full border px-4 py-2 font-medium hover:bg-muted focus-visible:outline-2">
             {label}
           </a>
@@ -171,6 +171,34 @@ export function ResearchDossier() {
           <a className={link} href="https://github.com/ilakkmanoharan/open-math-agents/pull/1">Research draft PR</a>
           <a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/blob/568653ab84fc530df357bc3d72485ea20f925b26/research/P-VERSUS-NP-RESULTS.md">Repository summary</a>
         </p>
+      </section>
+      <section id="paper" className={`mt-5 ${panel}`}>
+        <h2 className={heading}>Paper and explainer</h2>
+        <h3 className="mt-4 font-semibold">LemmaPilot and the P versus NP Problem</h3>
+        <p className="mt-1 text-sm text-muted-foreground">
+          Ilakkuvaselvi Manoharan · <a className={link} href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a>
+        </p>
+        <p className="mt-4 leading-7">
+          The research began with a question about parallel SAT search. Can many workers split and check branches while a cache avoids repeated work? Lean verified conditions under which residuals can be reused and a solver for a supplied narrow decomposition. The checked examples also show how a branching order can create exponentially many residuals and how stronger proof rules can change the size of a refutation.
+        </p>
+        <p className="mt-3 leading-7">
+          The latest proof checks the Cook–Levin verifier adapter in Left to Solve’s pinned Lean model. It preserves the original witness bound and the exact data passed to the verifier. The equality theorem still needs the dense-tableau-to-3-SAT conversion and a polynomial-time 3-SAT decider. The 31-page preprint includes the dated research notes, theorem inventory, prior media, and a comparison with the public Left to Solve record.
+        </p>
+        <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a className={link} href="https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research">Read the preprint on SciLayer</a></li>
+          <li><a className={link} href="https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/lemmapilot-p-versus-np-research.pdf">Download the PDF</a></li>
+          <li><a className={link} href="https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/research-companion.zip">Download the research companion</a></li>
+          <li><a className={link} href="https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/left-to-solve-gap-audit.md">Read the Left to Solve audit</a></li>
+        </ul>
+        <figure className="mt-5">
+          <video controls preload="metadata" playsInline className="aspect-video w-full rounded-xl border" poster="/lemmapilot/media/lemmapilot-p-versus-np-explainer.jpg">
+            <source src="/lemmapilot/media/lemmapilot-p-versus-np-explainer.mp4" type="video/mp4" />
+            <track kind="captions" src="/lemmapilot/media/lemmapilot-p-versus-np-explainer.vtt" srcLang="en" label="English" default />
+          </video>
+          <figcaption className="mt-2 text-sm text-muted-foreground">
+            Narrated explainer, 1 minute 24 seconds. <a className={link} href="/lemmapilot/media/lemmapilot-p-versus-np-explainer.vtt">Read the caption transcript</a>.
+          </figcaption>
+        </figure>
       </section>
       <section id="lean" className={`mt-5 ${panel}`}>
         <h2 className={heading}>Lean</h2>

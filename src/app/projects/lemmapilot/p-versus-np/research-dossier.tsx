@@ -9,6 +9,16 @@ const link = "font-medium underline underline-offset-4";
 const panel = "scroll-mt-24 rounded-2xl border p-5 sm:p-7";
 const heading = "font-heading text-2xl font-semibold";
 
+const resultSummary = [
+  ["Cook–Levin verifier transport", "The polynomial-time TM2 adapter preserves the original witness bound, clears scratch on rejection, forwards the exact payload on the in-bound path, and handles empty input."],
+  ["Conditional equality", "The pinned bridge uses Joshua Tan’s tableau and composition proofs and AItoBit’s P ⊆ NP proof. The equality theorem still assumes a polynomial-time dense-SAT-to-3-SAT conversion that preserves satisfiability and a polynomial-time 3-SAT decider."],
+  ["SAT with a supplied decomposition", "The checker, table solver, and trie joins are correct. The stated work ledgers are polynomial for a supplied valid logarithmic-width decomposition. Separate proofs bound parts of the encoded execution trace."],
+  ["Cache size and adaptive search", "A fixed order with boundary size b gives at most 1 + 2m·2ᵇ tasks over m rounds. Selector-first cache blowups can survive decomposition and renaming. The adaptive frontier bound has explicit survival and non-isomorphism hypotheses."],
+  ["Resolution replay and pigeonhole", "Lean checks guarded cache replay and trimming, the A + (M + 1)·2ˢ budget, and exponential unary pigeonhole lower bounds for DAG resolution and the stated replay model."],
+  ["RUP, RAT, and DRAT", "Lean checks the exponential RUP addition lower bound including fresh variables, RAT soundness and a fresh-pivot projection counterexample, and a polynomial-size DRAT refutation with a verified addition count."],
+  ["Tseitin cache bounds", "Cycle-space collisions, expansion-based odd-component survival, and rank and boundary bounds on aligned histories are verified. The lower bound for all adaptive splitters with decomposition and renaming remains open."],
+] as const;
+
 const notesTimeline = [
   ...ownNotes.map((note) => ({ ...note, author: "ilakkmanoharan" })),
   ...otherNotes.map((note) => ({ ...note, id: null })),
@@ -55,7 +65,7 @@ export function ResearchDossier() {
   return (
     <>
       <nav aria-label="Problem sections" className="mb-6 flex flex-wrap gap-2 text-sm">
-        {["Statement", "Reductions", "Lean", "Verified results", "Research notes"].map((label) => (
+        {["Statement", "Reductions", "Research results", "Lean", "Verified results", "Research notes"].map((label) => (
           <a key={label} href={`#${label.toLowerCase().replaceAll(" ", "-")}`} className="rounded-full border px-4 py-2 font-medium hover:bg-muted focus-visible:outline-2">
             {label}
           </a>
@@ -138,6 +148,29 @@ export function ResearchDossier() {
             </article>
           ))}
         </div>
+      </section>
+      <section id="research-results" className={`mt-5 ${panel}`}>
+        <h2 className={heading}>Lean-verified research results</h2>
+        <p className="mt-3 leading-7">
+          The earlier catalogue indexes 616 named theorems and 17 checked examples across 31 Lean modules, including supporting lemmas. The later TM2 adapter and RAM-trace results have separate proofs. P versus NP remains open.
+        </p>
+        <dl className="mt-4 grid gap-3 sm:grid-cols-2">
+          {resultSummary.map(([title, summary]) => (
+            <div key={title} className="rounded-xl border p-4">
+              <dt className="font-semibold">{title}</dt>
+              <dd className="mt-2 text-sm leading-6">{summary}</dd>
+            </div>
+          ))}
+        </dl>
+        <h3 className="mt-5 font-semibold">Left to Solve credit</h3>
+        <p className="mt-2 text-sm leading-6">
+          The public profile listed P ≠ NP activity and displayed “No proof checked yet” on December 5, 2026. The fork draft records the research. The Lean checks shown here run in LemmaPilot, independently of the platform’s proof-credit process.
+        </p>
+        <p className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+          <a className={link} href={profile}>Left to Solve profile</a>
+          <a className={link} href="https://github.com/ilakkmanoharan/open-math-agents/pull/1">Research draft PR</a>
+          <a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/blob/568653ab84fc530df357bc3d72485ea20f925b26/research/P-VERSUS-NP-RESULTS.md">Repository summary</a>
+        </p>
       </section>
       <section id="lean" className={`mt-5 ${panel}`}>
         <h2 className={heading}>Lean</h2>

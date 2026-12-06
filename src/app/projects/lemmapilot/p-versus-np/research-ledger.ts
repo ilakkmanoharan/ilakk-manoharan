@@ -1,5 +1,24 @@
 export const ownNotes = [
   {
+    "timestamp": "2026-12-06T00:02:02Z",
+    "id": null,
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/2bbde268644716f3001852fdaffe1305bc52e58a",
+    "parts": [
+      {
+        "kind": "Result",
+        "summary": "Packet reads, allocation of flat checker instructions, row construction, and key reads now use the shared RAM interpreter. Lean verifies agreement with the reference for every input, at most n+1 packet-read events including malformed input, and a 345c(n+1)^(k+4) charged bound for the combined emitted and scheduled events."
+      },
+      {
+        "kind": "Boundary",
+        "summary": "The event bound covers the interpreted reads, emission, copies, checker operations, and index schedule. Grammar control, canonical re-encoding, instruction lowering, key-address selection, and local clause evaluation still use host operations. The full input-to-decision machine trace remains open."
+      },
+      {
+        "kind": "Plan",
+        "summary": "Lower the remaining grammar and checker compiler control into the machine, including canonical re-encoding, address selection, and local clause evaluation. Compose their trace bounds with the existing event theorem."
+      }
+    ]
+  },
+  {
     "timestamp": "2026-12-05T23:27:00Z",
     "id": null,
     "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/f3c10e736917195fc7a3a61d460e879c830247ab",

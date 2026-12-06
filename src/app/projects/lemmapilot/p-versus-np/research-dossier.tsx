@@ -65,7 +65,7 @@ export function ResearchDossier() {
   return (
     <>
       <nav aria-label="Problem sections" className="mb-6 flex flex-wrap gap-2 text-sm">
-        {["Statement", "Reductions", "Research results", "Paper", "Lean", "Verified results", "Research notes"].map((label) => (
+        {["Statement", "Reductions", "Research results", "Paper", "GPU harness", "Lean", "Verified results", "Research notes"].map((label) => (
           <a key={label} href={`#${label.toLowerCase().replaceAll(" ", "-")}`} className="rounded-full border px-4 py-2 font-medium hover:bg-muted focus-visible:outline-2">
             {label}
           </a>
@@ -197,6 +197,42 @@ export function ResearchDossier() {
           </video>
           <figcaption className="mt-2 text-sm text-muted-foreground">
             Narrated explainer, 1 minute 24 seconds. <a className={link} href="/lemmapilot/media/lemmapilot-p-versus-np-explainer.vtt">Read the caption transcript</a>.
+          </figcaption>
+        </figure>
+      </section>
+      <section id="gpu-harness" className={`mt-5 ${panel}`}>
+        <h2 className={heading}>Recursive GPU splitting for 3-SAT</h2>
+        <p className="mt-1 text-sm text-muted-foreground">
+          Ilakkuvaselvi Manoharan · <a className={link} href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a>
+        </p>
+        <p className="mt-4 leading-7">
+          In a 16-variable simulation, checking every assignment took 519 rounds with 256 workers.
+          Splitting first on the three variables of the supplied contradictory core generated 15 tasks and took four rounds.
+          These counts describe a CPU simulation of an idealized scheduler.
+        </p>
+        <p className="mt-3 leading-7">
+          In the harder six-pigeons/five-holes instance, occurrence-first memoization reduced 599
+          requests to 389. The trie preserved all 47 hits while lowering charged work from
+          11,166,105 to 779,428. The uncached run used 484,013 units.
+        </p>
+        <p className="mt-3 leading-7">
+          Lean bounds search, comparisons, and scheduling in the abstract model by
+          (1 + 2K)(L + KC + S), where K bounds the number of keys and L, C, and S bound local
+          work, comparisons, and scheduling. Polynomial bounds on these quantities are still
+          needed for a general solver.
+        </p>
+        <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <li><a className={link} href="https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat">Read the SciLayer preprint</a></li>
+          <li><a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/pull/3">Lean proofs and simulation</a></li>
+          <li><a className={link} href="https://www.math-challenge.org/en/projects/fixed-order-sat-residual-caching-in-lean">Related Math Challenge project</a></li>
+        </ul>
+        <figure className="mt-5">
+          <video controls preload="metadata" playsInline className="aspect-video w-full rounded-xl border" poster="/lemmapilot/media/recursive-gpu-splitting-explainer.jpg">
+            <source src="/lemmapilot/media/recursive-gpu-splitting-explainer.mp4" type="video/mp4" />
+            <track kind="captions" src="/lemmapilot/media/recursive-gpu-splitting-explainer.vtt" srcLang="en" label="English" default />
+          </video>
+          <figcaption className="mt-2 text-sm text-muted-foreground">
+            Explainer for the original splitting and scheduling experiment. <a className={link} href="/lemmapilot/media/recursive-gpu-splitting-explainer.vtt">Read the caption transcript</a>.
           </figcaption>
         </figure>
       </section>

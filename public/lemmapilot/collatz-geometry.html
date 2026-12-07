@@ -14,6 +14,7 @@ canvas{width:100%;height:auto;display:block;background:#111c26;border-radius:10p
 button,input{font:inherit;color:inherit;background:#223547;border:1px solid #54738e;padding:7px 10px;border-radius:6px}
 button{cursor:pointer} button:hover{background:#2d4860} input[type=text]{width:min(100%,26ch)}
 output{display:block;min-height:1.5em;overflow-wrap:anywhere}
+.residue-result{line-height:1.55;margin-top:12px} .residue-result p{margin:.45em 0}
 .double{color:#71c3ef}.odd{color:#f8bf7c} a{color:#9fdaff}
 </style>
 <h1>Collatz tree and orbit explorer</h1>
@@ -32,6 +33,15 @@ output{display:block;min-height:1.5em;overflow-wrap:anywhere}
 <canvas id="orbit" width="840" height="325" role="img" aria-label="Forward Collatz orbit on a logarithmic scale"></canvas>
 <output id="summary" aria-live="polite"></output>
 <p>The default run starts at 2⁷³ + 1. The scan tested 4,096 consecutive starts from there. A complete global search beyond this interval was outside the experiment.</p>
+</section>
+<section id="residue-descent">
+<h2>Refine the residue class until it descends</h2>
+<p>Use the orbit start above. Each shortcut step fixes one more low bit of the start. Once the orbit drops, the simulator finds a residue class whose least member greater than 1 also drops at that step. Every larger member of that class has the same descent certificate.</p>
+<output id="residueCertificate" class="residue-result" aria-live="polite"></output>
+<h3>Surviving classes by precision</h3>
+<p>The table behind this slider uses exact integer arithmetic. A class survives if its least member greater than 1 has no descent within the selected number of shortcut steps.</p>
+<div class="controls"><label for="sieveDepth">Precision (bits)</label><input id="sieveDepth" type="range" min="1" max="24" value="24"><output id="sieveStats" for="sieveDepth"></output></div>
+<p>The all-odd branch survives every depth. Its representative is 2<sup>k</sup>−1 for k ≥ 2 and grows with precision.</p>
 </section>
 <script>
 const byId = id => document.getElementById(id);
@@ -96,12 +106,68 @@ function log2(value) {
   return bits.length - prefix.length + Math.log2(parseInt(prefix, 2));
 }
 
+function residueCertificate(n) {
+  let value = n, multiplier = 1n, modulus = 1n;
+  for (let k = 1; k <= 10000; k++) {
+    if (value % 2n === 0n) {
+      value /= 2n;
+    } else {
+      value = (3n * value + 1n) / 2n;
+      multiplier *= 3n;
+    }
+    modulus *= 2n;
+    if (value < n) {
+      const offset = modulus * value - multiplier * n;
+      const threshold = offset / (modulus - multiplier) + 1n;
+      let precision = k;
+      let classModulus = modulus;
+      while (true) {
+        const residue = n % classModulus;
+        const base = residue < 2n ? residue + classModulus : residue;
+        if (base >= threshold) {
+          const baseImage = (multiplier * base + offset) / modulus;
+          return { k, precision, residue, base, baseImage, threshold };
+        }
+        precision++;
+        classModulus *= 2n;
+      }
+    }
+  }
+  return null;
+}
+
+function showCertificate(n) {
+  const output = byId('residueCertificate');
+  if (n === 1n) {
+    output.textContent = 'The descent test applies to starts greater than 1.';
+    return;
+  }
+  const cert = residueCertificate(n);
+  if (!cert) {
+    output.textContent = 'No strict descent found within 10,000 shortcut steps.';
+    return;
+  }
+  output.textContent = '';
+  for (const line of [
+    `First descent: ${cert.k} shortcut steps. Certificate precision: ${cert.precision} bits.`,
+    `Certified class: n ≡ ${cert.residue} modulo 2^${cert.precision}.`,
+    `Least member greater than 1: ${cert.base}. Its value at descent: ${cert.baseImage}.`,
+    `Descent threshold for the observed parity word: ${cert.threshold}.`,
+  ]) {
+    const paragraph = document.createElement('p');
+    paragraph.textContent = line;
+    output.append(paragraph);
+  }
+}
+
 function renderOrbit() {
   if (!/^[0-9]{1,150}$/.test(start.value.trim()) || BigInt(start.value) < 1n) {
     byId('summary').textContent = 'Enter a positive decimal integer with up to 150 digits.';
+    byId('residueCertificate').textContent = '';
     return;
   }
   const initial = BigInt(start.value);
+  showCertificate(initial);
   let value = initial, peak = initial, descent = null;
   const values = [log2(initial)];
   for (let step = 1; step <= 10000 && value !== 1n; step++) {
@@ -172,6 +238,7 @@ for (const [label, value] of [
   ['Longest orbit', '9444732965739290427719'],
   ['Latest descent', '9444732965739290428095'],
   ['Highest peak', '9444732965739290429211'],
+  ['Early survivor 27', '27'],
 ]) {
   const button = document.createElement('button');
   button.textContent = label;
@@ -181,6 +248,15 @@ for (const [label, value] of [
   });
   byId('presets').append(button);
 }
+const sieveRows = [[1,3],[1,3],[2,3],[3,7],[4,7],[8,7],[13,27],[19,27],[38,27],[64,27],[128,27],[226,27],[367,27],[734,27],[1295,27],[2114,27],[4228,27],[7495,27],[14990,27],[27328,27],[46611,27],[93222,27],[168807,27],[286581,27]];
+const sieveDepth = byId('sieveDepth');
+function showSieveDepth() {
+  const k = Number(sieveDepth.value);
+  const [surviving, first] = sieveRows[k - 1];
+  byId('sieveStats').textContent = `${surviving.toLocaleString('en-US')} of ${(2 ** k).toLocaleString('en-US')} classes survive at ${k} bits. Smallest unresolved start: ${first}.`;
+}
+sieveDepth.addEventListener('input', showSieveDepth);
+showSieveDepth();
 renderTree();
 renderOrbit();
 </script>

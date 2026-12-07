@@ -28,7 +28,7 @@ output{display:block;min-height:1.5em;overflow-wrap:anywhere}
 <section>
 <h2>Follow a forward orbit</h2>
 <p>The chart shows log₂ of the exact integer value at each standard Collatz step. The dashed line marks the starting height. The dot marks the first descent below it.</p>
-<form id="orbitForm" class="controls"><label for="start">Start</label><input id="start" type="text" inputmode="numeric" value="9444732965739290427393" maxlength="150"><button>Plot orbit</button></form>
+<form id="orbitForm" class="controls"><label for="start">Start</label><input id="start" type="text" inputmode="numeric" value="9444732965739290427393" maxlength="160"><button>Plot orbit</button></form>
 <div id="presets" class="controls" style="margin-top:8px"></div>
 <canvas id="orbit" width="840" height="325" role="img" aria-label="Forward Collatz orbit on a logarithmic scale"></canvas>
 <output id="summary" aria-live="polite"></output>
@@ -42,6 +42,13 @@ output{display:block;min-height:1.5em;overflow-wrap:anywhere}
 <p>The table behind this slider uses exact integer arithmetic. A class survives if its least member greater than 1 has no descent within the selected number of shortcut steps.</p>
 <div class="controls"><label for="sieveDepth">Precision (bits)</label><input id="sieveDepth" type="range" min="1" max="24" value="24"><output id="sieveStats" for="sieveDepth"></output></div>
 <p>The all-odd branch survives every depth. Its representative is 2<sup>k</sup>−1 for k ≥ 2 and grows with precision.</p>
+</section>
+<section id="surviving-plateaus">
+<h2>How long can a surviving representative stay fixed?</h2>
+<p>For n = 2<sup>2m</sup> − 1, the residue branch has the same least eligible representative from depth 2m through 3m and survives every one of those levels. Choose m to compare this proven interval with the first observed descent.</p>
+<div class="controls"><label for="plateauM">Parameter m</label><input id="plateauM" type="range" min="1" max="256" value="64"><button id="plotPlateau" type="button">Plot this orbit above</button></div>
+<output id="plateauSummary" class="residue-result" aria-live="polite"></output>
+<canvas id="plateauChart" width="840" height="124" role="img" aria-label="Timeline showing the proved plateau and the first observed shortcut descent"></canvas>
 </section>
 <script>
 const byId = id => document.getElementById(id);
@@ -161,8 +168,8 @@ function showCertificate(n) {
 }
 
 function renderOrbit() {
-  if (!/^[0-9]{1,150}$/.test(start.value.trim()) || BigInt(start.value) < 1n) {
-    byId('summary').textContent = 'Enter a positive decimal integer with up to 150 digits.';
+  if (!/^[0-9]{1,160}$/.test(start.value.trim()) || BigInt(start.value) < 1n) {
+    byId('summary').textContent = 'Enter a positive decimal integer with up to 160 digits.';
     byId('residueCertificate').textContent = '';
     return;
   }
@@ -257,6 +264,44 @@ function showSieveDepth() {
 }
 sieveDepth.addEventListener('input', showSieveDepth);
 showSieveDepth();
+const plateauM = byId('plateauM');
+const plateauStart = m => (1n << BigInt(2 * m)) - 1n;
+function showPlateau() {
+  const m = Number(plateauM.value);
+  const n = plateauStart(m);
+  const cert = residueCertificate(n);
+  const first = cert?.k;
+  const end = Math.max(3 * m, first ?? 10000);
+  byId('plateauSummary').textContent = `m = ${m}. Least representative stays at ${n} from depth ${2 * m} through ${3 * m}. First shortcut descent: ${first ?? 'beyond the 10,000-step cap'}.`;
+  const chart = byId('plateauChart');
+  const ctx = chart.getContext('2d');
+  const x = j => 40 + (chart.width - 82) * j / end;
+  ctx.clearRect(0, 0, chart.width, chart.height);
+  ctx.font = '14px system-ui';
+  ctx.fillStyle = '#466173';
+  ctx.fillRect(x(0), 53, x(end) - x(0), 3);
+  ctx.fillStyle = '#71c3ef';
+  ctx.fillRect(x(2 * m), 48, x(3 * m) - x(2 * m), 13);
+  ctx.fillText(`Proved plateau: ${2 * m}–${3 * m}`, 40, 28);
+  ctx.fillStyle = '#f8bf7c';
+  if (first !== undefined) {
+    ctx.beginPath();
+    ctx.arc(x(first), 54, 6, 0, 2 * Math.PI);
+    ctx.fill();
+    ctx.textAlign = 'right';
+    ctx.fillText(`First descent: ${first}`, x(end), 86);
+    ctx.textAlign = 'left';
+  }
+  ctx.fillStyle = '#c2d1df';
+  ctx.fillText('Shortcut step or sieve depth', 40, 106);
+}
+plateauM.addEventListener('input', showPlateau);
+byId('plotPlateau').addEventListener('click', () => {
+  start.value = String(plateauStart(Number(plateauM.value)));
+  renderOrbit();
+  start.scrollIntoView({ block: 'center' });
+});
+showPlateau();
 renderTree();
 renderOrbit();
 </script>

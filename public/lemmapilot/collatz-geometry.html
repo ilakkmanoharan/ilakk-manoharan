@@ -50,6 +50,11 @@ output{display:block;min-height:1.5em;overflow-wrap:anywhere}
 <output id="plateauSummary" class="residue-result" aria-live="polite"></output>
 <canvas id="plateauChart" width="840" height="124" role="img" aria-label="Timeline showing the proved plateau and the first observed shortcut descent"></canvas>
 </section>
+<section id="odd-step-budget">
+<h2>Test the representative-dependent exit bound</h2>
+<p>For the start n above, count the odd inputs among the first k shortcut steps. If that count is a and (3n+1)<sup>a</sup> &lt; 2<sup>k</sup>n<sup>a</sup>, descent has occurred by k. A class whose least representative is n cannot survive at depth k or deeper.</p>
+<output id="oddBudgetSummary" class="residue-result" aria-live="polite"></output>
+</section>
 <script>
 const byId = id => document.getElementById(id);
 const tree = byId('tree');
@@ -167,14 +172,48 @@ function showCertificate(n) {
   }
 }
 
+function oddBudget(n) {
+  let value = n, odd = 0n, coefficient = 1n, denominator = 1n;
+  let first = null;
+  for (let k = 1; k <= 10000; k++) {
+    if (value % 2n) {
+      value = (3n * value + 1n) / 2n;
+      coefficient *= 3n;
+      odd++;
+    } else {
+      value /= 2n;
+    }
+    denominator *= 2n;
+    if (value < n && first === null) first = k;
+    if (coefficient < denominator && (3n*n+1n)**odd < denominator*n**odd) {
+      return { first, k, odd };
+    }
+  }
+  return null;
+}
+
+function showOddBudget(n) {
+  const output = byId('oddBudgetSummary');
+  if (n === 1n) {
+    output.textContent = 'The exit test applies to starts greater than 1.';
+    return;
+  }
+  const bound = oddBudget(n);
+  output.textContent = bound
+    ? `For n = ${n}, the inequality first holds at shortcut step ${bound.k} with ${bound.odd} odd steps. The first descent is step ${bound.first}.`
+    : 'The odd-step inequality did not trigger within 10,000 shortcut steps.';
+}
+
 function renderOrbit() {
   if (!/^[0-9]{1,160}$/.test(start.value.trim()) || BigInt(start.value) < 1n) {
     byId('summary').textContent = 'Enter a positive decimal integer with up to 160 digits.';
     byId('residueCertificate').textContent = '';
+    byId('oddBudgetSummary').textContent = '';
     return;
   }
   const initial = BigInt(start.value);
   showCertificate(initial);
+  showOddBudget(initial);
   let value = initial, peak = initial, descent = null;
   const values = [log2(initial)];
   for (let step = 1; step <= 10000 && value !== 1n; step++) {
@@ -246,6 +285,7 @@ for (const [label, value] of [
   ['Latest descent', '9444732965739290428095'],
   ['Highest peak', '9444732965739290429211'],
   ['Early survivor 27', '27'],
+  ['Plateau start 63', '63'],
 ]) {
   const button = document.createElement('button');
   button.textContent = label;

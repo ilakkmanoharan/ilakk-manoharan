@@ -31,6 +31,26 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="backward-fractal" aria-labelledby="backward-heading">
+          <h2 id="backward-heading" className="font-heading text-3xl font-semibold">The backward Collatz fractal</h2>
+          <p className="mt-3">Can the geometry of a repeating tree explain why every Collatz orbit eventually drops below where it started? The inverse tree gives that question a precise form. Start at 1, double each vertex, and add its odd predecessor (m−1)/3 when m is 4 modulo 6. Omit the return edge from 4 to 1 to display first-arrival paths. Radius shows reverse depth, and angles fit the branches on the page.</p>
+          <a className="mt-4 inline-block underline underline-offset-4" href="/lemmapilot/collatz-geometry.html">Open the interactive tree and orbit simulation</a>
+          <iframe title="Interactive backward Collatz tree and exact forward orbit simulation" src="/lemmapilot/collatz-geometry.html" loading="lazy" className="mt-3 h-[780px] w-full rounded-xl border" />
+          <h3 className="mt-6 text-xl font-semibold">Where repetition breaks</h3>
+          <p className="mt-3">Along a doubling ray, the odd-predecessor rule repeats according to the residue modulo 3. But each inverse division by 3 consumes a digit of that residue information. Two doublings followed by one odd inverse step give B(m) = (4m−1)/3, legal exactly when m is 1 modulo 3. The starts 1 + 2·3<sup>r</sup> and 1 + 2·3<sup>r+1</sup> agree modulo 2·3<sup>r</sup> and follow that same inverse word r times. The next repetition is legal only for the second start. The paper extends this obstruction to any fixed modulus.</p>
+          <h3 className="mt-6 text-xl font-semibold">What a geometric proof would need</h3>
+          <p className="mt-3">Complete coverage of the backward tree is equivalent to every n &gt; 1 eventually visiting a smaller positive integer. Strong induction then takes that smaller value to 1. A fixed inspection horizon cannot suffice. Starting from 2<sup>r</sup>−1 gives at least 2r standard steps without a strict descent. A geometric proof needs a mechanism that forces descent after a number of steps that can grow with the input. The multiplier three governs the arithmetic, and a link to physical dimensions would require a model that derives the rule from spatial geometry.</p>
+          <h3 className="mt-6 text-xl font-semibold">Experiment above 2<sup>73</sup></h3>
+          <p className="mt-3">All 4,096 consecutive starts from 9,444,732,965,739,290,427,393 through 9,444,732,965,739,290,431,488 reached 1 under exact integer iteration. The longest run took 872 standard steps. The latest first descent occurred at step 171. The explorer includes presets for these runs and shows what the orbit does before it descends. The interval sits beyond the reported range of the newer path-record search and Bařina’s published bound.</p>
+          <h3 className="mt-6 text-xl font-semibold">Lean verification</h3>
+          <p className="mt-3">Lean 4.33.1 checked the inverse-branch formula, tree membership equivalence, equivalence of universal descent and coverage, and the local residue identities. It also kernel-checked that the first tested start reaches 1 at step 567, with no axioms in that certificate. The other endpoints and the scan statistics come from the exact-integer program. The conjecture remains open.</p>
+          <nav aria-label="Backward Collatz paper and code" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent">SciLayer preprint</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf">Paper (PDF)</a>
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent">Lean proof and scan files</a>
+            <a className="underline underline-offset-4" href="https://collatz.talonsystems.no/">Path-record search</a>
+          </nav>
+        </section>
         <section>
           <h2 className="font-heading text-2xl font-semibold">The fractal idea</h2>
           <p className="mt-3">The Collatz conjecture asks whether every positive integer eventually reaches 1. The shortcut map divides an even input by 2 and sends an odd input n to (3n+1)/2. Each finite sequence of k odd and even choices selects one residue class modulo 2<sup>k</sup>. Each additional choice splits that class in two, forming a Cantor-like tree.</p>

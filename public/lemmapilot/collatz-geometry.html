@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Collatz tree and orbit explorer</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#101820;color:#eef4f9}
+body{margin:0 auto;max-width:980px;padding:clamp(16px,4vw,36px)}
+h1,h2{line-height:1.15} h1{font-size:clamp(26px,5vw,44px);margin-top:0}
+section{margin-top:24px;border:1px solid #344b5d;border-radius:16px;padding:clamp(12px,3vw,24px);background:#17232e}
+section h2{margin-top:0} p{line-height:1.55;color:#c2d1df}
+canvas{width:100%;height:auto;display:block;background:#111c26;border-radius:10px;margin:12px 0}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,input{font:inherit;color:inherit;background:#223547;border:1px solid #54738e;padding:7px 10px;border-radius:6px}
+button{cursor:pointer} button:hover{background:#2d4860} input[type=text]{width:min(100%,26ch)}
+output{display:block;min-height:1.5em;overflow-wrap:anywhere}
+.double{color:#71c3ef}.odd{color:#f8bf7c} a{color:#9fdaff}
+</style>
+<h1>Collatz tree and orbit explorer</h1>
+<section>
+<h2>Grow the tree backward from 1</h2>
+<p>Each ring adds one reverse step. <span class="double">Blue edges double the parent.</span> <span class="odd">Amber edges take the odd predecessor when the parent is 4 modulo 6.</span> The loop edge back to 1 is omitted. Angles arrange branches for display.</p>
+<div class="controls"><label for="depth">Depth</label><input id="depth" type="range" min="3" max="21" value="15"><output id="treeStats" for="depth"></output></div>
+<canvas id="tree" width="840" height="590" role="img" aria-label="Radial backward Collatz tree, with depth increasing away from the center"></canvas>
+<output id="treeValue">Select a node to see its value and use it as an orbit start.</output>
+</section>
+<section>
+<h2>Follow a forward orbit</h2>
+<p>The chart shows log₂ of the exact integer value at each standard Collatz step. The dashed line marks the starting height. The dot marks the first descent below it.</p>
+<form id="orbitForm" class="controls"><label for="start">Start</label><input id="start" type="text" inputmode="numeric" value="9444732965739290427393" maxlength="150"><button>Plot orbit</button></form>
+<div id="presets" class="controls" style="margin-top:8px"></div>
+<canvas id="orbit" width="840" height="325" role="img" aria-label="Forward Collatz orbit on a logarithmic scale"></canvas>
+<output id="summary" aria-live="polite"></output>
+<p>The default run starts at 2⁷³ + 1. The scan tested 4,096 consecutive starts from there. A complete global search beyond this interval was outside the experiment.</p>
+</section>
+<script>
+const byId = id => document.getElementById(id);
+const tree = byId('tree');
+const orbit = byId('orbit');
+const start = byId('start');
+const depth = byId('depth');
+let nodes = [];
+
+function grow(value, level, limit, kind) {
+  const node = { value, level, kind, children: [], leaves: 1 };
+  if (level < limit) {
+    node.children.push(grow(2n * value, level + 1, limit, 'double'));
+    if (value % 6n === 4n && value !== 4n) {
+      node.children.push(grow((value - 1n) / 3n, level + 1, limit, 'odd'));
+    }
+    node.leaves = node.children.reduce((sum, child) => sum + child.leaves, 0);
+  }
+  return node;
+}
+
+function renderTree() {
+  const limit = Number(depth.value);
+  const root = grow(1n, 0, limit, 'root');
+  const ctx = tree.getContext('2d');
+  ctx.clearRect(0, 0, tree.width, tree.height);
+  nodes = [];
+  const cx = tree.width / 2, cy = tree.height / 2;
+  function draw(node, from, to, parent) {
+    const angle = (from + to) / 2;
+    const radius = node.level / limit * (cy - 24);
+    node.x = cx + radius * Math.cos(angle);
+    node.y = cy + radius * Math.sin(angle);
+    nodes.push(node);
+    const color = node.kind === 'odd' ? '#f8bf7c' : '#71c3ef';
+    if (parent) {
+      ctx.beginPath();
+      ctx.moveTo(parent.x, parent.y);
+      ctx.lineTo(node.x, node.y);
+      ctx.lineWidth = node.kind === 'odd' ? 1.4 : 1;
+      ctx.strokeStyle = color;
+      ctx.stroke();
+    }
+    ctx.beginPath();
+    ctx.arc(node.x, node.y, parent ? 2 : 5, 0, Math.PI * 2);
+    ctx.fillStyle = parent ? color : '#fff';
+    ctx.fill();
+    let left = from;
+    for (const child of node.children) {
+      const right = left + (to - from) * child.leaves / node.leaves;
+      draw(child, left, right, node);
+      left = right;
+    }
+  }
+  draw(root, -Math.PI / 2, 3 * Math.PI / 2, null);
+  byId('treeStats').textContent = `Depth ${limit} · ${nodes.length} integers`;
+}
+
+function log2(value) {
+  const bits = value.toString(2);
+  const prefix = bits.slice(0, 40);
+  return bits.length - prefix.length + Math.log2(parseInt(prefix, 2));
+}
+
+function renderOrbit() {
+  if (!/^[0-9]{1,150}$/.test(start.value.trim()) || BigInt(start.value) < 1n) {
+    byId('summary').textContent = 'Enter a positive decimal integer with up to 150 digits.';
+    return;
+  }
+  const initial = BigInt(start.value);
+  let value = initial, peak = initial, descent = null;
+  const values = [log2(initial)];
+  for (let step = 1; step <= 10000 && value !== 1n; step++) {
+    value = value % 2n === 0n ? value / 2n : 3n * value + 1n;
+    if (value > peak) peak = value;
+    if (descent === null && value < initial) descent = step;
+    values.push(log2(value));
+  }
+  const steps = values.length - 1;
+  const ctx = orbit.getContext('2d');
+  ctx.clearRect(0, 0, orbit.width, orbit.height);
+  const scale = Math.max(1, log2(peak));
+  const x = i => 50 + i / Math.max(1, steps) * 762;
+  const y = h => 275 - h / scale * 240;
+  ctx.font = '13px system-ui';
+  ctx.fillStyle = '#c2d1df';
+  ctx.fillText('log₂(n)', 9, 19);
+  ctx.fillText(String(Math.round(scale)), 13, 40);
+  ctx.fillText('0', 24, 280);
+  ctx.fillText('Step 0', 50, 303);
+  ctx.textAlign = 'right';
+  ctx.fillText(String(steps), 812, 303);
+  ctx.textAlign = 'left';
+  ctx.strokeStyle = '#93a6b8';
+  ctx.setLineDash([5, 5]);
+  ctx.beginPath();
+  ctx.moveTo(50, y(values[0]));
+  ctx.lineTo(812, y(values[0]));
+  ctx.stroke();
+  ctx.setLineDash([]);
+  ctx.beginPath();
+  values.forEach((h, i) => i ? ctx.lineTo(x(i), y(h)) : ctx.moveTo(x(i), y(h)));
+  ctx.strokeStyle = '#71c3ef';
+  ctx.lineWidth = 1.4;
+  ctx.stroke();
+  if (descent !== null) {
+    ctx.beginPath();
+    ctx.arc(x(descent), y(values[descent]), 5, 0, 2 * Math.PI);
+    ctx.fillStyle = '#f8bf7c';
+    ctx.fill();
+  }
+  const outcome = value === 1n ? `Reached 1 in ${steps} steps` : 'Reached the 10,000-step cap';
+  byId('summary').textContent = `${outcome}. First descent: ${descent ?? 'none observed'}. Peak: ${peak}.`;
+}
+
+depth.addEventListener('input', renderTree);
+tree.addEventListener('click', event => {
+  const rect = tree.getBoundingClientRect();
+  const x = (event.clientX - rect.left) * tree.width / rect.width;
+  const y = (event.clientY - rect.top) * tree.height / rect.height;
+  const closest = nodes.reduce((best, node) => {
+    const distance = Math.hypot(x - node.x, y - node.y);
+    return distance < best.distance ? { node, distance } : best;
+  }, { distance: 9 });
+  if (closest.node) {
+    const node = closest.node;
+    byId('treeValue').textContent = `Selected ${node.value} at depth ${node.level}.`;
+    start.value = String(node.value);
+    renderOrbit();
+  }
+});
+byId('orbitForm').addEventListener('submit', event => {
+  event.preventDefault();
+  renderOrbit();
+});
+for (const [label, value] of [
+  ['First start', '9444732965739290427393'],
+  ['Longest orbit', '9444732965739290427719'],
+  ['Latest descent', '9444732965739290428095'],
+  ['Highest peak', '9444732965739290429211'],
+]) {
+  const button = document.createElement('button');
+  button.textContent = label;
+  button.addEventListener('click', () => {
+    start.value = value;
+    renderOrbit();
+  });
+  byId('presets').append(button);
+}
+renderTree();
+renderOrbit();
+</script>
+</html>

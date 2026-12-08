@@ -31,6 +31,71 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="research-thread" aria-labelledby="research-thread-heading">
+          <h2 id="research-thread-heading" className="font-heading text-3xl font-semibold">How I explored Collatz</h2>
+          <ol className="mt-4 divide-y">
+            <li className="space-y-3 pb-4">
+              <p>I saw the animation from @GuillaumeAIinSF - a simple demonstration of Collatz Conjecture</p>
+              <p>As soon as I saw it I just knew.</p>
+              <p>Fractals! Limitations of 3D space.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>2/18</strong> Could the repeating shape explain why Collatz numbers come back down? Could the 3 in 3n+1 have anything to do with three-dimensional space? I could draw the same tree in different dimensions. The repetition gave me something I could test in the arithmetic.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>3/18</strong> I started at 1 and ran Collatz backward. This makes a tree of the numbers that reach 1. To prove every positive integer is in the tree, it would be enough to show that every start greater than 1 eventually falls below itself. Then I could keep applying the same argument.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>4/18</strong> The backward branches repeat locally. But I found pairs of starting points that agree modulo any fixed modulus and still disagree later about whether the same backward moves are allowed. A residue label can tell me what happens nearby. Deeper branches can require more digits.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>5/18</strong> Then I looked at the odd/even choices going forward. I used the shortcut rule: halve an even number, and send an odd number to (3n+1)/2. Each new choice splits the possible starting numbers into two classes. That gives another tree, one bit at a time.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>6/18</strong> Follow one branch and watch its smallest nonnegative starting value. Each new bit leaves that value where it is or makes it jump. The branch comes from a positive integer exactly when the value eventually settles at that integer. Could I force the jumps to keep coming?</p>
+            </li>
+            <li className="py-4">
+              <p><strong>7/18</strong> I counted odd steps. An orbit that never repeats and never falls below its start needs a long-run odd fraction of at least about 63.1%. A positive cycle needs an odd fraction below that threshold. Could the order of the odd steps tell me more than the count?</p>
+            </li>
+            <li className="py-4">
+              <p><strong>8/18</strong> Long repeats of an expanding block like <code>110</code> let me rule out some branches. I also used the Thue–Morse sequence to build branches that keep jumping without long repeats. In that construction I choose the next block. In an actual orbit, the arithmetic chooses it.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>9/18</strong> I focused on four five-step blocks: <code>11110</code>, <code>11101</code>, <code>11011</code>, <code>10111</code>. Each has four odd steps. The start modulo 32 tells me which block comes next. The endpoint modulo 81 tells me which block just happened. I could read the same path from either end.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>10/18</strong> Every finite string of those blocks occurs for some positive start. Counting the possible starts gives a stronger restriction: at most 4X^(2/5) integers up to X could stay in the family forever. I could also show that sorting by smallest start gives the same order as sorting by endpoint.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>11/18</strong> Then I asked a finite question. What is the smallest start whose first 15 aligned blocks all come from those four? <strong>Lean verified 53,348,784,896,091.</strong> It checked that this number works and used 1,024 subtree certificates to rule out every smaller start.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>12/18</strong> Lean also checked the four block formulas, the bounds on their accumulated offsets, the endpoint ordering, and the rules for extending a branch and pruning the search. For the backward tree, it checked the inverse branches and the equivalence between full coverage and universal descent.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>13/18</strong> I built a sieve that keeps refining classes of starts. If the smallest member greater than 1 drops below itself at a given step, that same step works for the whole class. Lean checked the rule and proved that a surviving branch with bounded representatives would give a start that never descends.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>14/18</strong> Could a surviving branch be forced to jump within a fixed number of steps? Lean verified arbitrarily long stretches where the smallest start stays the same and the orbit still hasn’t descended. I also developed a test that uses the start and its odd-step count to certify descent.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>15/18</strong> Lean verified that test. If a start reaches 1 in h shortcut steps, the test succeeds by 11h. For 27, Lean checked that the first drop comes at step 59 and the test fires at step 65. Showing the test eventually succeeds for every start is equivalent to proving convergence.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>16/18</strong> In a related parity-count problem, Lean verified that every fixed cutoff misses some allowed starts. It also checked a conditional bound that depends on the input, a whole progression that qualifies at step 39, and an example whose first qualifying prefix takes 446 standard steps.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>17/18</strong> I ran an exact-integer scan of 4,096 consecutive starts beginning at 2^73+1. All reached 1. The longest trip took 872 standard steps. Lean separately checked that the first start reaches 1 in 567 standard steps.</p>
+            </li>
+            <li className="py-4">
+              <p><strong>18/18</strong> I started by asking whether a fractal could explain why Collatz comes back down. Now I can ask it in arithmetic: can an infinite surviving branch settle on a positive integer greater than 1? The 15-block minimum gives an exact finite answer. The infinite question is still open.</p>
+            </li>
+          </ol>
+          <nav aria-label="Thread sources" className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href={paper}>Parity-fractal preprint</a>
+            <a className="underline underline-offset-4" href={archive}>Lean proofs and certificate checker</a>
+          </nav>
+        </section>
         <section id="backward-fractal" aria-labelledby="backward-heading">
           <h2 id="backward-heading" className="font-heading text-3xl font-semibold">The backward Collatz fractal</h2>
           <p className="mt-3">Can the geometry of a repeating tree explain why every Collatz orbit eventually drops below where it started? The inverse tree gives that question a precise form. Start at 1, double each vertex, and add its odd predecessor (m−1)/3 when m is 4 modulo 6. Omit the return edge from 4 to 1 to display first-arrival paths. Radius shows reverse depth, and angles fit the branches on the page.</p>

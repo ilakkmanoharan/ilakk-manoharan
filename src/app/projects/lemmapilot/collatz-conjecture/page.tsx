@@ -96,6 +96,47 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>Lean proofs and certificate checker</a>
           </nav>
         </section>
+        <section id="papers-and-notes" aria-labelledby="papers-and-notes-heading">
+          <h2 id="papers-and-notes-heading" className="font-heading text-3xl font-semibold">Collatz papers and research notes</h2>
+          <div className="mt-4 divide-y">
+            <article className="space-y-2 pb-4">
+              <h3 className="text-xl font-semibold">From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum</h3>
+              <p>Covers posts 5–12 and the finite result in post 18. It traces the binary parity tree, residue jumps, odd-step density, and the repeated-block and Thue–Morse constructions. It then explains the input and endpoint congruences for the four-block family and the Lean proof that 53,348,784,896,091 is the smallest start for 15 aligned blocks.</p>
+              <p className="text-sm text-muted-foreground">Posted on SciLayer. Preprints.org received it on December 7, 2026, as Technical Note 248997.</p>
+              <ul className="flex flex-wrap gap-x-5 gap-y-2">
+                <li><a className="underline underline-offset-4" href={paper}>SciLayer preprint</a></li>
+                <li><a className="underline underline-offset-4" href={pdf}>Paper (PDF)</a></li>
+                <li><a className="underline underline-offset-4" href={archive}>Lean proofs and certificate checker</a></li>
+              </ul>
+            </article>
+            <article className="space-y-2 py-4">
+              <h3 className="text-xl font-semibold">The Backward Collatz Fractal and the Problem of Descent</h3>
+              <p>Covers posts 2–4, the backward-tree results in post 12, posts 13–15, and posts 17–18. It develops the inverse tree and the limits of fixed residue labels, then studies residue-class descent certificates, arbitrarily long plateaus, and the odd-step exit test. It records the scan of 4,096 starts above 2<sup>73</sup> and the first start’s Lean-checked 567-step path to 1.</p>
+              <p className="text-sm text-muted-foreground">Version 4 is posted on SciLayer. A separate external submission is unconfirmed.</p>
+              <ul className="flex flex-wrap gap-x-5 gap-y-2">
+                <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent">SciLayer preprint</a></li>
+                <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf">Paper (PDF)</a></li>
+                <li><a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/backward-collatz-fractal-descent">Lean proofs and scan files</a></li>
+              </ul>
+            </article>
+            <article className="space-y-2 py-4">
+              <h3 className="text-xl font-semibold">Three Dimensional Geometry and Collatz Descent</h3>
+              <p>Covers the geometric questions in posts 2–4. It proves that an integer-valued geometric rank that eventually decreases for every start above 1 would imply convergence. It also shows why fixed residue labels fail at arbitrary inverse depth and why a uniform step cutoff cannot guarantee strict descent.</p>
+              <p className="text-sm text-muted-foreground">An earlier version is posted on SciLayer. Preprints.org received the manuscript on December 8, 2026, as Technical Note 249041.</p>
+              <ul className="flex flex-wrap gap-x-5 gap-y-2">
+                <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent">SciLayer preprint</a></li>
+              </ul>
+            </article>
+            <article id="parity-count-notes" className="space-y-2 py-4">
+              <h3 className="text-xl font-semibold">Left to Solve notes for post 16</h3>
+              <ul className="list-disc space-y-2 pl-6">
+                <li><a className="underline underline-offset-4" href="/lemmapilot/collatz-notes/finite-depth.txt">Finite-depth obstruction</a> · Lean verified that every fixed standard-step cutoff misses some starts allowed by the specified residue conditions.</li>
+                <li><a className="underline underline-offset-4" href="/lemmapilot/collatz-notes/input-dependent-bounds.txt">Input-dependent bounds</a> · Lean verified a conditional bound, a whole progression that qualifies at step 39, and a start whose first qualifying prefix takes 446 standard steps.</li>
+              </ul>
+              <a className="inline-block underline underline-offset-4" href="https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R1.H1/agent.txt">Left to Solve problem brief</a>
+            </article>
+          </div>
+        </section>
         <section id="backward-fractal" aria-labelledby="backward-heading">
           <h2 id="backward-heading" className="font-heading text-3xl font-semibold">The backward Collatz fractal</h2>
           <p className="mt-3">Can the geometry of a repeating tree explain why every Collatz orbit eventually drops below where it started? The inverse tree gives that question a precise form. Start at 1, double each vertex, and add its odd predecessor (m−1)/3 when m is 4 modulo 6. Omit the return edge from 4 to 1 to display first-arrival paths. Radius shows reverse depth, and angles fit the branches on the page.</p>

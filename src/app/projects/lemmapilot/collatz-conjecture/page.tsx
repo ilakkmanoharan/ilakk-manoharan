@@ -112,7 +112,7 @@ export default function CollatzConjecturePage() {
             <article className="space-y-2 py-4">
               <h3 className="text-xl font-semibold">The Backward Collatz Fractal and the Problem of Descent</h3>
               <p>Covers posts 2–4, the backward-tree results in post 12, posts 13–15, and posts 17–18. It develops the inverse tree and the limits of fixed residue labels, then studies residue-class descent certificates, arbitrarily long plateaus, and the odd-step exit test. It records the scan of 4,096 starts above 2<sup>73</sup> and the first start’s Lean-checked 567-step path to 1.</p>
-              <p className="text-sm text-muted-foreground">Version 4 is posted on SciLayer. A separate external submission is unconfirmed.</p>
+              <p className="text-sm text-muted-foreground">Version 4 is posted on SciLayer. Preprints.org confirmed receipt as Technical Note 249275.</p>
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
                 <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent">SciLayer preprint</a></li>
                 <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf">Paper (PDF)</a></li>

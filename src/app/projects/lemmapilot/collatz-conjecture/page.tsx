@@ -5,11 +5,13 @@ const paper = "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lea
 const pdf = "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf";
 const archive = "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/collatz-four-blocks";
 const source = "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/activity/collatz-four-blocks";
+const consolidatedPaper = "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent";
+const consolidatedPdf = "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf";
 const h2Brief = "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2/agent.txt";
 
 export const metadata: Metadata = {
   title: "Collatz conjecture | LemmaPilot",
-  description: "From the Collatz parity fractal to a Lean-verified exact minimum for 15 aligned blocks.",
+  description: "Collatz research from the backward tree and geometric descent to Lean-verified parity certificates.",
 };
 
 export default function CollatzConjecturePage() {
@@ -32,6 +34,15 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="consolidated-paper" aria-labelledby="consolidated-paper-heading">
+          <h2 id="consolidated-paper-heading" className="font-heading text-3xl font-semibold">Collatz Geometry, Parity, and Descent</h2>
+          <p className="mt-3">I collected my Collatz papers, drafts, and Left to Solve notes in one 31-page preprint. It starts with my question about geometry and the backward tree, then follows the arithmetic through residue-class descent certificates, arbitrarily long plateaus in the sieve, and a test that uses the odd-step count to certify descent.</p>
+          <p className="mt-3">The paper explains how Lean verified 53,348,784,896,091 as the least starting value for fifteen aligned blocks from a particular four-block family. It also covers a separate Left to Solve parity-count problem, where every fixed step cutoff misses some eligible starts. The appendices preserve the notes and point to the code and proof audits. Collatz remains open.</p>
+          <nav aria-label="Consolidated Collatz paper" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href={consolidatedPaper}>Read the preprint on SciLayer</a>
+            <a className="underline underline-offset-4" href={consolidatedPdf}>Download the full paper (PDF)</a>
+          </nav>
+        </section>
         <section id="h2-progress" aria-labelledby="h2-progress-heading">
           <h2 id="h2-progress-heading" className="font-heading text-3xl font-semibold">Progress on the Left to Solve H2 parity step</h2>
           <p className="mt-2 text-sm text-muted-foreground">December 8, 2026 · H2 remains open</p>

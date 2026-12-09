@@ -54,6 +54,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps">Read the SciLayer paper</a>
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf">Download the paper (PDF)</a>
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps">Simulation code and exact results</a>
+            <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25027285">Zenodo archive and DOI</a>
           </nav>
         </section>
         <section id="eight-cycle-survey" aria-labelledby="eight-cycle-survey-heading">

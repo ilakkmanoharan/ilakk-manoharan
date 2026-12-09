@@ -46,6 +46,15 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="eight-cycle-survey" aria-labelledby="eight-cycle-survey-heading">
+          <h2 id="eight-cycle-survey-heading" className="font-heading text-3xl font-semibold">Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures</h2>
+          <p className="mt-3">This survey records my eight fractal-inspired rules, exact cycles, and Left to Solve proposals. It also connects the curvature tests, backward tree, parity sieve, Lean-checked 15-block minimum, and first-descent work. A companion audit checks the exact affine return around each of the eight cycles.</p>
+          <nav aria-label="Collatz survey and verification" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures">Read the SciLayer survey</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf">Download the paper (PDF)</a>
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-survey-and-eight-cycle-conjectures">Cycle audit and source</a>
+          </nav>
+        </section>
         <section id="ternary-seven-cycle" aria-labelledby="ternary-seven-cycle-heading">
           <h2 id="ternary-seven-cycle-heading" className="font-heading text-3xl font-semibold">Collatz Curvature and the Ternary Seven-Cycle Conjecture</h2>
           <p className="mt-3">I started by asking whether measuring how a Collatz curve bends could explain why integer trajectories reach 1. I calculated the exact curvature of a smooth graph that passes through every Collatz update. A second graph preserves those same values and slopes while making the curvature zero at every integer. The exact one-half scale comes from something else: each parity step halves the diameter of a branch in the 2-adic metric.</p>

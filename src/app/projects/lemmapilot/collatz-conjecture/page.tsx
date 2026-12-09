@@ -46,6 +46,31 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="collatz-publications" aria-labelledby="collatz-publications-heading">
+          <h2 id="collatz-publications-heading" className="font-heading text-3xl font-semibold">Collatz papers and submission record</h2>
+          <ul className="mt-3 list-disc space-y-1 pl-5">
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent">The Backward Collatz Fractal and the Problem of Descent</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle">Collatz Curvature and the Ternary Seven-Cycle Conjecture</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent">The Collatz Parity Fractal and the First-Descent Barrier</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note">A Research Note on Geometric Descent for Collatz</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent">Collatz Geometry, Parity, and Descent</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum">From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures">Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps">Seven Fractal-Inspired Collatz Maps</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent">Three Dimensional Geometry and Collatz Descent</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps">Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge</a></li>
+          </ul>
+          <dl className="mt-5 space-y-3">
+            <div>
+              <dt className="font-medium">Preprints.org</dt>
+              <dd>The Ternary Seven-Cycle paper was submitted as #249430, the seven-map paper as #249510, the eight-conjecture survey as #249519, and the three-map paper as #249526. The submission numbers refer to author receipts.</dd>
+            </div>
+            <div>
+              <dt className="font-medium">Journal correspondence</dt>
+              <dd>The Ternary Seven-Cycle manuscript was submitted to Proceedings of the AMS as 261209-tej89. I sent the eight-conjecture survey overlap inquiries to The American Mathematical Monthly and Notices of the AMS. Those inquiries are separate from formal submissions. Experimental Mathematics remains a prospective venue.</dd>
+            </div>
+          </dl>
+        </section>
         <section id="three-fractal-inspired-maps" aria-labelledby="three-fractal-inspired-maps-heading">
           <h2 id="three-fractal-inspired-maps-heading" className="font-heading text-3xl font-semibold">Three More Fractal-Inspired Collatz Maps</h2>
           <p className="mt-3">The pentaflake, Gosper curve, and Menger sponge suggest maps with six, seven, and twenty residue branches. Their designated cycles have periods five, seven, and six. I conjecture that every positive start enters the designated cycle for its map.</p>
@@ -55,6 +80,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf">Download the paper (PDF)</a>
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps">Simulation code and exact results</a>
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25027285">Zenodo archive and DOI</a>
+            <a className="underline underline-offset-4" href="https://ccchallenge.org/#Manoharan2026b">Collatz Conjecture Challenge listing</a>
           </nav>
         </section>
         <section id="eight-cycle-survey" aria-labelledby="eight-cycle-survey-heading">
@@ -65,6 +91,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf">Download the paper (PDF)</a>
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-survey-and-eight-cycle-conjectures">Cycle audit and source</a>
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25025763">Zenodo DOI</a>
+            <a className="underline underline-offset-4" href="https://ccchallenge.org/#Manoharan2026">Collatz Conjecture Challenge listing</a>
           </nav>
         </section>
         <section id="ternary-seven-cycle" aria-labelledby="ternary-seven-cycle-heading">

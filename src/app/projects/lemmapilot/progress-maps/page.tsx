@@ -79,6 +79,7 @@ export default function ProgressMapsPage() {
         <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
           A proposal for every Left to Solve profile to show progress by problem and credit the research behind each Lean-verified step.
         </p>
+        <a className="mt-3 inline-block underline underline-offset-4" href={sciLayer + "left-to-solve-research-credit"}>Read the SciLayer proposal</a>
         <nav aria-label="Example maps" className="mt-5 flex flex-wrap gap-4">
           {maps.map((map) => <a key={map.id} href={"#" + map.id} className="underline underline-offset-4">{map.title}</a>)}
         </nav>

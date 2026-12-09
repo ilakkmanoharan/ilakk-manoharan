@@ -56,6 +56,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps">Read the SciLayer preprint</a>
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf">Download the paper (PDF)</a>
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/seven-fractal-inspired-collatz-maps">Simulation code and results</a>
+            <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25025064">Zenodo DOI</a>
           </nav>
         </section>
         <section id="parity-fractal-first-descent" aria-labelledby="parity-fractal-first-descent-heading">

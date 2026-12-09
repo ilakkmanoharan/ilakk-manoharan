@@ -36,6 +36,17 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="ternary-seven-cycle" aria-labelledby="ternary-seven-cycle-heading">
+          <h2 id="ternary-seven-cycle-heading" className="font-heading text-3xl font-semibold">Collatz Curvature and the Ternary Seven-Cycle Conjecture</h2>
+          <p className="mt-3">I started by asking whether measuring how a Collatz curve bends could explain why integer trajectories reach 1. I calculated the exact curvature of a smooth graph that passes through every Collatz update. A second graph preserves those same values and slopes while making the curvature zero at every integer. The exact one-half scale comes from something else: each parity step halves the diameter of a branch in the 2-adic metric.</p>
+          <p className="mt-3">I then used a three-way, one-third refinement to design a new integer rule. For remainders 0, 1, and 2 modulo 3, the rule uses n/3, (4n + 8)/3, and (4n + 1)/3, respectively. It has the exact loop 4 → 8 → 11 → 15 → 5 → 7 → 12 → 4. Every start from 1 through 1,000,000 reached the loop, and exact enumeration found no other positive cycle of period at most 12.</p>
+          <p className="mt-3">The Ternary Seven-Cycle Conjecture asks whether every positive integer reaches that loop. The paper also proves that some starts grow for arbitrarily many initial steps, so a proof must account for long growth before descent.</p>
+          <nav aria-label="Ternary seven-cycle paper and experiments" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle">Read the SciLayer preprint</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf">Download the paper (PDF)</a>
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-curvature-and-ternary-seven-cycle">Simulation code and results</a>
+          </nav>
+        </section>
         <section id="parity-fractal-first-descent" aria-labelledby="parity-fractal-first-descent-heading">
           <h2 id="parity-fractal-first-descent-heading" className="font-heading text-3xl font-semibold">The Collatz Parity Fractal and the First-Descent Barrier</h2>
           <p className="mt-3">Each even or odd shortcut step refines the allowable starting values into one of two classes at half the previous 2-adic scale. My SciLayer preprint uses exact arithmetic to track the smallest start in each class that has stayed at or above its initial value. If that minimum ever settles along an infinite surviving branch, the same positive integer survives every step. Proving that all branch minima grow without bound is equivalent to proving Collatz.</p>

@@ -45,6 +45,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle">Read the SciLayer preprint</a>
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf">Download the paper (PDF)</a>
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-curvature-and-ternary-seven-cycle">Simulation code and results</a>
+            <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25014267">Zenodo DOI</a>
           </nav>
         </section>
         <section id="parity-fractal-first-descent" aria-labelledby="parity-fractal-first-descent-heading">

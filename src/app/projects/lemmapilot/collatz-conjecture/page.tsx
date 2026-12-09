@@ -46,6 +46,16 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="three-fractal-inspired-maps" aria-labelledby="three-fractal-inspired-maps-heading">
+          <h2 id="three-fractal-inspired-maps-heading" className="font-heading text-3xl font-semibold">Three More Fractal-Inspired Collatz Maps</h2>
+          <p className="mt-3">The pentaflake, Gosper curve, and Menger sponge suggest maps with six, seven, and twenty residue branches. Their designated cycles have periods five, seven, and six. I conjecture that every positive start enters the designated cycle for its map.</p>
+          <p className="mt-3">Exact simulations reached the designated cycle from every start through one million per rule. A separate exhaustive calculation rules out positive cycles of periods one through four. Each map still admits arbitrarily long initial growth.</p>
+          <nav aria-label="Three-map paper and verification" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps">Read the SciLayer paper</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf">Download the paper (PDF)</a>
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/three-fractal-inspired-collatz-maps">Simulation code and exact results</a>
+          </nav>
+        </section>
         <section id="eight-cycle-survey" aria-labelledby="eight-cycle-survey-heading">
           <h2 id="eight-cycle-survey-heading" className="font-heading text-3xl font-semibold">Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures</h2>
           <p className="mt-3">This survey records my eight fractal-inspired rules, exact cycles, and Left to Solve proposals. It also connects the curvature tests, backward tree, parity sieve, Lean-checked 15-block minimum, and first-descent work. A companion audit checks the exact affine return around each of the eight cycles.</p>

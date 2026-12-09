@@ -70,6 +70,13 @@ export default async function LemmaPilotPage() {
             </li>
           ))}
           <li>
+            <a href="#noisy-memory-retrocausal-capacity" className="group block h-full rounded-xl border border-border p-5 hover:border-primary/50 focus-visible:outline-2">
+              <span className="text-sm font-medium text-muted-foreground">Open problem · Quantum information</span>
+              <h3 className="mt-2 font-heading text-xl font-semibold group-hover:underline">Noisy-memory retrocausal capacity</h3>
+              <p className="mt-2 leading-relaxed text-muted-foreground">Determine the exact rate when both links erase half their qubits.</p>
+            </a>
+          </li>
+          <li>
             <Link href={base + "/collatz-conjecture"} className="group block h-full rounded-xl border border-border p-5 hover:border-primary/50 focus-visible:outline-2">
               <span className="text-sm font-medium text-muted-foreground">Open problem · Lean-verified finite result</span>
               <h3 className="mt-2 font-heading text-xl font-semibold group-hover:underline">Collatz conjecture</h3>
@@ -77,6 +84,33 @@ export default async function LemmaPilotPage() {
             </Link>
           </li>
         </ul>
+      </section>
+      <section className="mt-12 scroll-mt-24 rounded-xl border p-5 md:p-7" id="noisy-memory-retrocausal-capacity" aria-labelledby="retrocausal-heading">
+        <h2 id="retrocausal-heading" className="font-heading text-2xl font-semibold tracking-tight">
+          The Noisy-Memory Retrocausal Capacity Problem
+        </h2>
+        <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+          Imagine two terrestrial stations roughly 13,000 km apart, operating one week apart.
+          Ordinary quantum dynamics give the earlier station no information about a bit independently
+          chosen later. The research question asks how much quantum information could be recovered
+          earlier if the stations were given a hypothetical backward channel in a postselected model.
+        </p>
+        <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+          Each link has an equal use budget and flags its erased qubits. With 50% erasure on the
+          backward link, the capacity is positive for every forward erasure probability below 100%.
+          When both links erase 50%, the paper gives an achievable rate of about 0.15936 and an
+          upper bound of about 1.16096 qubits per backward use.
+        </p>
+        <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+          The open problem is to determine the exact symmetric capacity. One route is to use
+          shared encoder and decoder marginals to bound the ratio of target overlap to the
+          feedback-dependent normalization weight. The current manuscript gives analytical proofs.
+        </p>
+        <nav aria-label="Retrocausal capacity links" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+          <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/retrocausal-erasure-capacity">SciLayer preprint</a>
+          <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/retrocausal-erasure-capacity/retrocausal-erasure-capacity.pdf">Paper PDF</a>
+          <a className="underline underline-offset-4" href="https://arxiv.org/abs/2509.08965">Prior work</a>
+        </nav>
       </section>
       {sections.map(({ title, phase }) => {
         const group = entries.filter((entry) => entry.phase === phase);

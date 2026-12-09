@@ -40,6 +40,7 @@ export default async function LemmaPilotPage() {
           <a className="underline underline-offset-4" href={repo}>GitHub</a>
           <a className="underline underline-offset-4" href={repo + "/tree/main/activity"}>Proof search records</a>
           <a className="underline underline-offset-4" href={repo + "/blob/main/activity/catalog-review.md"}>Catalog review</a>
+          <Link className="underline underline-offset-4" href={base + "/progress-maps"}>Left to Solve progress maps</Link>
         </nav>
         <a className="mt-3 inline-block underline underline-offset-4" href="#papers">Research papers</a>
       </header>

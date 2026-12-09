@@ -11,9 +11,19 @@ const firstDescentPaper = "https://sci-layer.vercel.app/articles/collatz-fractal
 const firstDescentCode = "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-fractal-energy-first-descent";
 const h2Brief = "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2/agent.txt";
 
+const fractalProposals = [
+  { name: "Sierpiński triangle", modulus: 3, cycle: "4 → 8 → 5 → 4", pr: 241598 },
+  { name: "Koch curve", modulus: 4, cycle: "3 → 7 → 12 → 3", pr: 241599 },
+  { name: "Cantor dust", modulus: 4, cycle: "1 → 2 → 6 → 11 → 18 → 26 → 36 → 9 → 4 → 1", pr: 241600 },
+  { name: "Vicsek fractal", modulus: 5, cycle: "1 → 6 → 13 → 26 → 41 → 62 → 105 → 21 → 34 → 11 → 20 → 4 → 5 → 1", pr: 241601 },
+  { name: "Hexaflake", modulus: 7, cycle: "1 → 2 → 6 → 9 → 7 → 1", pr: 241603 },
+  { name: "Sierpiński carpet", modulus: 8, cycle: "1 → 7 → 5 → 6 → 8 → 1", pr: 241604 },
+  { name: "Three-of-four Cantor product", modulus: 9, cycle: "5 → 7 → 14 → 17 → 6 → 13 → 16 → 30 → 12 → 8 → 5", pr: 241606 },
+];
+
 export const metadata: Metadata = {
   title: "Collatz conjecture | LemmaPilot",
-  description: "Collatz parity fractals, exact first-descent experiments, and Lean-verified parity certificates.",
+  description: "Collatz parity fractals, first-descent experiments, and eight Left to Solve cycle conjecture proposals.",
 };
 
 export default function CollatzConjecturePage() {
@@ -46,6 +56,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf">Download the paper (PDF)</a>
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-curvature-and-ternary-seven-cycle">Simulation code and results</a>
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25014267">Zenodo DOI</a>
+            <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/241198">Left to Solve proposal #241198</a>
           </nav>
         </section>
         <section id="seven-fractal-inspired-maps" aria-labelledby="seven-fractal-inspired-maps-heading">
@@ -58,6 +69,20 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/seven-fractal-inspired-collatz-maps">Simulation code and results</a>
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25025064">Zenodo DOI</a>
           </nav>
+          <div className="mt-6" id="fractal-cycle-proposals">
+            <h3 className="font-heading text-xl font-semibold">Seven Left to Solve proposals</h3>
+            <p className="mt-2">Each proposal gives a different residue rule and asks whether every positive integer eventually reaches its listed cycle. The original ternary seven-cycle proposal uses a separate rule and is linked above.</p>
+            <ul className="mt-3 divide-y divide-border">
+              {fractalProposals.map(({ name, modulus, cycle, pr }) => (
+                <li key={pr} className="py-3">
+                  <a className="font-medium underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${pr}`}>
+                    {name} · Left to Solve #{pr}
+                  </a>
+                  <p className="text-sm text-muted-foreground">Modulo {modulus}. Proposed common cycle {cycle}.</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </section>
         <section id="parity-fractal-first-descent" aria-labelledby="parity-fractal-first-descent-heading">
           <h2 id="parity-fractal-first-descent-heading" className="font-heading text-3xl font-semibold">The Collatz Parity Fractal and the First-Descent Barrier</h2>

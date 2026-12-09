@@ -83,7 +83,7 @@ export default async function LemmaPilotPage() {
             <Link href={base + "/collatz-conjecture"} className="group block h-full rounded-xl border border-border p-5 hover:border-primary/50 focus-visible:outline-2">
               <span className="text-sm font-medium text-muted-foreground">Open problem · Lean-verified finite result</span>
               <h3 className="mt-2 font-heading text-xl font-semibold group-hover:underline">Collatz conjecture</h3>
-              <p className="mt-2 leading-relaxed text-muted-foreground">From the binary tree of parity patterns to an exact minimum for 15 aligned blocks.</p>
+              <p className="mt-2 leading-relaxed text-muted-foreground">Parity fractals, a Lean-checked 15-block minimum, and eight cycle conjectures proposed on Left to Solve.</p>
             </Link>
           </li>
         </ul>

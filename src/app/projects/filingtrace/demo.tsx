@@ -12,7 +12,7 @@ const fields = [
   ["non_us_revenue_share", "Non-U.S. share"],
 ] as const;
 
-type Field = {
+export type Field = {
   status: string;
   value?: string;
   unit?: string;
@@ -21,7 +21,11 @@ type Field = {
   reason?: string;
 };
 
-const integer = new Intl.NumberFormat("en-US");
+function amountText(value: string) {
+  const [whole, fraction] = value.split(".");
+  const grouped = whole.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  return fraction === undefined ? grouped : `${grouped}.${fraction}`;
+}
 const percent = (value: number) => `${(100 * value).toFixed(1)}%`;
 const control = "rounded-lg border border-border bg-background px-3 py-2 text-sm";
 const labels: Record<string, string> = {
@@ -35,7 +39,7 @@ function FieldValue({ field, url }: { field: Field; url: string }) {
   return (
     <>
       <span className="font-semibold tabular-nums">
-        {field.unit === "percent" ? `${field.value}%` : integer.format(Number(field.value))}
+        {field.unit === "percent" ? `${field.value}%` : amountText(field.value)}
       </span>
       {field.unit !== "percent" && <span className="ml-1 text-xs text-muted-foreground">{field.unit}</span>}
       <span className="mt-1 flex flex-wrap gap-2 text-xs">
@@ -45,6 +49,36 @@ function FieldValue({ field, url }: { field: Field; url: string }) {
       </span>
       {field.source_labels?.length ? <span className="mt-1 block text-xs text-muted-foreground">{field.source_labels.join(" + ")}</span> : null}
     </>
+  );
+}
+
+export type FilingPeriod = {
+  fiscal_year: string;
+  period_end: string | null;
+  fields: Record<(typeof fields)[number][0], Field>;
+};
+
+export function ResultsTable({ periods, url }: { periods: FilingPeriod[]; url: string }) {
+  return (
+    <div className="overflow-x-auto rounded-lg border border-border">
+      <table className="w-full min-w-[650px] text-left text-sm">
+        <caption className="sr-only">FilingTrace results by fiscal period</caption>
+        <thead className="bg-muted/60">
+          <tr>
+            <th scope="col" className="px-4 py-3">Period end</th>
+            {fields.map(([key, label]) => <th scope="col" key={key} className="px-4 py-3">{label}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {periods.map((period) => (
+            <tr className="border-t border-border align-top" key={period.period_end ?? period.fiscal_year}>
+              <th scope="row" className="whitespace-nowrap px-4 py-3 font-mono text-xs font-medium">{period.period_end ?? period.fiscal_year}</th>
+              {fields.map(([key]) => <td key={key} className="px-4 py-3"><FieldValue field={period.fields[key]} url={url} /></td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -88,25 +122,7 @@ export function FilingTraceDemo() {
             </div>
           ))}
         </div>
-        <div className="overflow-x-auto rounded-lg border border-border">
-          <table className="w-full min-w-[650px] text-left text-sm">
-            <caption className="sr-only">FilingTrace results by fiscal period</caption>
-            <thead className="bg-muted/60">
-              <tr>
-                <th scope="col" className="px-4 py-3">Period end</th>
-                {fields.map(([key, label]) => <th scope="col" key={key} className="px-4 py-3">{label}</th>)}
-              </tr>
-            </thead>
-            <tbody>
-              {report.periods.map((period) => (
-                <tr className="border-t border-border align-top" key={period.period_end ?? period.fiscal_year}>
-                  <th scope="row" className="whitespace-nowrap px-4 py-3 font-mono text-xs font-medium">{period.period_end ?? period.fiscal_year}</th>
-                  {fields.map(([key]) => <td key={key} className="px-4 py-3"><FieldValue field={period.fields[key]} url={sample.url} /></td>)}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ResultsTable periods={report.periods} url={sample.url} />
         <div className="grid gap-4 text-sm md:grid-cols-2">
           <div>
             <p className="font-medium">Source evidence</p>
@@ -122,7 +138,7 @@ export function FilingTraceDemo() {
           </div>
         </div>
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
-          <p className="text-xs text-muted-foreground">Replays recorded Python CLI outputs. Browser controls do not process uploaded PDFs.</p>
+          <p className="text-xs text-muted-foreground">Replays recorded Python CLI outputs for these samples.</p>
           <a href={`data:application/json;charset=utf-8,${encodeURIComponent(JSON.stringify(report, null, 2))}`} download={`filingtrace-${report.filing.replace(/\.pdf$/i, "")}-${limit}.json`} className="text-sm font-medium text-primary underline underline-offset-2">Download run JSON</a>
         </div>
       </CardContent>

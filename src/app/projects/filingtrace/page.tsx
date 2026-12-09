@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { FilingTraceDemo, ShareLab, CoverageLab } from "./demo";
 import { InterviewPresentation } from "./presentation";
+import { FilingTraceUpload } from "./upload";
 import data from "./demo-data.json";
 
 export const metadata: Metadata = {
@@ -32,7 +33,7 @@ const faq = [
   ["How would you add year-over-year foreign revenue growth?", "Define the change as (current minus prior) divided by prior for compatible consecutive periods. Abstain for missing, incompatible, or zero prior revenue. Add independent labels and cases for fiscal-date and reporting-basis changes."],
   ["What if the filing is scanned?", "Check whether text extraction yields a usable layer. An OCR stage would need its own latency and accuracy measurements, including page recall and wrong-period errors."],
   ["What if a wrong answer costs five times a miss?", "Define that weighted loss before choosing a threshold, then compare policies on challenging unseen filings. The current rank signal changed coverage, but all returned values on this benchmark were correct."],
-  ["Where does AI fit?", "AI tools assisted development. The Python CLI uses deterministic PDF parsing and decimal arithmetic with zero runtime LLM calls. This portfolio demo replays recorded runs and calculates what-if values in the browser."],
+  ["Where does AI fit?", "AI tools assisted development. The Python CLI uses deterministic PDF parsing and decimal arithmetic with zero runtime LLM calls. The upload mode runs the Python extractor on Vercel. The sample controls replay recorded runs, and the what-if calculations run in your browser."],
 ];
 
 export default function FilingTracePage() {
@@ -44,12 +45,19 @@ export default function FilingTracePage() {
           <h1 className="font-heading text-4xl font-semibold tracking-tight sm:text-6xl">FilingTrace</h1>
           <p className="mt-4 max-w-2xl text-base leading-7 text-slate-200 sm:text-lg">Follow a geographic revenue figure from a 10-K PDF to a cited result. Explore the extraction decisions, change the page limit, and see when the system abstains.</p>
           <nav className="mt-6 flex flex-wrap gap-3 text-sm font-medium" aria-label="FilingTrace sections">
-            <a className="rounded-lg bg-white px-4 py-2 text-[#10243b]" href="#demo">Open demo</a>
+            <a className="rounded-lg bg-white px-4 py-2 text-[#10243b]" href="#upload">Upload a 10-K</a>
+            <a className="rounded-lg border border-slate-400 px-4 py-2 text-white" href="#demo">Sample demo</a>
             <a className="rounded-lg border border-slate-400 px-4 py-2 text-white" href="#about">About</a>
             <a className="rounded-lg border border-slate-400 px-4 py-2 text-white" href="#presentation">Presentation</a>
           </nav>
         </div>
       </header>
+
+      <section id="upload" className={section}>
+        <h2 className={heading}>Run FilingTrace on a new PDF</h2>
+        <p className={copy}>Upload a 10-K to extract U.S. revenue, non-U.S. revenue, and share by fiscal period. Each supported result links to its source page.</p>
+        <FilingTraceUpload />
+      </section>
 
       <section id="demo" className={section}>
         <h2 className={heading}>Explore a filing</h2>

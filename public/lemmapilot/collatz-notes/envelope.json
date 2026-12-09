@@ -1,0 +1,85 @@
+{
+  "limit": 5000000,
+  "cap": 10000,
+  "records": [
+    {
+      "start": 2,
+      "first_descent": 1,
+      "first_depth": 0,
+      "last_depth": 0
+    },
+    {
+      "start": 3,
+      "first_descent": 4,
+      "first_depth": 1,
+      "last_depth": 3
+    },
+    {
+      "start": 7,
+      "first_descent": 7,
+      "first_depth": 4,
+      "last_depth": 6
+    },
+    {
+      "start": 27,
+      "first_descent": 59,
+      "first_depth": 7,
+      "last_depth": 58
+    },
+    {
+      "start": 703,
+      "first_descent": 81,
+      "first_depth": 59,
+      "last_depth": 80
+    },
+    {
+      "start": 10087,
+      "first_descent": 105,
+      "first_depth": 81,
+      "last_depth": 104
+    },
+    {
+      "start": 35655,
+      "first_descent": 135,
+      "first_depth": 105,
+      "last_depth": 134
+    },
+    {
+      "start": 270271,
+      "first_descent": 164,
+      "first_depth": 135,
+      "last_depth": 163
+    },
+    {
+      "start": 362343,
+      "first_descent": 165,
+      "first_depth": 164,
+      "last_depth": 164
+    },
+    {
+      "start": 381727,
+      "first_descent": 173,
+      "first_depth": 165,
+      "last_depth": 172
+    },
+    {
+      "start": 626331,
+      "first_descent": 176,
+      "first_depth": 173,
+      "last_depth": 175
+    },
+    {
+      "start": 1027431,
+      "first_descent": 183,
+      "first_depth": 176,
+      "last_depth": 182
+    },
+    {
+      "start": 1126015,
+      "first_descent": 224,
+      "first_depth": 183,
+      "last_depth": 223
+    }
+  ],
+  "first_depth_excluding_full_interval": 224
+}

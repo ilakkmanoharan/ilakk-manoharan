@@ -7,11 +7,13 @@ const archive = "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity
 const source = "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/activity/collatz-four-blocks";
 const consolidatedPaper = "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent";
 const consolidatedPdf = "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf";
+const firstDescentPaper = "https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent";
+const firstDescentCode = "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-fractal-energy-first-descent";
 const h2Brief = "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2/agent.txt";
 
 export const metadata: Metadata = {
   title: "Collatz conjecture | LemmaPilot",
-  description: "Collatz research from the backward tree and geometric descent to Lean-verified parity certificates.",
+  description: "Collatz parity fractals, exact first-descent experiments, and Lean-verified parity certificates.",
 };
 
 export default function CollatzConjecturePage() {
@@ -34,6 +36,19 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="parity-fractal-first-descent" aria-labelledby="parity-fractal-first-descent-heading">
+          <h2 id="parity-fractal-first-descent-heading" className="font-heading text-3xl font-semibold">The Collatz Parity Fractal and the First-Descent Barrier</h2>
+          <p className="mt-3">Each even or odd shortcut step refines the allowable starting values into one of two classes at half the previous 2-adic scale. My SciLayer preprint uses exact arithmetic to track the smallest start in each class that has stayed at or above its initial value. If that minimum ever settles along an infinite surviving branch, the same positive integer survives every step. Proving that all branch minima grow without bound is equivalent to proving Collatz.</p>
+          <p className="mt-3">The paper’s simulation checked every start from 2 through 1,000,000 and cross-checked parity-tree counts through depth 24. Its longest delay was 176 shortcut steps, starting at 626,331. In a follow-up scan through 5,000,000, the smallest start still alive at depths 183 through 223 was 1,126,015. By depth 224 every start in that test range had dropped below itself.</p>
+          <p className="mt-3">The follow-up rules out stabilization for two classes of branches. An expanding parity block repeated indefinitely forces its least start to grow by a divisibility bound. A branch with slowly growing multiplier spread also cannot come from a positive integer. Counting the residue classes of overlapping parity windows shows that a nonrepeating positive orbit needs at least polynomial growth in the ratio of its largest and smallest cumulative multipliers.</p>
+          <p className="mt-3">The remaining proof needs to handle nontrivial cycles and aperiodic paths with wider multiplier excursions. A falling share of surviving classes gives information across starts. A proof needs to exclude survival for each fixed start.</p>
+          <nav aria-label="Parity fractal preprint and follow-up" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href={firstDescentPaper}>Read the SciLayer preprint</a>
+            <a className="underline underline-offset-4" href={firstDescentCode}>Simulation and exact results</a>
+            <a className="underline underline-offset-4" href="/lemmapilot/collatz-notes/first-descent-branch-followup.txt">Read the proof attempt</a>
+            <a className="underline underline-offset-4" href="/lemmapilot/collatz-notes/envelope.json">Extended scan data</a>
+          </nav>
+        </section>
         <section id="consolidated-paper" aria-labelledby="consolidated-paper-heading">
           <h2 id="consolidated-paper-heading" className="font-heading text-3xl font-semibold">Collatz Geometry, Parity, and Descent</h2>
           <p className="mt-3">I collected my Collatz papers, drafts, and Left to Solve notes in one 31-page preprint. It starts with my question about geometry and the backward tree, then follows the arithmetic through residue-class descent certificates, arbitrarily long plateaus in the sieve, and a test that uses the odd-step count to certify descent.</p>

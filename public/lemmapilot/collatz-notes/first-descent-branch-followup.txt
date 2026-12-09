@@ -1,0 +1,83 @@
+# When a surviving Collatz branch must leave every fixed representative
+
+Ilakkuvaselvi Manoharan · ORCID 0009-0008-8073-5416
+
+December 8, 2026 · LemmaPilot follow-up research note
+
+## Setup
+
+Use the shortcut map. On a parity prefix of length j with s_j odd steps, write T^j(n) = (3^s_j n + b_j)/2^j and let L_j = 3^s_j/2^j. A surviving node has a positive representative n > 1 for which no prefix iterate has fallen below n. At step j, if 3^s_j < 2^j, survival requires (2^j - 3^s_j)n <= b_j. Otherwise the step gives no upper bound on n. All witnesses in one cylinder are therefore the elements of an arithmetic progression up to an upper threshold.
+
+The least eligible witness is nondecreasing down a surviving branch because its sets of witnesses are nested. If bounded, it stabilizes at one integer n >= 2, which realizes the whole branch and never descends. Conversely, any integer that never descends gives such a bounded branch. A single strict coefficient contraction bounds all later witnesses on its branch by the same number, so every infinite surviving branch through that node would stabilize. Eliminating *every* positive survivor exactly at its first coefficient contraction would be Terras's coefficient stopping time assertion. That assertion alone would still leave the branches with no coefficient contraction.
+
+## Expanding periodic tails
+
+Suppose a parity block has length p, odd count s, and affine map y -> (Ay+B)/Q, where A=3^s, Q=2^p, and A>Q. Set D=A-Q. For each repetition, Q(Dy_next+B)=A(Dy+B). For m legal repetitions from y, this yields
+
+    Q^m divides D y+B, and so Q^m <= D y+B.
+
+Here gcd(A,Q)=1, and D y+B is positive for a positive block start. If the repetitions begin after a fixed prefix with endpoint y=(a n+b)/q, then
+
+    q Q^m <= D a n + D b + q B.
+
+Consequently all positive representatives of longer and longer prefixes of such an infinite branch grow at least exponentially in the number of repetitions. For the repeating block OOE, the map is (9y+5)/8, and m repeats force 8^m to divide y+5. An eventually periodic parity path with a contracting block is different. If an integer realizes that path, the same affine identity with signed difference shows that its block start is exactly B/(Q-A), hence on a periodic orbit. A nontrivial positive cycle has not been excluded in general.
+
+## A pointwise lower bound on multiplier spread
+
+An infinite branch prescribes its cumulative multipliers L_j=3^s_j/2^j. At depth K, define the spread
+
+    R_K = max_{0<=j<=K} L_j / min_{0<=j<=K} L_j.
+
+Every positive nonrepeating Collatz orbit must satisfy R_K >= c K^eta for K >= max(n,4), where
+
+    theta = (1+sqrt(3))/(2 sqrt(2)),
+    eta = -(2/3) log_2(theta) > 0,
+    c = (3 theta/14)^(2/3).
+
+Here eta is about 0.0333. For the proof, normalize each step by the multiplier accumulated up to that point. An even step adds zero to n_j/L_j, and an odd step at index i adds exactly 1/(3 L_i). Consequently, for 0<=j<=K,
+
+    n_j = L_j n + sum over odd i<j of L_j/(3 L_i)
+        <= R_K(n + K/3).
+
+Write X=R_K(n+K/3) and choose d=floor(log_2 K). Each n_i with 0<=i<=K-d belongs to a residue class whose next d-step multiplier is at least 1/R_K, since that multiplier is L_(i+d)/L_i. For a uniformly selected residue modulo 2^d the d labels are fair independent bits, by the parity bijection. If P is the product of their multipliers, then the mean of sqrt(P) is theta^d. At most a fraction sqrt(R_K) theta^d of the classes can have P>=1/R_K, by Markov's inequality.
+
+Each such class contains at most X/2^d+1 positive values at most X. The K-d+1 visited values are distinct under the hypothesis. Counting their available classes yields
+
+    K-d+1 <= sqrt(R_K) theta^d (X + 2^d)
+           <= (7/3) K R_K^(3/2) theta^d.
+
+For K>=max(n,4), use K-d+1>=K/2 and theta^d <= theta^(-1) K^(log_2 theta) to obtain the stated bound. The random variable is used only to count residue classes. The orbit itself is deterministic.
+
+If a positive orbit repeats, its parity tail is periodic. Each period of length p multiplies L by 3^s/2^p != 1, so its spread grows exponentially. Therefore neither type of positive orbit can realize an infinite branch with bounded spread, or even a branch with R_K/K^eta tending to zero along a subsequence. Every infinite surviving branch of that kind has least representatives tending to infinity.
+
+In particular, this covers all branches with multipliers between 1 and 4 and the critical upper mechanical word with s_j=ceil(j log_3 2). A related preprint gives sharper finite exit bounds for that particular word. The use of moving parity windows explains the obstruction to extending this method. Wide spread increases both the available range X and the fraction of windows still allowed, and the counting estimate then permits all K-d+1 iterates.
+
+## Exact finite survivor envelope
+
+Let M(k) be the least n>=2 whose first k shortcut iterates are all at least n. This is also the least witness across the entire surviving tree at depth k. It exists at each finite depth, for example by the all-odd family. The record first-descent times in an ascending scan recover M(k) exactly whenever its minimum lies in the scanned interval.
+
+| Depth k | Least witness M(k) |
+|---:|---:|
+| 7–58 | 27 |
+| 135–163 | 270,271 |
+| 173–175 | 626,331 |
+| 176–182 | 1,027,431 |
+| 183–223 | 1,126,015 |
+| 224 | >5,000,000 |
+
+All starts from 2 through 5,000,000 descended. The largest first-descent time in that range was 224 shortcut steps. The table's last row is a lower bound and every preceding row is an exact global minimum. The accompanying Python scan reproduces the records.
+
+## Remaining proof gap
+
+A sequence of lower bounds on M(k) tending to infinity would prove the conjecture. The scan gives only one further finite bound, and the structural arguments above allow both contracting periodic tails and aperiodic paths with at least polynomial multiplier spread. The latter include paths whose prefix multipliers keep growing or make wide excursions. Parity availability, average drift over residue classes, and the finite survivor counts do not give a bound along each fixed positive representative. The missing step is a pointwise estimate strong enough either to force a strict drop or to rule out the integer realization of every remaining branch. The base conjecture remains open.
+
+The companion Lean file checks the affine contraction inequality, the expanding repetition bound, and an elementary counting lemma used in the initial narrow-range argument. The stronger moving-window spread bound is proved above in prose.
+
+## References
+
+- Lean lemmas: https://ilakk-manoharan.vercel.app/lemmapilot/collatz-notes/SurvivingBranch.lean
+- Python scan: https://ilakk-manoharan.vercel.app/lemmapilot/collatz-notes/survivor_envelope.py
+- Scan results: https://ilakk-manoharan.vercel.app/lemmapilot/collatz-notes/envelope.json
+- SciLayer preprint: https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent
+- Terras, A stopping time problem on the positive integers: https://doi.org/10.4064/aa-30-3-241-252
+- Sharp Exit Bounds for the Critical Sturmian Parity Word of the 3x+1 Map: https://aixiv.online/abs/2611.00363

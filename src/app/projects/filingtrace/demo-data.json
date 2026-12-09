@@ -1,0 +1,1404 @@
+{
+  "samples": [
+    {
+      "company": "Alphabet",
+      "url": "https://companiesmarketcap.com/annual-reports/4.ar.en.2024.pdf",
+      "page": 70,
+      "note": "The split excludes separately reported hedging gains. Both direct amounts are valid, but the share correctly abstains.",
+      "runs": {
+        "1": {
+          "report": {
+            "filing": "alphabet-2024.pdf",
+            "company": "Alphabet",
+            "filed_on": "2025-02-05",
+            "candidate_pages": [
+              41
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 6.0428,
+              "locate": 0.0553,
+              "extract": 0.3758,
+              "normalize": 0.0129
+            }
+          },
+          "score": {
+            "locate_miss": 6,
+            "answerable": 6,
+            "located": 0,
+            "answered_answerable": 0,
+            "correct_abstention": 3
+          },
+          "slots": 9
+        },
+        "4": {
+          "report": {
+            "filing": "alphabet-2024.pdf",
+            "company": "Alphabet",
+            "filed_on": "2025-02-05",
+            "candidate_pages": [
+              41,
+              97,
+              70,
+              42
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "134814",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "disclosed",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "United States"
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "146062",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "aggregated",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "EMEA",
+                      "A PA C",
+                      "Other Americas"
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "146286",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "disclosed",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "United States"
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "160872",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "aggregated",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "EMEA",
+                      "A PA C",
+                      "Other Americas"
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "170447",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "disclosed",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "United States"
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "179360",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "aggregated",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "EMEA",
+                      "A PA C",
+                      "Other Americas"
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 6.128,
+              "locate": 0.0797,
+              "extract": 0.3572,
+              "normalize": 0.0001
+            }
+          },
+          "score": {
+            "correct_value": 6,
+            "answerable": 6,
+            "located": 6,
+            "answered_answerable": 6,
+            "correct_source": 6,
+            "correct_abstention": 3
+          },
+          "slots": 9
+        },
+        "12": {
+          "report": {
+            "filing": "alphabet-2024.pdf",
+            "company": "Alphabet",
+            "filed_on": "2025-02-05",
+            "candidate_pages": [
+              41,
+              97,
+              70,
+              42,
+              17,
+              34,
+              96
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "134814",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "disclosed",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "United States"
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "146062",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "aggregated",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "EMEA",
+                      "A PA C",
+                      "Other Americas"
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "146286",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "disclosed",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "United States"
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "160872",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "aggregated",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "EMEA",
+                      "A PA C",
+                      "Other Americas"
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "170447",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "disclosed",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "United States"
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "179360",
+                    "unit": "USD millions",
+                    "attribution": "issuer geographic disclosure",
+                    "method": "aggregated",
+                    "pages": [
+                      70
+                    ],
+                    "source_labels": [
+                      "EMEA",
+                      "A PA C",
+                      "Other Americas"
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 6.365,
+              "locate": 0.0429,
+              "extract": 0.7617,
+              "normalize": 0.0
+            }
+          },
+          "score": {
+            "correct_value": 6,
+            "answerable": 6,
+            "located": 6,
+            "answered_answerable": 6,
+            "correct_source": 6,
+            "correct_abstention": 3
+          },
+          "slots": 9
+        }
+      }
+    },
+    {
+      "company": "Booking Holdings",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001075531/e0e850e1-13b4-4573-9f95-32ab043c6488.pdf",
+      "page": 93,
+      "note": "Dates appear in rows. U.S., foreign and company totals are columns. The issuer classifies revenue by business location.",
+      "runs": {
+        "1": {
+          "report": {
+            "filing": "booking.pdf",
+            "company": "Booking Holdings",
+            "filed_on": null,
+            "candidate_pages": [
+              30
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 18.5621,
+              "locate": 0.1316,
+              "extract": 0.2093,
+              "normalize": 0.0
+            }
+          },
+          "score": {
+            "locate_miss": 9,
+            "answerable": 9,
+            "located": 0,
+            "answered_answerable": 0
+          },
+          "slots": 9
+        },
+        "4": {
+          "report": {
+            "filing": "booking.pdf",
+            "company": "Booking Holdings",
+            "filed_on": null,
+            "candidate_pages": [
+              30,
+              33,
+              71,
+              93
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "2205",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S."
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "14885",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "87.10",
+                    "unit": "percent",
+                    "attribution": "business location",
+                    "method": "derived",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S.",
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2022"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "2327",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S."
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "19038",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "89.11",
+                    "unit": "percent",
+                    "attribution": "business location",
+                    "method": "derived",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S.",
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2023"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "2485",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S."
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "21254",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "89.53",
+                    "unit": "percent",
+                    "attribution": "business location",
+                    "method": "derived",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S.",
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2024"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 13.5328,
+              "locate": 0.0918,
+              "extract": 0.2275,
+              "normalize": 0.0001
+            }
+          },
+          "score": {
+            "correct_value": 9,
+            "answerable": 9,
+            "located": 9,
+            "answered_answerable": 9,
+            "correct_source": 9
+          },
+          "slots": 9
+        },
+        "12": {
+          "report": {
+            "filing": "booking.pdf",
+            "company": "Booking Holdings",
+            "filed_on": null,
+            "candidate_pages": [
+              30,
+              33,
+              71,
+              93,
+              12,
+              24,
+              5,
+              11,
+              14,
+              15,
+              91
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "2205",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S."
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "14885",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "87.10",
+                    "unit": "percent",
+                    "attribution": "business location",
+                    "method": "derived",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S.",
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2022"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "2327",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S."
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "19038",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "89.11",
+                    "unit": "percent",
+                    "attribution": "business location",
+                    "method": "derived",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S.",
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2023"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "2485",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S."
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "21254",
+                    "unit": "USD millions",
+                    "attribution": "business location",
+                    "method": "disclosed",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "89.53",
+                    "unit": "percent",
+                    "attribution": "business location",
+                    "method": "derived",
+                    "pages": [
+                      93
+                    ],
+                    "source_labels": [
+                      "U.S.",
+                      "Outside of the U.S."
+                    ],
+                    "fiscal_column": "2024"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 12.4355,
+              "locate": 0.1091,
+              "extract": 0.3232,
+              "normalize": 0.0
+            }
+          },
+          "score": {
+            "correct_value": 9,
+            "answerable": 9,
+            "located": 9,
+            "answered_answerable": 9,
+            "correct_source": 9
+          },
+          "slots": 9
+        }
+      }
+    },
+    {
+      "company": "Caterpillar",
+      "url": "https://s25.q4cdn.com/358376879/files/doc_financials/2024/q4/d10913c3-95ae-450c-9432-f55a05fa18c0.pdf",
+      "page": 123,
+      "note": "External revenue sits next to property, plant and equipment. Page 123 is outside the four-page shortlist.",
+      "runs": {
+        "1": {
+          "report": {
+            "filing": "caterpillar.pdf",
+            "company": "Caterpillar",
+            "filed_on": null,
+            "candidate_pages": [
+              119
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 20.0779,
+              "locate": 0.1305,
+              "extract": 0.1594,
+              "normalize": 0.0
+            }
+          },
+          "score": {
+            "locate_miss": 9,
+            "answerable": 9,
+            "located": 0,
+            "answered_answerable": 0
+          },
+          "slots": 9
+        },
+        "4": {
+          "report": {
+            "filing": "caterpillar.pdf",
+            "company": "Caterpillar",
+            "filed_on": null,
+            "candidate_pages": [
+              119,
+              34,
+              17,
+              21
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue": {
+                    "status": "not_found",
+                    "reason": "no qualifying disclosed value"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "not_found",
+                    "reason": "requires compatible U.S. and non-U.S. values from one disclosure"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 13.8293,
+              "locate": 0.0631,
+              "extract": 0.9024,
+              "normalize": 0.0001
+            }
+          },
+          "score": {
+            "locate_miss": 9,
+            "answerable": 9,
+            "located": 0,
+            "answered_answerable": 0
+          },
+          "slots": 9
+        },
+        "12": {
+          "report": {
+            "filing": "caterpillar.pdf",
+            "company": "Caterpillar",
+            "filed_on": null,
+            "candidate_pages": [
+              119,
+              34,
+              17,
+              21,
+              30,
+              38,
+              39,
+              82,
+              123,
+              69
+            ],
+            "periods": [
+              {
+                "fiscal_year": "2022",
+                "period_end": "2022-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "24368",
+                    "unit": "USD millions",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "disclosed",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Inside United States"
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "35059",
+                    "unit": "USD millions",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "disclosed",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Outside United States"
+                    ],
+                    "fiscal_column": "2022"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "59.00",
+                    "unit": "percent",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "derived",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Inside United States",
+                      "Outside United States"
+                    ],
+                    "fiscal_column": "2022"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2023",
+                "period_end": "2023-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "31053",
+                    "unit": "USD millions",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "disclosed",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Inside United States"
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "36007",
+                    "unit": "USD millions",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "disclosed",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Outside United States"
+                    ],
+                    "fiscal_column": "2023"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "53.69",
+                    "unit": "percent",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "derived",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Inside United States",
+                      "Outside United States"
+                    ],
+                    "fiscal_column": "2023"
+                  }
+                }
+              },
+              {
+                "fiscal_year": "2024",
+                "period_end": "2024-12-31",
+                "period_status": "resolved",
+                "fields": {
+                  "us_revenue": {
+                    "status": "found",
+                    "value": "30624",
+                    "unit": "USD millions",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "disclosed",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Inside United States"
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue": {
+                    "status": "found",
+                    "value": "34185",
+                    "unit": "USD millions",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "disclosed",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Outside United States"
+                    ],
+                    "fiscal_column": "2024"
+                  },
+                  "non_us_revenue_share": {
+                    "status": "found",
+                    "value": "52.75",
+                    "unit": "percent",
+                    "attribution": "dealer or customer location for sales, location of service for service revenue",
+                    "method": "derived",
+                    "pages": [
+                      123
+                    ],
+                    "source_labels": [
+                      "Inside United States",
+                      "Outside United States"
+                    ],
+                    "fiscal_column": "2024"
+                  }
+                }
+              }
+            ],
+            "stage_seconds": {
+              "parse": 11.9926,
+              "locate": 0.0394,
+              "extract": 1.4632,
+              "normalize": 0.0
+            }
+          },
+          "score": {
+            "correct_value": 9,
+            "answerable": 9,
+            "located": 9,
+            "answered_answerable": 9,
+            "correct_source": 9
+          },
+          "slots": 9
+        }
+      }
+    }
+  ],
+  "benchmarks": {
+    "1": {
+      "p95": 11.77909466600002,
+      "tokens": 0,
+      "median": 4.6169253329999975,
+      "stages": {
+        "parse": 4.4093,
+        "locate": 0.0341,
+        "extract": 0.0955,
+        "normalize": 0.0
+      },
+      "expected": 297,
+      "exact": 221,
+      "answerable": 234,
+      "numeric": 158,
+      "answered": 158,
+      "located": 158,
+      "correct_located": 158,
+      "coverage": 0.6752136752136753,
+      "accuracy": 0.7441077441077442,
+      "numeric_accuracy": 1.0,
+      "derived_errors": 20,
+      "derived_with_input_errors": 20,
+      "failures": {
+        "locate_miss": 64,
+        "extract_abstention": 0,
+        "missing_period": 12,
+        "extra_period_value": 0,
+        "wrong_period_value": 0,
+        "wrong_value_or_unit": 0,
+        "false_positive": 0
+      },
+      "first_failures": {
+        "locate": 76
+      }
+    },
+    "4": {
+      "p95": 12.327852957999994,
+      "tokens": 0,
+      "median": 4.885068582999999,
+      "stages": {
+        "parse": 4.38,
+        "locate": 0.0343,
+        "extract": 0.3707,
+        "normalize": 0.0
+      },
+      "expected": 297,
+      "exact": 279,
+      "answerable": 234,
+      "numeric": 216,
+      "answered": 216,
+      "located": 216,
+      "correct_located": 216,
+      "coverage": 0.9230769230769231,
+      "accuracy": 0.9393939393939394,
+      "numeric_accuracy": 1.0,
+      "derived_errors": 6,
+      "derived_with_input_errors": 6,
+      "failures": {
+        "locate_miss": 12,
+        "extract_abstention": 0,
+        "missing_period": 6,
+        "extra_period_value": 0,
+        "wrong_period_value": 0,
+        "wrong_value_or_unit": 0,
+        "false_positive": 0
+      },
+      "first_failures": {
+        "locate": 18
+      }
+    },
+    "12": {
+      "p95": 11.81467570800001,
+      "tokens": 0,
+      "median": 5.1816974999999985,
+      "stages": {
+        "parse": 4.3544,
+        "locate": 0.0341,
+        "extract": 0.6186,
+        "normalize": 0.0
+      },
+      "expected": 297,
+      "exact": 297,
+      "answerable": 234,
+      "numeric": 234,
+      "answered": 234,
+      "located": 234,
+      "correct_located": 234,
+      "coverage": 1.0,
+      "accuracy": 1.0,
+      "numeric_accuracy": 1.0,
+      "derived_errors": 0,
+      "derived_with_input_errors": 0,
+      "failures": {
+        "locate_miss": 0,
+        "extract_abstention": 0,
+        "missing_period": 0,
+        "extra_period_value": 0,
+        "wrong_period_value": 0,
+        "wrong_value_or_unit": 0,
+        "false_positive": 0
+      },
+      "first_failures": {}
+    }
+  },
+  "curve": [
+    {
+      "cutoff": 1,
+      "returned": 158,
+      "correct": 158,
+      "answerable": 234
+    },
+    {
+      "cutoff": 2,
+      "returned": 180,
+      "correct": 180,
+      "answerable": 234
+    },
+    {
+      "cutoff": 3,
+      "returned": 207,
+      "correct": 207,
+      "answerable": 234
+    },
+    {
+      "cutoff": 4,
+      "returned": 216,
+      "correct": 216,
+      "answerable": 234
+    },
+    {
+      "cutoff": 5,
+      "returned": 216,
+      "correct": 216,
+      "answerable": 234
+    },
+    {
+      "cutoff": 6,
+      "returned": 225,
+      "correct": 225,
+      "answerable": 234
+    },
+    {
+      "cutoff": 7,
+      "returned": 225,
+      "correct": 225,
+      "answerable": 234
+    },
+    {
+      "cutoff": 8,
+      "returned": 225,
+      "correct": 225,
+      "answerable": 234
+    },
+    {
+      "cutoff": 9,
+      "returned": 234,
+      "correct": 234,
+      "answerable": 234
+    },
+    {
+      "cutoff": 10,
+      "returned": 234,
+      "correct": 234,
+      "answerable": 234
+    },
+    {
+      "cutoff": 11,
+      "returned": 234,
+      "correct": 234,
+      "answerable": 234
+    },
+    {
+      "cutoff": 12,
+      "returned": 234,
+      "correct": 234,
+      "answerable": 234
+    },
+    {
+      "cutoff": 13,
+      "returned": 234,
+      "correct": 234,
+      "answerable": 234
+    }
+  ]
+}

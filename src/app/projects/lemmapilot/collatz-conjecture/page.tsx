@@ -48,6 +48,16 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25014267">Zenodo DOI</a>
           </nav>
         </section>
+        <section id="seven-fractal-inspired-maps" aria-labelledby="seven-fractal-inspired-maps-heading">
+          <h2 id="seven-fractal-inspired-maps-heading" className="font-heading text-3xl font-semibold">Seven Fractal-Inspired Collatz Maps</h2>
+          <p className="mt-3">I used the numbers of branches in the Sierpiński triangle, Koch curve, Cantor dust, Vicsek fractal, hexaflake, Sierpiński carpet, and a Cantor product to choose moduli for seven integer maps. The two four-branch rules have the same arithmetic refinement scale of one-quarter and exact cycles of lengths three and nine. The branch coefficients determine the cycle.</p>
+          <p className="mt-3">The paper gives each rule explicitly. Every start from 1 through 1,000,000 entered the designated cycle for each map. An exhaustive search of 1,066,260 residue words found no other positive cycle of period at most six. The exact rules fall within the established Matthews–Watts family, and the literature search found no exact match in the sources examined. Universal entry remains conjectural for each rule.</p>
+          <nav aria-label="Seven fractal-inspired maps paper and results" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps">Read the SciLayer preprint</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf">Download the paper (PDF)</a>
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/seven-fractal-inspired-collatz-maps">Simulation code and results</a>
+          </nav>
+        </section>
         <section id="parity-fractal-first-descent" aria-labelledby="parity-fractal-first-descent-heading">
           <h2 id="parity-fractal-first-descent-heading" className="font-heading text-3xl font-semibold">The Collatz Parity Fractal and the First-Descent Barrier</h2>
           <p className="mt-3">Each even or odd shortcut step refines the allowable starting values into one of two classes at half the previous 2-adic scale. My SciLayer preprint uses exact arithmetic to track the smallest start in each class that has stayed at or above its initial value. If that minimum ever settles along an infinite surviving branch, the same positive integer survives every step. Proving that all branch minima grow without bound is equivalent to proving Collatz.</p>

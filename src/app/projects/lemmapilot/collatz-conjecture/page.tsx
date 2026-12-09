@@ -82,6 +82,11 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25027285">Zenodo archive and DOI</a>
             <a className="underline underline-offset-4" href="https://ccchallenge.org/#Manoharan2026b">Collatz Conjecture Challenge listing</a>
           </nav>
+          <ul aria-label="Left to Solve proposals" className="mt-4 list-disc space-y-1 pl-5">
+            <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/241983">Pentaflake Five-Cycle · Left to Solve #241983</a></li>
+            <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/241984">Gosper Seven-Cycle · Left to Solve #241984</a></li>
+            <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/241985">Menger Sponge Six-Cycle · Left to Solve #241985</a></li>
+          </ul>
         </section>
         <section id="eight-cycle-survey" aria-labelledby="eight-cycle-survey-heading">
           <h2 id="eight-cycle-survey-heading" className="font-heading text-3xl font-semibold">Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures</h2>

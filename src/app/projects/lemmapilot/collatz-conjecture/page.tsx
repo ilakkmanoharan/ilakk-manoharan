@@ -5,6 +5,7 @@ const paper = "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lea
 const pdf = "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf";
 const archive = "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/collatz-four-blocks";
 const source = "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/activity/collatz-four-blocks";
+const h2Brief = "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2/agent.txt";
 
 export const metadata: Metadata = {
   title: "Collatz conjecture | LemmaPilot",
@@ -31,6 +32,14 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="h2-progress" aria-labelledby="h2-progress-heading">
+          <h2 id="h2-progress-heading" className="font-heading text-3xl font-semibold">Progress on the Left to Solve H2 parity step</h2>
+          <p className="mt-2 text-sm text-muted-foreground">December 8, 2026 · H2 remains open</p>
+          <p className="mt-3">I used the parity tree to study when a Collatz orbit accumulates enough even steps to satisfy H2. The count starts at the shifted value (3n+1)/2. After any shortcut prefix, Lean verified an input-dependent bound that applies when the next odd run is followed by enough halvings to clear the accumulated deficit.</p>
+          <p className="mt-3">Lean also verified that a 19-standard-step prefix meets the H2 inequality for every eligible start n congruent to 33,023 modulo 8,192. An exact scan found witnesses for all 37,365 eligible starts from 32,768 up to, but excluding, 2<sup>20</sup>. The latest first witness in the scan took 296 standard steps.</p>
+          <p className="mt-3">The same parity tree explains why a fixed number of runs cannot settle H2. Eligible inputs can start with arbitrarily many repetitions of <code>110</code>, two odd shortcut inputs followed by an even one. Each block increases the deficit. The open step is to prove that every eligible orbit eventually clears it.</p>
+          <a className="mt-3 inline-block underline underline-offset-4" href={h2Brief}>Left to Solve · progress note #2004239</a>
+        </section>
         <section id="research-thread" aria-labelledby="research-thread-heading">
           <h2 id="research-thread-heading" className="font-heading text-3xl font-semibold">How I explored Collatz</h2>
           <ol className="mt-4 divide-y">

@@ -52,6 +52,20 @@ If a positive orbit repeats, its parity tail is periodic. Each period of length 
 
 In particular, this covers all branches with multipliers between 1 and 4 and the critical upper mechanical word with s_j=ceil(j log_3 2). A related preprint gives sharper finite exit bounds for that particular word. The use of moving parity windows explains the obstruction to extending this method. Wide spread increases both the available range X and the fraction of windows still allowed, and the counting estimate then permits all K-d+1 iterates.
 
+## A stronger one-sided bound from distinct odd iterates
+
+For a nonrepeating positive orbit the largest cumulative multiplier also satisfies
+
+    max_{j<=K} L_j >= (K+1) / (n exp(2/3) (3K+1)^(1/9)).
+
+This is a bound of order K^(8/9) with a constant depending on the start n. The exact multiplicative energy identity is
+
+    n_j = n L_j product over odd inputs n_i, i<j, of (1 + 1/(3 n_i)).
+
+After the first odd input, all subsequent odd inputs are coprime to 6. Indeed 3x+1 is 1 modulo 3, and division by powers of 2 preserves nondivisibility by 3. The odd inputs are distinct. Sorted increasingly, the m retained odd inputs are therefore at least the first m positive integers coprime to 6. The latter sequence starts 1, 5, 7, 11 and its r-th term is at least 3r-2. Allowing one additional reciprocal for the first odd input, an integral comparison bounds the sum of all odd input reciprocals through depth K by 2+(1/3) log(3K+1). Since log(1+t)<=t, the product is at most exp(2/3)(3K+1)^(1/9). At least one of the K+1 distinct positive iterates is at least K+1. Applying the product bound to that iterate proves the inequality.
+
+A potentially stabilized branch with no coefficient contraction cannot induce a positive cycle. A positive cycle has a block multiplier below 1, since the positive additive offset must be balanced by contraction, and its cumulative multiplier tends to zero. Thus branches with L_j>=1 for all j and multiplier peaks below the K^(8/9) scale along a subsequence also have unbounded least representatives. What remains includes aperiodic branches whose multipliers grow rapidly enough to satisfy the bound. Neither argument forces those paths below the starting value.
+
 ## Exact finite survivor envelope
 
 Let M(k) be the least n>=2 whose first k shortcut iterates are all at least n. This is also the least witness across the entire surviving tree at depth k. It exists at each finite depth, for example by the all-odd family. The record first-descent times in an ascending scan recover M(k) exactly whenever its minimum lies in the scanned interval.

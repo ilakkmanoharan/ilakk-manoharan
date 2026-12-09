@@ -51,6 +51,24 @@ export default async function ProblemPage({ params }: Props) {
             <p className="mt-2 whitespace-pre-line leading-7">{text}</p>
           </section>
         ))}
+        {problem === "lonely-runner" && (
+          <section id="proof-pieces" aria-labelledby="proof-pieces-heading" className="mt-8 scroll-mt-8">
+            <h2 id="proof-pieces-heading" className="font-heading text-xl font-semibold">
+              Composable proof pieces
+            </h2>
+            <p className="mt-2 leading-7">
+              LemmaPilot records which Lean-checked fragments fit together and which premises remain open.
+              The Lonely Runner case study uses the same interval and endpoint lemmas in several proofs.
+              For fourteen consecutive integer speeds starting at 3069 or later, the shifted-strip
+              construction gives clearance 1/19 for three extras from a certified 104-speed set and
+              any positive fourth speed. The unrestricted reduction hypothesis remains open.
+            </p>
+            <p className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+              <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces">SciLayer preprint</a>
+              <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/LemmaPilot/pull/4">Lean proofs and fit records</a>
+            </p>
+          </section>
+        )}
         {recorded && (
           <section className="mt-8">
             <h2 className="font-heading text-xl font-semibold">Video explanation</h2>

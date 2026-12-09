@@ -50,6 +50,20 @@
     ]
   },
   {
+    "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+    "summary": "A survey of Collatz research and eight fractal-inspired integer maps, with exact checks of their proposed cycles.",
+    "links": [
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25025763"
+      },
+      {
+        "label": "Collatz research page",
+        "href": "/projects/lemmapilot/collatz-conjecture#eight-cycle-survey"
+      }
+    ]
+  },
+  {
     "title": "The Collatz Parity Fractal and the First-Descent Barrier",
     "summary": "The even–odd itineraries of the shortcut Collatz map form an exact binary tree with a scale factor of one-half in the 2-adic metric.",
     "links": [

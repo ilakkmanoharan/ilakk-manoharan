@@ -53,6 +53,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures">Read the SciLayer survey</a>
             <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf">Download the paper (PDF)</a>
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/collatz-research-survey-and-eight-cycle-conjectures">Cycle audit and source</a>
+            <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25025763">Zenodo DOI</a>
           </nav>
         </section>
         <section id="ternary-seven-cycle" aria-labelledby="ternary-seven-cycle-heading">

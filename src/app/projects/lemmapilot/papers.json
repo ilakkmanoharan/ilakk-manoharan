@@ -58,8 +58,68 @@
         "href": "https://doi.org/10.5281/zenodo.25025763"
       },
       {
+        "label": "Collatz Conjecture Challenge listing",
+        "href": "https://ccchallenge.org/#Manoharan2026"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf"
+      },
+      {
         "label": "Collatz research page",
         "href": "/projects/lemmapilot/collatz-conjecture#eight-cycle-survey"
+      }
+    ]
+  },
+  {
+    "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+    "summary": "Three integer maps inspired by the pentaflake, Gosper curve, and Menger sponge, with exact cycle checks and open convergence conjectures.",
+    "links": [
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25027285"
+      },
+      {
+        "label": "Collatz Conjecture Challenge listing",
+        "href": "https://ccchallenge.org/#Manoharan2026b"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf"
+      },
+      {
+        "label": "Collatz research page",
+        "href": "/projects/lemmapilot/collatz-conjecture#three-fractal-inspired-maps"
+      }
+    ]
+  },
+  {
+    "title": "Seven Fractal-Inspired Collatz Maps",
+    "summary": "Seven fractal-inspired integer maps, their designated cycles, and conjectures about convergence.",
+    "links": [
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25025064"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf"
+      },
+      {
+        "label": "Collatz research page",
+        "href": "/projects/lemmapilot/collatz-conjecture#seven-fractal-inspired-maps"
       }
     ]
   },

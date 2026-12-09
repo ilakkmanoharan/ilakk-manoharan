@@ -2,7 +2,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-06T00:02:02Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/2bbde268644716f3001852fdaffe1305bc52e58a",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/2bbde268644716f3001852fdaffe1305bc52e58a.patch",
     "parts": [
       {
         "kind": "Result",
@@ -21,7 +21,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T23:27:00Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/f3c10e736917195fc7a3a61d460e879c830247ab",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/f3c10e736917195fc7a3a61d460e879c830247ab.patch",
     "parts": [
       {
         "kind": "Result",
@@ -40,7 +40,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T22:55:20Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/cb59f8a9b898ed1a9323f5920545665dce9de894",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/cb59f8a9b898ed1a9323f5920545665dce9de894.patch",
     "parts": [
       {
         "kind": "Result",
@@ -59,7 +59,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T22:45:04Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/1dc56e10c1dbcc73ef4ace4181f279479ff710f4",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/1dc56e10c1dbcc73ef4ace4181f279479ff710f4.patch",
     "parts": [
       {
         "kind": "Result",
@@ -78,7 +78,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T22:00:14Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/9770a042af1278d4e46fb1edbecb0e7a4b774bfd",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/9770a042af1278d4e46fb1edbecb0e7a4b774bfd.patch",
     "parts": [
       {
         "kind": "Result",
@@ -97,7 +97,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T21:47:40Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/43f3955565a5287d439940333d6f10382150cc01",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/43f3955565a5287d439940333d6f10382150cc01.patch",
     "parts": [
       {
         "kind": "Result",
@@ -116,7 +116,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T21:07:31Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/3be40f2c1d305bfb2bcba4aafa4c62113733f760",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/3be40f2c1d305bfb2bcba4aafa4c62113733f760.patch",
     "parts": [
       {
         "kind": "Result",
@@ -135,7 +135,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T20:26:47Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/abd560b36d21cdb728d943ffa88d25f70aafbd73",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/abd560b36d21cdb728d943ffa88d25f70aafbd73.patch",
     "parts": [
       {
         "kind": "Result",
@@ -154,7 +154,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T19:19:07Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/7aacfeea1d1c1a875d9aa630587cc0ffb25ad763",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/7aacfeea1d1c1a875d9aa630587cc0ffb25ad763.patch",
     "parts": [
       {
         "kind": "Result",
@@ -173,7 +173,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T18:16:42Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/a38d211546f950b6cb2f1d2fe1c75edb5c5b0139",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/a38d211546f950b6cb2f1d2fe1c75edb5c5b0139.patch",
     "parts": [
       {
         "kind": "Result",
@@ -192,7 +192,7 @@ export const ownNotes = [
   {
     "timestamp": "2026-12-05T17:37:58Z",
     "id": null,
-    "source": "https://github.com/ilakkmanoharan/LemmaPilot/commit/d99a3ecf65d258e6eaeb1193333c8269c0a69f26",
+    "source": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/d99a3ecf65d258e6eaeb1193333c8269c0a69f26.patch",
     "parts": [
       {
         "kind": "Result",
@@ -212,19 +212,19 @@ export const ownNotes = [
     "timestamp": "2026-12-05T15:26:00Z",
     "id": null,
     "kind": "Result",
-    "summary": "SatResolutionDrat.lean checks the asymmetric-resolvent RAT rule, DRAT satisfiability preservation by pivot repair, and projection closure when the pivot is retained. freshPivotBreaksProjection checks [(z,true),(x,true)] is RAT on fresh z over [[(x,false)]], but projecting z=false gives the illegal addition [(x,true)]. Lean verifies three RAT additions implement a conjunction extension, four implement Cook's gate y <-> a OR (b AND c), and extended resolution embeds into DRAT at the same clause count. Published polynomial DRAT refutations of unary PHP rule out extension of the RUP addition lower bound to full DRAT; the full family upper bound is cited externally. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2"
+    "summary": "SatResolutionDrat.lean checks the asymmetric-resolvent RAT rule, DRAT satisfiability preservation by pivot repair, and projection closure when the pivot is retained. freshPivotBreaksProjection checks [(z,true),(x,true)] is RAT on fresh z over [[(x,false)]], but projecting z=false gives the illegal addition [(x,true)]. Lean verifies three RAT additions implement a conjunction extension, four implement Cook's gate y <-> a OR (b AND c), and extended resolution embeds into DRAT at the same clause count. Published polynomial DRAT refutations of unary PHP rule out extension of the RUP addition lower bound to full DRAT; the full family upper bound is cited externally. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay"
   },
   {
     "timestamp": "2026-12-05T15:10:00Z",
     "id": null,
     "kind": "Result",
-    "summary": "SatResolutionRupAdditions.lean (Lean 4.33.1 trust=0) proves an exponential RUP clause-addition lower bound even with unrestricted fresh variable names. Fix every variable outside unary PHP's n(n+1) input variables to false. projectConflict shows a projected check retains its projected units or reaches conflict earlier; projectTrace handles deletions and tautological additions, with <= n(n+1) projected propagations per original addition. pigeonholeAdditionProduct checks 2^m <= a*n(n+1) for 144*m<=n and m>=1; pigeonholeAdditionExponential checks a >= 2^(n/288) for n>=9216, integer division. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2"
+    "summary": "SatResolutionRupAdditions.lean (Lean 4.33.1 trust=0) proves an exponential RUP clause-addition lower bound even with unrestricted fresh variable names. Fix every variable outside unary PHP's n(n+1) input variables to false. projectConflict shows a projected check retains its projected units or reaches conflict earlier; projectTrace handles deletions and tautological additions, with <= n(n+1) projected propagations per original addition. pigeonholeAdditionProduct checks 2^m <= a*n(n+1) for 144*m<=n and m>=1; pigeonholeAdditionExponential checks a >= 2^(n/288) for n>=9216, integer division. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay"
   },
   {
     "timestamp": "2026-12-05T14:59:00Z",
     "id": null,
     "kind": "Result",
-    "summary": "SatResolutionRup.lean (Lean 4.33.1 trust=0) proves a linear-cost compilation of RUP refutations into pure resolution, using reverse conflict analysis. Every propagated unit costs at most one resolution line. Zero-propagation additions cost nothing because a surviving subclause is already available. Deletions and tautological additions are supported. equalBudget proves the reverse simulation too: each pure resolution line can be a RUP addition with at most one propagated unit. pigeonholeRupExponential now proves at least 2^m propagated units for n holes and 144*m<=n, m>=1, excluding initial assumptions and terminal conflict checks. pigeonholeRupSuperpolynomial verifies the corollary. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot/pull/2"
+    "summary": "SatResolutionRup.lean (Lean 4.33.1 trust=0) proves a linear-cost compilation of RUP refutations into pure resolution, using reverse conflict analysis. Every propagated unit costs at most one resolution line. Zero-propagation additions cost nothing because a surviving subclause is already available. Deletions and tautological additions are supported. equalBudget proves the reverse simulation too: each pure resolution line can be a RUP addition with at most one propagated unit. pigeonholeRupExponential now proves at least 2^m propagated units for n holes and 144*m<=n, m>=1, excluding initial assumptions and terminal conflict checks. pigeonholeRupSuperpolynomial verifies the corollary. Standard axioms only. Root P vs NP remains open. Proof: https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay"
   },
   {
     "timestamp": "2026-12-05T08:41:00Z",

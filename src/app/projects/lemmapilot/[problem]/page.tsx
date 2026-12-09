@@ -66,7 +66,7 @@ export default async function ProblemPage({ params }: Props) {
             <p className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
               <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces">SciLayer preprint</a>
               <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25015176">Zenodo DOI</a>
-              <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/LemmaPilot/pull/4">Lean proofs and fit records</a>
+              <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/pieces/lonely-runner">Lean proofs and fit records</a>
             </p>
           </section>
         )}

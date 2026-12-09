@@ -4,8 +4,8 @@ import { activityOnly, checkedResearch, otherNotes, ownNotes } from "./research-
 
 const leftRoot = "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP";
 const profile = "https://lefttosolve.com/a/ilakkmanoharan";
-const researchPR = "https://github.com/ilakkmanoharan/LemmaPilot/pull/2";
-const cookLevinBridge = "https://github.com/ilakkmanoharan/LemmaPilot/tree/85c36f2729cc35a6ebb7be4f2000740b2af8dd76/research/pnp-cook-levin-bridge";
+const researchPR = "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-resolution-replay";
+const cookLevinBridge = "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-cook-levin-bridge";
 const link = "font-medium underline underline-offset-4";
 const panel = "scroll-mt-24 rounded-2xl border p-5 sm:p-7";
 const heading = "font-heading text-2xl font-semibold";
@@ -170,7 +170,7 @@ export function ResearchDossier() {
         <p className="mt-2 flex flex-wrap gap-x-4 gap-y-2 text-sm">
           <a className={link} href={profile}>Left to Solve profile</a>
           <a className={link} href="https://github.com/ilakkmanoharan/open-math-agents/pull/1">Research draft PR</a>
-          <a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/blob/568653ab84fc530df357bc3d72485ea20f925b26/research/P-VERSUS-NP-RESULTS.md">Repository summary</a>
+          <a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/P-VERSUS-NP-RESULTS.md">Repository summary</a>
         </p>
       </section>
       <section id="claim-register" className={`mt-5 ${panel}`}>
@@ -186,7 +186,7 @@ export function ResearchDossier() {
         <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <li><a className={link} href="https://sci-layer.vercel.app/articles/lemmapilot-pnp-claim-register">Read the SciLayer paper</a></li>
           <li><a className={link} href="https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf">Download the PDF</a></li>
-          <li><a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/blob/codex/pnp-gpu-harness/research/PNP-CLAIM-REGISTER.md">GitHub write-up</a></li>
+          <li><a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/PNP-CLAIM-REGISTER.md">GitHub write-up</a></li>
         </ul>
         {claimRegister.map((section) => (
           <div key={section.title} className="mt-7">
@@ -254,7 +254,7 @@ export function ResearchDossier() {
         </p>
         <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <li><a className={link} href="https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat">Read the SciLayer preprint</a></li>
-          <li><a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot/pull/3">Lean proofs and simulation</a></li>
+          <li><a className={link} href="https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/research/pnp-gpu-harness">Lean proofs and simulation</a></li>
           <li><a className={link} href="https://www.math-challenge.org/en/projects/fixed-order-sat-residual-caching-in-lean">Related Math Challenge project</a></li>
         </ul>
         <figure className="mt-5">
@@ -454,7 +454,7 @@ export function ResearchDossier() {
           <summary className="cursor-pointer font-semibold">Checked research commits · @ilakkmanoharan</summary>
           <ul className="mt-2 space-y-2 text-sm leading-6">
             {checkedResearch.map(({ sha, timestamp, subject }) => (
-              <li key={sha}><Timestamp value={timestamp} /> · <a className={link} href={`https://github.com/ilakkmanoharan/LemmaPilot/commit/${sha}`}>{subject}</a></li>
+              <li key={sha}><Timestamp value={timestamp} /> · <a className={link} href={`https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/revisions/${sha}.patch`}>{subject}</a></li>
             ))}
           </ul>
         </details>

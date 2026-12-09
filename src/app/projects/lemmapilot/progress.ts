@@ -19,6 +19,7 @@ export type Progress = {
   title: string;
   statement: string;
   history: { stage: string; at: string }[];
+  research_url?: string;
   proof_url?: string;
   accepted_proof_url?: string;
   live_url?: string;
@@ -27,7 +28,7 @@ export type Progress = {
 export async function getProgress(): Promise<Record<string, Progress>> {
   try {
     const response = await fetch(
-      "https://raw.githubusercontent.com/ilakkmanoharan/LemmaPilot/main/activity/progress.json",
+      "https://raw.githubusercontent.com/ilakkmanoharan/LemmaPilot-evidence/main/activity/progress.json",
       { next: { revalidate: 60 }, signal: AbortSignal.timeout(5000) },
     );
     if (response.ok) return await response.json();
@@ -50,6 +51,6 @@ export function trackedProblem(slug: string, progress: Progress) {
     activity: "See the dated workflow milestones below.",
     result: latest ? stages[latest.stage] ?? latest.stage : "Tracking started",
     source: "https://lefttosolve.com/p/" + encodeURIComponent(slug),
-    evidence: repo + "/tree/main/activity/" + encodeURIComponent(slug),
+    evidence: progress.research_url ?? repo + "/tree/main/activity",
   };
 }

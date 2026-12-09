@@ -5,7 +5,7 @@ description: "Lean proofs and research notes on eight mathematical problems, inc
 role: "Creator and proof-search engineer"
 status: "Active · proofs, partial results and statement reviews"
 featured: true
-githubUrl: "https://github.com/ilakkmanoharan/LemmaPilot"
+githubUrl: "https://github.com/ilakkmanoharan/LemmaPilot-evidence"
 websiteUrl: "/projects/lemmapilot"
 relatedLinks: '[{"label":"Left to Solve profile · @ilakkmanoharan","url":"https://lefttosolve.com/a/ilakkmanoharan"}]'
 filterTags: '["AI / ML","Open Source","Scientific AI"]'

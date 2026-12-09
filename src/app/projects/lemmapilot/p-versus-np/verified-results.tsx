@@ -1,7 +1,6 @@
 import catalogue from "./verified-results.json";
-import { catalogueSource } from "./catalogue-source";
 
-const sourceRoot = `https://github.com/ilakkmanoharan/LemmaPilot/blob/${catalogueSource}/research/pnp-resolution-replay`;
+const sourceRoot = `https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay`;
 const groups = [...new Set(catalogue.modules.map((item) => item.group))];
 const link = "underline decoration-muted-foreground/60 underline-offset-4 hover:decoration-primary";
 

@@ -3,8 +3,8 @@ import Link from "next/link";
 
 const paper = "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum";
 const pdf = "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf";
-const archive = "https://github.com/ilakkmanoharan/LemmaPilot/tree/main/activity/collatz-four-blocks";
-const source = "https://github.com/ilakkmanoharan/LemmaPilot/blob/main/activity/collatz-four-blocks";
+const archive = "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/collatz-four-blocks";
+const source = "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks";
 const consolidatedPaper = "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent";
 const consolidatedPdf = "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf";
 const firstDescentPaper = "https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent";

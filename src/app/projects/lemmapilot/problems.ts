@@ -1,5 +1,5 @@
 export const base = "/projects/lemmapilot";
-export const repo = "https://github.com/ilakkmanoharan/LemmaPilot";
+export const repo = "https://github.com/ilakkmanoharan/LemmaPilot-evidence";
 
 const desk = "https://lefttosolve.com/p/";
 const upstream = "https://github.com/lefttosolve2/open-math-agents";

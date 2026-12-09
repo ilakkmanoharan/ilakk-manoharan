@@ -1,0 +1,276 @@
+[
+  {
+    "title": "The Backward Collatz Fractal and the Problem of Descent",
+    "summary": "We study the geometry of the backward Collatz tree and give a growing-precision sieve for strict descent.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Certified Clause Learning and Neural Ranking in SAT Search",
+    "summary": "We investigate an exact Boolean satisfiability (SAT) search that combines adaptive variable ordering, residual caching, clause learning, and neural ranking.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/certified-clause-learning-neural-sat"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.pdf"
+      },
+      {
+        "label": "Manuscript (Word)",
+        "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.docx"
+      }
+    ]
+  },
+  {
+    "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+    "summary": "Can the geometry of a fractal explain why an integer map repeatedly returns to one loop?",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf"
+      },
+      {
+        "label": "Zenodo archive and DOI",
+        "href": "https://doi.org/10.5281/zenodo.25014267"
+      }
+    ]
+  },
+  {
+    "title": "The Collatz Parity Fractal and the First-Descent Barrier",
+    "summary": "The even–odd itineraries of the shortcut Collatz map form an exact binary tree with a scale factor of one-half in the 2-adic metric.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-fractal-energy-first-descent/collatz-fractal-energy-first-descent.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Collatz Geometry, Parity, and Descent",
+    "summary": "This 31-page research preprint brings together the backward Collatz tree, a geometric rank criterion, growing-precision descent certificates, the exact Lean-verified minimum for fifteen aligned parity blocks, and partial results on the separate four-point parity-count target.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
+      },
+      {
+        "label": "Read the full paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf"
+      }
+    ]
+  },
+  {
+    "title": "From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
+    "summary": "The binary parity tree of the shortcut Collatz map gives a Cantor-like model for its finite itineraries.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf"
+      }
+    ]
+  },
+  {
+    "title": "An Exact Neural Guided SAT Solver and Its Work Bounds",
+    "summary": "We implement a DIMACS solver with adaptive neural ranking, unit propagation, and exact trie caching.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/exact-neural-sat-work-bounds"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.pdf"
+      },
+      {
+        "label": "Manuscript (Word)",
+        "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.docx"
+      }
+    ]
+  },
+  {
+    "title": "High Girth and Cache Collisions in Tseitin Search",
+    "summary": "We study residual caching in exact SAT search on Tseitin formulas, with unit propagation, component decomposition, and sign-preserving renaming.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/high-girth-tseitin-cache"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/high-girth-tseitin-cache.pdf"
+      },
+      {
+        "label": "Fixture verifier (Python)",
+        "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/girth_fixture.py"
+      }
+    ]
+  },
+  {
+    "title": "LemmaPilot and the P versus NP Problem",
+    "summary": "A research synthesis tracing parallel SAT search, residual caching, certified learning, decomposition bounds, resolution, RUP, DRAT, and Tseitin cache collisions.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/lemmapilot-p-versus-np-research.pdf"
+      }
+    ]
+  },
+  {
+    "title": "LemmaPilot’s P versus NP research",
+    "summary": "A numbered synthesis of 23 LemmaPilot claims on P versus NP, separating Lean-checked theorems, conditional bounds, executable experiments, and open problems.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/lemmapilot-pnp-claim-register"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf"
+      }
+    ]
+  },
+  {
+    "title": "LemmaPilot: Evolving Interfaces for Composable Proof Pieces",
+    "summary": "LemmaPilot treats mathematical concepts, proofs, measurements, and lemmas as typed pieces.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/lemmapilot-proof-pieces/lemmapilot-proof-pieces.pdf"
+      },
+      {
+        "label": "Zenodo preprint DOI",
+        "href": "https://doi.org/10.5281/zenodo.25015176"
+      }
+    ]
+  },
+  {
+    "title": "Parallel SAT Search with GPU Workers",
+    "summary": "We study an exact Boolean satisfiability solver that splits work among GPU workers, subdivides tasks when they reach a time limit, and uses a neural network to guide scheduling and branching.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/parallel-sat-search-with-gpu-workers"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Record Positions in Kimberling's Left–Right Filling Permutation",
+    "summary": "We prove that the record positions of Kimberling's left–right filling permutation consist of position 1 and the positive integers whose least significant nonzero ternary digit is 2.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/record-positions-kimberling-left-right-filling-permutation"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.pdf"
+      },
+      {
+        "label": "LaTeX source",
+        "href": "https://sci-layer.vercel.app/papers/record-positions-kimberling-left-right-filling-permutation/kimberling-records.tex"
+      },
+      {
+        "label": "Dekking, arXiv:2001.08915 (prior work)",
+        "href": "https://arxiv.org/abs/2001.08915"
+      }
+    ]
+  },
+  {
+    "title": "Recursive GPU splitting for 3-SAT",
+    "summary": "We simulate recursive parallel task splitting for 3-SAT and compare fixed and occurrence-based branching with exact residual memoization on pigeonhole and random 3-CNFs.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Residual Compression in SAT Search and the P versus NP Problem",
+    "summary": "The first paper in this series studied an exact SAT solver that distributes branching across GPU workers and uses learned guidance to schedule search.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf"
+      },
+      {
+        "label": "Companion Lean source",
+        "href": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/SatBoundary.lean?v=3aae484"
+      }
+    ]
+  },
+  {
+    "title": "A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise",
+    "summary": "In a normalized postselected closed-timelike-curve model, we prove a sharp positivity threshold for two flagged erasure links with equal budgets.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/retrocausal-erasure-capacity"
+      },
+      {
+        "label": "Full paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/retrocausal-erasure-capacity/retrocausal-erasure-capacity.pdf"
+      },
+      {
+        "label": "LaTeX source",
+        "href": "https://sci-layer.vercel.app/papers/retrocausal-erasure-capacity/retrocausal-erasure-capacity.tex"
+      }
+    ]
+  },
+  {
+    "title": "Three Dimensional Geometry and Collatz Descent",
+    "summary": "Can the repeated structure of the backward Collatz graph explain why every positive starting value should reach the same loop?",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+      }
+    ]
+  }
+]

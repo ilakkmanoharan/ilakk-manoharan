@@ -3,6 +3,7 @@ import Link from "next/link";
 import { base, problems, repo } from "./problems";
 import { interests } from "./interests";
 import pnpCatalogue from "./p-versus-np/verified-results.json";
+import papers from "./papers.json";
 import { getProgress, trackedProblem } from "./progress";
 
 export const metadata: Metadata = {
@@ -40,6 +41,7 @@ export default async function LemmaPilotPage() {
           <a className="underline underline-offset-4" href={repo + "/tree/main/activity"}>Proof search records</a>
           <a className="underline underline-offset-4" href={repo + "/blob/main/activity/catalog-review.md"}>Catalog review</a>
         </nav>
+        <a className="mt-3 inline-block underline underline-offset-4" href="#papers">Research papers</a>
       </header>
       <section className="mt-8 rounded-xl border p-5" aria-labelledby="pnp-proof-catalogue">
         <h2 id="pnp-proof-catalogue" className="font-heading text-2xl font-semibold">
@@ -132,6 +134,22 @@ export default async function LemmaPilotPage() {
           </section>
         );
       })}
+      <section id="papers" className="mt-12 scroll-mt-24" aria-labelledby="papers-heading">
+        <h2 id="papers-heading" className="font-heading text-2xl font-semibold">Research papers</h2>
+        <ul className="mt-4 grid gap-4 md:grid-cols-2">
+          {papers.map((paper) => (
+            <li key={paper.title} className="rounded-xl border p-5">
+              <h3 className="font-semibold">{paper.title}</h3>
+              <p className="mt-2 text-muted-foreground">{paper.summary}</p>
+              <div className="mt-3 flex flex-wrap gap-4 text-sm">
+                {paper.links.map(({ label, href }) => (
+                  <a key={href} className="underline underline-offset-4" href={href}>{label}</a>
+                ))}
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
     </main>
   );
 }

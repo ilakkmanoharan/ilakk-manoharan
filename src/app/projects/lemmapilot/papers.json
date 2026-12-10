@@ -80,6 +80,10 @@
     "summary": "Twelve residue-affine maps, exact cycle-entry checks, and twelve open convergence conjectures.",
     "links": [
       {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps"
+      },
+      {
         "label": "Zenodo preprint and reproducibility archive",
         "href": "https://doi.org/10.5281/zenodo.25028717"
       },

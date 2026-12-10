@@ -76,6 +76,16 @@ export default function CollatzConjecturePage() {
             ))}
           </dl>
         </section>
+        <section id="twelve-fractal-collatz-maps" aria-labelledby="twelve-fractal-collatz-maps-heading">
+          <h2 id="twelve-fractal-collatz-maps-heading" className="font-heading text-3xl font-semibold">Twelve Fractal-Inspired Collatz-Type Maps</h2>
+          <p className="mt-3">I give twelve residue-affine maps and conjecture that every positive start enters the designated cycle for its map. Six cycles contain 1. Each of the six cycles that omit 1 supplies an explicit counterexample to universal hitting of 1 for its map.</p>
+          <p className="mt-3">The audit verifies every start through one million per map and excludes competing positive cycles of least period at most six. All twelve universal cycle-entry conjectures remain open. The preprint and audit are public on Zenodo, and SciLayer confirmed receipt for review.</p>
+          <nav aria-label="Twelve-map preprint and submission" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25028717">Read the preprint and download the audit</a>
+            <a className="underline underline-offset-4" href="https://ccchallenge.org/#Manoharan2026c">Collatz Conjecture Challenge listing</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/submissions?submitted=twelve-fractal-inspired-collatz-type-maps-mxgv5v8d">SciLayer submission receipt (sign-in required)</a>
+          </nav>
+        </section>
         <section id="three-fractal-inspired-maps" aria-labelledby="three-fractal-inspired-maps-heading">
           <h2 id="three-fractal-inspired-maps-heading" className="font-heading text-3xl font-semibold">Three More Fractal-Inspired Collatz Maps</h2>
           <p className="mt-3">The pentaflake, Gosper curve, and Menger sponge suggest maps with six, seven, and twenty residue branches. Their designated cycles have periods five, seven, and six. I conjecture that every positive start enters the designated cycle for its map.</p>

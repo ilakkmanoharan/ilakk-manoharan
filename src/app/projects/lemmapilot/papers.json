@@ -76,6 +76,24 @@
     ]
   },
   {
+    "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+    "summary": "Twelve residue-affine maps, exact cycle-entry checks, and twelve open convergence conjectures.",
+    "links": [
+      {
+        "label": "Zenodo preprint and reproducibility archive",
+        "href": "https://doi.org/10.5281/zenodo.25028717"
+      },
+      {
+        "label": "Collatz Conjecture Challenge listing",
+        "href": "https://ccchallenge.org/#Manoharan2026c"
+      },
+      {
+        "label": "Collatz research page",
+        "href": "/projects/lemmapilot/collatz-conjecture#twelve-fractal-collatz-maps"
+      }
+    ]
+  },
+  {
     "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
     "summary": "Three integer maps inspired by the pentaflake, Gosper curve, and Menger sponge, with exact cycle checks and open convergence conjectures.",
     "links": [

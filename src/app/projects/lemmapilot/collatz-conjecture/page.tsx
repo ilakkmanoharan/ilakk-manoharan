@@ -82,7 +82,7 @@ export default function CollatzConjecturePage() {
           <ul className="mt-4 space-y-5">
             <li>
               <h3 className="font-heading text-xl font-semibold">The Quadratic Koch Cycle-Entry Conjecture</h3>
-              <p>Cycle {d.cycle.concat(d.cycle[0]).join(" → ")}. The cycle audit found no competing positive cycles of least period at most 10.</p>
+              <p>Cycle 1 → 7 → 12 → 15 → 3 → 5 → 1. The cycle audit found no competing positive cycles of least period at most 10.</p>
               <nav aria-label="Quadratic Koch paper and proposal" className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
                 <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/quadratic-koch-cycle-entry">SciLayer preprint</a>
                 <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/quadratic-koch-cycle-entry/quadratic-koch-cycle-entry.pdf">Paper PDF</a>
@@ -91,7 +91,7 @@ export default function CollatzConjecturePage() {
             </li>
             <li>
               <h3 className="font-heading text-xl font-semibold">The Revised Peano Cycle-Entry Conjecture</h3>
-              <p>Cycle {d.cycle.concat(d.cycle[0]).join(" → ")}. The cycle audit found no competing positive cycles of least period at most 8.</p>
+              <p>Cycle 2 → 13 → 10 → 22 → 17 → 11 → 18 → 2. The cycle audit found no competing positive cycles of least period at most 8.</p>
               <nav aria-label="Revised Peano paper and proposal" className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
                 <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/revised-peano-cycle-entry">SciLayer preprint</a>
                 <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/revised-peano-cycle-entry/revised-peano-cycle-entry.pdf">Paper PDF</a>

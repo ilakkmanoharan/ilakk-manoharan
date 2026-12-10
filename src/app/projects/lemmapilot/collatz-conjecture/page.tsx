@@ -55,6 +55,7 @@ export default function CollatzConjecturePage() {
         <section id="collatz-publications" aria-labelledby="collatz-publications-heading">
           <h2 id="collatz-publications-heading" className="font-heading text-3xl font-semibold">Collatz papers and submission record</h2>
           <ul className="mt-3 list-disc space-y-1 pl-5">
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures">29 Fractal Inspired Collatz Cycle Conjectures</a></li>
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent">The Backward Collatz Fractal and the Problem of Descent</a></li>
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle">Collatz Curvature and the Ternary Seven-Cycle Conjecture</a></li>
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent">The Collatz Parity Fractal and the First-Descent Barrier</a></li>
@@ -75,6 +76,15 @@ export default function CollatzConjecturePage() {
               </div>
             ))}
           </dl>
+        </section>
+        <section id="twenty-nine-fractal-cycle-conjectures" aria-labelledby="twenty-nine-fractal-cycle-conjectures-heading" className="scroll-mt-24">
+          <h2 id="twenty-nine-fractal-cycle-conjectures-heading" className="font-heading text-3xl font-semibold">29 fractal-inspired Collatz cycle conjectures</h2>
+          <p className="mt-3">My consolidated preprint gives all 29 integer maps, their exact rules and designated cycles, and links to every Left to Solve proposal. An independent Codespaces run verified cycle entry for the first million starts per map. Universal cycle entry remains open for every rule.</p>
+          <nav aria-label="29-conjecture preprint and supporting files" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures">Read the SciLayer preprint</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/twenty-nine-fractal-cycle-conjectures/twenty-nine-fractal-cycle-conjectures.pdf">Paper PDF</a>
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/twenty-nine-fractal-cycle-conjectures">Map data and exact checker</a>
+          </nav>
         </section>
         <section id="cantor-cycle-entry-conjectures" aria-labelledby="cantor-cycle-entry-conjectures-heading" className="scroll-mt-24">
           <h2 id="cantor-cycle-entry-conjectures-heading" className="font-heading text-3xl font-semibold">Three Cantor cycle-entry conjectures</h2>

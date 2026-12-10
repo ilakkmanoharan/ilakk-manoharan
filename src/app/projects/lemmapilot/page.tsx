@@ -43,6 +43,11 @@ export default async function LemmaPilotPage() {
           <a className="underline underline-offset-4" href={repo + "/blob/main/activity/catalog-review.md"}>Catalog review</a>
           <Link className="underline underline-offset-4" href={base + "/progress-maps"}>Left to Solve progress maps</Link>
         </nav>
+        <p className="mt-5">
+          <Link className="font-medium underline underline-offset-4" href={base + "/lean-building-block-credit"}>
+            Signed credit for Lean-verified mathematical building blocks
+          </Link>
+        </p>
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
           <a className="underline underline-offset-4" href="#left-to-solve-prs">Pull requests</a>
           <a className="underline underline-offset-4" href="#papers">Research papers</a>

@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { collatzSubmissions } from "../submissions";
+import { experimentalMaps } from "./experimental-maps";
 
 const paper = "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum";
 const pdf = "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf";
@@ -12,6 +14,7 @@ const firstDescentCode = "https://github.com/ilakkmanoharan/SciLayer/tree/main/c
 const h2Brief = "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2/agent.txt";
 
 const fractalProposals = [
+  { name: "Ternary Seven-Cycle", modulus: 3, cycle: "4 → 8 → 11 → 15 → 5 → 7 → 12 → 4", pr: 241198 },
   { name: "Sierpiński triangle", modulus: 3, cycle: "4 → 8 → 5 → 4", pr: 241598 },
   { name: "Koch curve", modulus: 4, cycle: "3 → 7 → 12 → 3", pr: 241599 },
   { name: "Cantor dust", modulus: 4, cycle: "1 → 2 → 6 → 11 → 18 → 26 → 36 → 9 → 4 → 1", pr: 241600 },
@@ -19,11 +22,14 @@ const fractalProposals = [
   { name: "Hexaflake", modulus: 7, cycle: "1 → 2 → 6 → 9 → 7 → 1", pr: 241603 },
   { name: "Sierpiński carpet", modulus: 8, cycle: "1 → 7 → 5 → 6 → 8 → 1", pr: 241604 },
   { name: "Three-of-four Cantor product", modulus: 9, cycle: "5 → 7 → 14 → 17 → 6 → 13 → 16 → 30 → 12 → 8 → 5", pr: 241606 },
+  { name: "Pentaflake", modulus: 6, cycle: "1 → 16 → 9 → 10 → 6 → 1", pr: 241983 },
+  { name: "Gosper curve", modulus: 7, cycle: "2 → 15 → 19 → 22 → 21 → 3 → 14 → 2", pr: 241984 },
+  { name: "Menger sponge", modulus: 20, cycle: "46 → 66 → 72 → 54 → 86 → 78 → 46", pr: 241985 },
 ];
 
 export const metadata: Metadata = {
   title: "Collatz conjecture | LemmaPilot",
-  description: "Collatz parity fractals, first-descent experiments, and eight Left to Solve cycle conjecture proposals.",
+  description: "Collatz parity fractals, first-descent experiments, and eleven Left to Solve cycle conjecture proposals.",
 };
 
 export default function CollatzConjecturePage() {
@@ -60,15 +66,14 @@ export default function CollatzConjecturePage() {
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent">Three Dimensional Geometry and Collatz Descent</a></li>
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps">Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge</a></li>
           </ul>
-          <dl className="mt-5 space-y-3">
-            <div>
-              <dt className="font-medium">Preprints.org</dt>
-              <dd>The Ternary Seven-Cycle paper was submitted as #249430, the seven-map paper as #249510, the eight-conjecture survey as #249519, and the three-map paper as #249526. The submission numbers refer to author receipts.</dd>
-            </div>
-            <div>
-              <dt className="font-medium">Journal correspondence</dt>
-              <dd>The Ternary Seven-Cycle manuscript was submitted to Proceedings of the AMS as 261209-tej89. I sent the eight-conjecture survey overlap inquiries to The American Mathematical Monthly and Notices of the AMS. Those inquiries are separate from formal submissions. Experimental Mathematics remains a prospective venue.</dd>
-            </div>
+          <h3 className="mt-5 font-heading text-xl font-semibold">Confirmed submissions</h3>
+          <dl className="mt-2 divide-y divide-border">
+            {collatzSubmissions.map(({ title, filings }) => (
+              <div key={title} className="py-2">
+                <dt className="font-medium">{title}</dt>
+                {filings.map((filing) => <dd key={filing} className="text-sm text-muted-foreground">{filing}</dd>)}
+              </div>
+            ))}
           </dl>
         </section>
         <section id="three-fractal-inspired-maps" aria-labelledby="three-fractal-inspired-maps-heading">
@@ -82,11 +87,7 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25027285">Zenodo archive and DOI</a>
             <a className="underline underline-offset-4" href="https://ccchallenge.org/#Manoharan2026b">Collatz Conjecture Challenge listing</a>
           </nav>
-          <ul aria-label="Left to Solve proposals" className="mt-4 list-disc space-y-1 pl-5">
-            <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/241983">Pentaflake Five-Cycle · Left to Solve #241983</a></li>
-            <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/241984">Gosper Seven-Cycle · Left to Solve #241984</a></li>
-            <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/241985">Menger Sponge Six-Cycle · Left to Solve #241985</a></li>
-          </ul>
+          <a className="mt-4 inline-block underline underline-offset-4" href="#fractal-cycle-proposals">Find the three proposal PRs in the index</a>
         </section>
         <section id="eight-cycle-survey" aria-labelledby="eight-cycle-survey-heading">
           <h2 id="eight-cycle-survey-heading" className="font-heading text-3xl font-semibold">Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures</h2>
@@ -122,20 +123,34 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/seven-fractal-inspired-collatz-maps">Simulation code and results</a>
             <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25025064">Zenodo DOI</a>
           </nav>
-          <div className="mt-6" id="fractal-cycle-proposals">
-            <h3 className="font-heading text-xl font-semibold">Seven Left to Solve proposals</h3>
-            <p className="mt-2">Each proposal gives a different residue rule and asks whether every positive integer eventually reaches its listed cycle. The original ternary seven-cycle proposal uses a separate rule and is linked above.</p>
-            <ul className="mt-3 divide-y divide-border">
-              {fractalProposals.map(({ name, modulus, cycle, pr }) => (
-                <li key={pr} className="py-3">
-                  <a className="font-medium underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${pr}`}>
-                    {name} · Left to Solve #{pr}
-                  </a>
-                  <p className="text-sm text-muted-foreground">Modulo {modulus}. Proposed common cycle {cycle}.</p>
-                </li>
-              ))}
-            </ul>
-          </div>
+        </section>
+        <section id="fractal-cycle-proposals" aria-labelledby="fractal-cycle-proposals-heading" className="scroll-mt-24">
+          <h2 id="fractal-cycle-proposals-heading" className="font-heading text-3xl font-semibold">Eleven fractal-inspired cycle conjectures</h2>
+          <p className="mt-3">The eight proposals from the survey and the three later maps each ask whether every positive integer reaches the cycle shown. The pull requests link to the exact rules and supporting evidence.</p>
+          <ul className="mt-3 divide-y divide-border">
+            {fractalProposals.map(({ name, modulus, cycle, pr }) => (
+              <li key={pr} className="py-3">
+                <a className="font-medium underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${pr}`}>
+                  {name} · Left to Solve #{pr}
+                </a>
+                <p className="text-sm text-muted-foreground">Modulo {modulus}. Cycle {cycle}.</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section id="experimental-cycle-conjectures" aria-labelledby="experimental-cycle-conjectures-heading" className="scroll-mt-24">
+          <h2 id="experimental-cycle-conjectures-heading" className="font-heading text-3xl font-semibold">Six experimental cycle conjectures</h2>
+          <p className="mt-3">These candidate maps use the number of pieces in a recursive construction as the modulus. Writing n = mq + r, the next integer is a[r]q + b[r]. Each conjecture asks whether every positive start reaches its designated cycle.</p>
+          <p className="mt-3">Exact integer checks reached the designated cycle from every start through 1,000,000 per map. Universal entry and originality of the exact rules remain to be established.</p>
+          <ul className="mt-3 divide-y divide-border">
+            {experimentalMaps.map(({ name, a, b, cycle }) => (
+              <li key={name} className="space-y-1 py-3">
+                <h3 className="font-medium">{name} · modulo {a.length}</h3>
+                <p className="text-sm">Cycle {[...cycle, cycle[0]].join(" → ")}</p>
+                <p className="break-words text-sm text-muted-foreground">a = ({a.join(", ")}) · b = ({b.join(", ")})</p>
+              </li>
+            ))}
+          </ul>
         </section>
         <section id="parity-fractal-first-descent" aria-labelledby="parity-fractal-first-descent-heading">
           <h2 id="parity-fractal-first-descent-heading" className="font-heading text-3xl font-semibold">The Collatz Parity Fractal and the First-Descent Barrier</h2>
@@ -238,7 +253,7 @@ export default function CollatzConjecturePage() {
             <article className="space-y-2 pb-4">
               <h3 className="text-xl font-semibold">From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum</h3>
               <p>Covers posts 5–12 and the finite result in post 18. It traces the binary parity tree, residue jumps, odd-step density, and the repeated-block and Thue–Morse constructions. It then explains the input and endpoint congruences for the four-block family and the Lean proof that 53,348,784,896,091 is the smallest start for 15 aligned blocks.</p>
-              <p className="text-sm text-muted-foreground">Posted on SciLayer. Preprints.org received it on December 7, 2026, as Technical Note 248997.</p>
+              <p className="text-sm text-muted-foreground">Posted on SciLayer. Preprints.org received it as Technical Note 248997 and declined it for posting.</p>
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
                 <li><a className="underline underline-offset-4" href={paper}>SciLayer preprint</a></li>
                 <li><a className="underline underline-offset-4" href={pdf}>Paper (PDF)</a></li>
@@ -258,7 +273,7 @@ export default function CollatzConjecturePage() {
             <article className="space-y-2 py-4">
               <h3 className="text-xl font-semibold">Three Dimensional Geometry and Collatz Descent</h3>
               <p>Covers the geometric questions in posts 2–4. It proves that an integer-valued geometric rank that eventually decreases for every start above 1 would imply convergence. It also shows why fixed residue labels fail at arbitrary inverse depth and why a uniform step cutoff cannot guarantee strict descent.</p>
-              <p className="text-sm text-muted-foreground">An earlier version is posted on SciLayer. Preprints.org received the manuscript on December 8, 2026, as Technical Note 249041.</p>
+              <p className="text-sm text-muted-foreground">An earlier version is posted on SciLayer. Preprints.org declined Technical Note 249041 for posting. The American Mathematical Monthly confirmed receipt of the manuscript.</p>
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
                 <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent">SciLayer preprint</a></li>
               </ul>

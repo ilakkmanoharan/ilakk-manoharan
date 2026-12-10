@@ -4,6 +4,7 @@ import { base, problems, repo } from "./problems";
 import { interests } from "./interests";
 import pnpCatalogue from "./p-versus-np/verified-results.json";
 import papers from "./papers.json";
+import { otherSubmissions } from "./submissions";
 import { getProgress, trackedProblem } from "./progress";
 
 export const metadata: Metadata = {
@@ -42,7 +43,12 @@ export default async function LemmaPilotPage() {
           <a className="underline underline-offset-4" href={repo + "/blob/main/activity/catalog-review.md"}>Catalog review</a>
           <Link className="underline underline-offset-4" href={base + "/progress-maps"}>Left to Solve progress maps</Link>
         </nav>
-        <a className="mt-3 inline-block underline underline-offset-4" href="#papers">Research papers</a>
+        <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+          <a className="underline underline-offset-4" href="#left-to-solve-prs">Pull requests</a>
+          <a className="underline underline-offset-4" href="#papers">Research papers</a>
+          <a className="underline underline-offset-4" href="#submissions">Submissions</a>
+          <Link className="underline underline-offset-4" href={base + "/collatz-conjecture#experimental-cycle-conjectures"}>Experimental cycle conjectures</Link>
+        </nav>
       </header>
       <section className="mt-8 rounded-xl border p-5" aria-labelledby="pnp-proof-catalogue">
         <h2 id="pnp-proof-catalogue" className="font-heading text-2xl font-semibold">
@@ -83,7 +89,7 @@ export default async function LemmaPilotPage() {
             <Link href={base + "/collatz-conjecture"} className="group block h-full rounded-xl border border-border p-5 hover:border-primary/50 focus-visible:outline-2">
               <span className="text-sm font-medium text-muted-foreground">Open problem · Lean-verified finite result</span>
               <h3 className="mt-2 font-heading text-xl font-semibold group-hover:underline">Collatz conjecture</h3>
-              <p className="mt-2 leading-relaxed text-muted-foreground">Parity fractals, a Lean-checked 15-block minimum, and eight cycle conjectures proposed on Left to Solve.</p>
+              <p className="mt-2 leading-relaxed text-muted-foreground">Parity fractals, a Lean-checked 15-block minimum, and eleven cycle conjectures proposed on Left to Solve.</p>
             </Link>
           </li>
         </ul>
@@ -135,8 +141,36 @@ export default async function LemmaPilotPage() {
           </section>
         );
       })}
+      <section id="left-to-solve-prs" className="mt-12 scroll-mt-24" aria-labelledby="left-to-solve-prs-heading">
+        <h2 id="left-to-solve-prs-heading" className="font-heading text-2xl font-semibold">Left to Solve pull requests</h2>
+        <Link className="mt-3 inline-block underline underline-offset-4" href={base + "/collatz-conjecture#fractal-cycle-proposals"}>
+          Eleven fractal-inspired cycle proposals and their exact cycles
+        </Link>
+        <h3 className="mt-4 font-semibold">Other pull requests</h3>
+        <ul className="mt-2 list-disc space-y-1 pl-5">
+          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/235868">#235868 · Symmetric retrocausal quantum capacity of two qubit erasure channels</a></li>
+          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/231185">#231185 · Collatz finite-range parity-count proof</a></li>
+          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/225197">#225197 · Collatz parity-count reduction</a></li>
+          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/188764">#188764 · OEIS A374464 finiteness reduction</a></li>
+        </ul>
+      </section>
       <section id="papers" className="mt-12 scroll-mt-24" aria-labelledby="papers-heading">
         <h2 id="papers-heading" className="font-heading text-2xl font-semibold">Research papers</h2>
+        <div id="submissions" className="mt-4 scroll-mt-24 rounded-xl border p-5">
+          <h3 className="font-heading text-xl font-semibold">Confirmed submissions</h3>
+          <Link className="mt-2 inline-block underline underline-offset-4" href={base + "/collatz-conjecture#collatz-publications"}>
+            Collatz papers and submission record
+          </Link>
+          <dl className="mt-2 divide-y divide-border">
+            {otherSubmissions.map(({ title, filings, doi }) => (
+              <div key={title} className="py-2">
+                <dt className="font-medium">{title}</dt>
+                {filings.map((filing) => <dd key={filing} className="text-sm text-muted-foreground">{filing}</dd>)}
+                {doi && <dd><a className="text-sm underline underline-offset-4" href={`https://doi.org/${doi}`}>Read the posted preprint</a></dd>}
+              </div>
+            ))}
+          </dl>
+        </div>
         <ul className="mt-4 grid gap-4 md:grid-cols-2">
           {papers.map((paper) => (
             <li key={paper.title} className="rounded-xl border p-5">

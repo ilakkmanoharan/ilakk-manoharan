@@ -76,6 +76,39 @@ export default function CollatzConjecturePage() {
             ))}
           </dl>
         </section>
+        <section id="cantor-cycle-entry-conjectures" aria-labelledby="cantor-cycle-entry-conjectures-heading" className="scroll-mt-24">
+          <h2 id="cantor-cycle-entry-conjectures-heading" className="font-heading text-3xl font-semibold">Three Cantor cycle-entry conjectures</h2>
+          <p className="mt-3">The three digit-retention constructions motivate moduli 17, 19, and 23. Every start from 1 through 1,000,000 reached its designated cycle in the Codespaces audit for each map. Universal cycle entry remains open.</p>
+          <ul className="mt-4 space-y-5">
+            <li>
+              <h3 className="font-heading text-xl font-semibold">The 17-of-35 Cantor Cycle-Entry Conjecture</h3>
+              <p>Cycle 18 → 37 → 64 → 49 → 31 → 35 → 58 → 30 → 19 → 18. The exhaustive audit ruled out positive cycles of least period at most 6.</p>
+              <nav aria-label="17-of-35 Cantor paper and proposal" className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+                <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/17-of-35-cantor-cycle-entry">SciLayer preprint</a>
+                <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/17-of-35-cantor-cycle-entry/17-of-35-cantor-cycle-entry.pdf">Paper PDF</a>
+                <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/248273">Left to Solve proposal #248273</a>
+              </nav>
+            </li>
+            <li>
+              <h3 className="font-heading text-xl font-semibold">The 19-of-39 Cantor Cycle-Entry Conjecture</h3>
+              <p>Cycle 1 → 12 → 20 → 34 → 22 → 40 → 13 → 21 → 10 → 23 → 11 → 19 → 1. The exhaustive audit ruled out positive cycles of least period at most 6.</p>
+              <nav aria-label="19-of-39 Cantor paper and proposal" className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+                <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/19-of-39-cantor-cycle-entry">SciLayer preprint</a>
+                <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/19-of-39-cantor-cycle-entry/19-of-39-cantor-cycle-entry.pdf">Paper PDF</a>
+                <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/248275">Left to Solve proposal #248275</a>
+              </nav>
+            </li>
+            <li>
+              <h3 className="font-heading text-xl font-semibold">The 23-of-47 Cantor Cycle-Entry Conjecture</h3>
+              <p>Cycle 1 → 24 → 50 → 69 → 3 → 14 → 17 → 19 → 23 → 1. The exhaustive audit ruled out positive cycles of least period at most 5.</p>
+              <nav aria-label="23-of-47 Cantor paper and proposal" className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+                <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/23-of-47-cantor-cycle-entry">SciLayer preprint</a>
+                <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/23-of-47-cantor-cycle-entry/23-of-47-cantor-cycle-entry.pdf">Paper PDF</a>
+                <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/248283">Left to Solve proposal #248283</a>
+              </nav>
+            </li>
+          </ul>
+        </section>
         <section id="new-cycle-entry-conjectures" aria-labelledby="new-cycle-entry-conjectures-heading" className="scroll-mt-24">
           <h2 id="new-cycle-entry-conjectures-heading" className="font-heading text-3xl font-semibold">Quadratic Koch and revised Peano cycle-entry conjectures</h2>
           <p className="mt-3">I propose two new residue-affine maps. Every start from 1 through 1,000,000 reached the designated cycle for its map in the Codespaces audit. Universal entry remains open for both maps.</p>

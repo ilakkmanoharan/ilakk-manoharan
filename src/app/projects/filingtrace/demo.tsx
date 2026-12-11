@@ -92,6 +92,11 @@ export function ResultsTable({ periods, url, note }: { periods: FilingPeriod[]; 
                 return <td key={key} className="px-4 py-3"><FieldValue field={field} reviewPage={reviewPage} open={(page) => setSelection({
                   page, year: period.fiscal_year, label, kind: key,
                   value: field.value, unit: field.unit, labels: field.source_labels, reason: field.reason,
+                  inputs: (key === "non_us_revenue_share" ? ["us_revenue", "non_us_revenue"] as const : [key])
+                    .map((input) => ({
+                      value: period.fields[input].pages?.includes(page) ? period.fields[input].value : undefined,
+                      labels: period.fields[input].source_labels,
+                    })),
                 })} /></td>;
               })}
             </tr>

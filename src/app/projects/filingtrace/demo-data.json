@@ -402,7 +402,7 @@
     },
     {
       "company": "Booking Holdings",
-      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001075531/e0e850e1-13b4-4573-9f95-32ab043c6488.pdf",
+      "url": "/filingtrace/filings/booking.pdf",
       "page": 93,
       "note": "Dates appear in rows. U.S., foreign and company totals are columns. The issuer classifies revenue by business location.",
       "runs": {
@@ -857,7 +857,7 @@
     },
     {
       "company": "Caterpillar",
-      "url": "https://s25.q4cdn.com/358376879/files/doc_financials/2024/q4/d10913c3-95ae-450c-9432-f55a05fa18c0.pdf",
+      "url": "/filingtrace/filings/caterpillar.pdf",
       "page": 123,
       "note": "External revenue sits next to property, plant and equipment. Page 123 is outside the four-page shortlist.",
       "runs": {

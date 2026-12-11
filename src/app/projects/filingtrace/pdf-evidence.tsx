@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { matchRevenueCells, type RevenueEvidence, type SourceCell } from "./pdf-cell-matcher";
 import positions from "./evidence-positions.json";
 
 export type EvidenceSelection = {
@@ -12,6 +13,7 @@ export type EvidenceSelection = {
   unit?: string;
   labels?: string[];
   reason?: string;
+  inputs?: RevenueEvidence[];
 };
 
 export function EvidenceViewer({ selection, url, note, onClose }: {
@@ -26,6 +28,8 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
   const highlight = useRef<HTMLSpanElement>(null);
   const [size, setSize] = useState<{ width: number; height: number }>();
   const [failed, setFailed] = useState(false);
+  const [located, setLocated] = useState<SourceCell[][]>([]);
+  const inputs = selection.inputs;
   const filename = url.split("/").pop()?.replace(/\.pdf$/, "");
   const known = filename ? positions[filename as keyof typeof positions] : undefined;
   const evidence = url.startsWith("/filingtrace/filings/") && known?.page === page
@@ -40,18 +44,20 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
     (kind === "non_us_revenue" && Number(value) === components.reduce((a, b) => a + b, 0)) ||
     (kind === "non_us_revenue_share" && Number(value) === Number((100 * components.reduce((a, b) => a + b, 0) / evidence.values.at(-1)!).toFixed(2)))
   );
-  const rects = matchesResult && evidence
+  const mappedRects = matchesResult && evidence
     ? evidence.rects.map((rect, index) => ({ rect, index })).filter(({ index }) =>
       filename === "alphabet" && value === undefined ? true :
         kind === "us_revenue" ? index === 0 :
           kind === "non_us_revenue" ? index > 0 && index <= (components?.length ?? 0) : true,
     )
     : [];
+  const rects = mappedRects.length ? mappedRects : located.flat().map(({ rect }, index) => ({ rect, index }));
 
   useEffect(() => {
     dialog.current?.showModal();
   }, []);
 
+  const mappedCount = mappedRects.length;
   useEffect(() => {
     let cancelled = false;
     let dispose: (() => void) | undefined;
@@ -71,6 +77,15 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
         target.width = viewport.width;
         target.height = viewport.height;
         await source.render({ canvas: target, viewport }).promise;
+        if (!mappedCount && inputs?.length) {
+          try {
+            const text = await source.getTextContent();
+            const matched = inputs.map((input) => matchRevenueCells(text, viewport, year, input));
+            if (!cancelled && matched.every((group) => group.length)) setLocated(matched);
+          } catch {
+            // The source page remains available even when its text layer cannot be matched.
+          }
+        }
         if (!cancelled) setSize({ width: viewport.width, height: viewport.height });
       } catch {
         if (!cancelled) setFailed(true);
@@ -81,7 +96,7 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
       cancelled = true;
       dispose?.();
     };
-  }, [page, url]);
+  }, [page, url, year, mappedCount, inputs]);
 
   useEffect(() => {
     if (size) highlight.current?.scrollIntoView({ block: "center", inline: "nearest" });
@@ -96,10 +111,14 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
       : kind === "non_us_revenue"
         ? matchesResult && components
           ? `The highlighted foreign rows add up to the reported result. ${components.map(format).join(" + ")} = ${format(Number(value))} USD millions.`
-          : "The cited disclosure supports the foreign revenue result. Where it is an aggregate, the source rows are listed below."
+          : located[0]?.length > 1
+            ? `The selected year's foreign revenue amounts add up to the result. ${located[0].map((cell) => format(cell.value)).join(" + ")} = ${format(Number(value))} ${unit ?? ""}.`
+            : "The cited disclosure supports the foreign revenue result. Its source rows are listed below."
         : matchesResult && evidence && components
           ? `The highlighted amounts are inputs to the share. ${format(components.reduce((a, b) => a + b, 0))} ÷ ${format(evidence.values.at(-1)!)} × 100 = ${value}% after rounding.`
-          : "The share is calculated from compatible U.S. and non-U.S. revenue. The cited page supplies the inputs.";
+          : inputs?.length === 2 && inputs.every((input) => input.value !== undefined)
+            ? `Non-U.S. revenue ÷ (U.S. revenue + non-U.S. revenue) × 100. ${format(Number(inputs[1].value))} ÷ (${format(Number(inputs[0].value))} + ${format(Number(inputs[1].value))}) × 100 = ${value}% after rounding.`
+            : "The share is calculated from compatible U.S. and non-U.S. revenue. The cited page supplies the inputs.";
 
   return (
     <dialog ref={dialog} onClose={onClose} aria-labelledby="evidence-title"
@@ -113,7 +132,7 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
         <p className="text-sm leading-6">{explanation}</p>
         {!!labels?.length && <p className="text-xs text-muted-foreground">Source rows · {labels.join(" + ")}</p>}
         {note && <p className="text-xs leading-5 text-muted-foreground">{note}</p>}
-        {!rects.length && <p className="text-xs text-muted-foreground">Verified cell highlights are available for the matching Alphabet, Amazon, and Uber demo disclosures.</p>}
+        {size && !rects.length && <p className="text-xs text-muted-foreground">Individual cells could not be verified for this year on this page. Use the cited disclosure and source rows to review the result.</p>}
         <a href={original} target="_blank" rel="noreferrer" className="text-sm font-medium text-primary underline">Open original PDF at page {page}</a>
       </div>
       <div className="max-h-[55dvh] overflow-auto bg-muted p-3">

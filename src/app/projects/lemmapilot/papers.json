@@ -1,5 +1,23 @@
 [
   {
+    "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
+    "summary": "A Hilbert Collatz-type preprint on fixed-seven affine rigidity, arithmetic-progression obstructions, and survivor bounds supported by Lean checks. Universal cycle entry remains open.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/hilbert-affine-rigidity/hilbert-affine-rigidity.pdf"
+      },
+      {
+        "label": "Left to Solve supporting evidence",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+      }
+    ]
+  },
+  {
     "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
     "summary": "A matching pair of parity factors recovers the exact Collatz prefix residue. The preprint gives the proof, the scope of the Lean verification, and the remaining divergent-orbit question.",
     "links": [

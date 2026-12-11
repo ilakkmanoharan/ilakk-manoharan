@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AboutNavigation } from "../navigation";
+import { CodeWalkthrough } from "./code-walkthrough";
 import { LiveDemoArchitecture } from "./architecture";
 import { RankingWalkthrough } from "./ranking-walkthrough";
 
@@ -86,6 +87,7 @@ export default function FilingTraceLiveDemoPage() {
         </blockquote>
       </section>
       <RankingWalkthrough />
+      <CodeWalkthrough />
       <LiveDemoArchitecture />
       <header className="rounded-2xl border border-sky-400/40 bg-linear-to-br from-sky-500/15 via-violet-500/10 to-emerald-500/10 p-6 sm:p-8">
         <h2 className="font-heading text-3xl font-semibold tracking-tight">Live demo · Amazon FY2024</h2>

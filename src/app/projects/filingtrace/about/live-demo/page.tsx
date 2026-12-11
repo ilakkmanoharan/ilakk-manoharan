@@ -4,10 +4,35 @@ import { AboutNavigation } from "../navigation";
 
 export const metadata: Metadata = {
   title: "FilingTrace Live Demo",
-  description: "Walk through live extraction on Amazon and Disney FY2024 10-Ks, including results, sources, and interview scripts.",
+  description: "Walk through live extraction on Amazon, Disney, and Uber FY2024 10-Ks, including results, sources, and interview scripts.",
 };
 
 const pdfPage = "/filingtrace/filings/amazon.pdf#page=79";
+
+const uberPage = "/filingtrace/filings/uber.pdf#page=123";
+const uberResults = [
+  ["2024", "$21,429", "$22,549", "51.27%"],
+  ["2023", "$18,620", "$18,661", "50.05%"],
+  ["2022", "$17,953", "$13,924", "43.68%"],
+];
+
+const uberWalkthrough = [
+  {
+    title: "Run Uber",
+    action: "Choose Select a tested 10-K → Uber · FY2024 → 12 candidate pages → Run extraction.",
+    script: "Uber is our regression example. In the first live run, two foreign asset figures slipped into the revenue output, and four fields were left blank. Three of nine values matched the ground truth. After the fix, this live run matches all nine.",
+  },
+  {
+    title: "Show the two tables",
+    action: "Open PDF page 123 and point to the headings above both tables in Geographic Information.",
+    script: "The upper table says Year Ended December 31 and reports revenue earned over the full year. The lower table says As of December 31 and reports long-lived assets at a point in time. Both tables repeat geographic labels. The parser used to associate the separate year row under As of with the revenue section above it.",
+  },
+  {
+    title: "Explain and verify the fix",
+    action: "Point to the 2024 revenue column and then to the 2024 result.",
+    script: "The fix excludes point-in-time tables from revenue extraction, including when the years appear on the next line. In the revenue table, the U.S. is $21,429 million and the U.K. plus All other countries is $8,373 million plus $14,176 million, or $22,549 million. Dividing that by total revenue of $43,978 million gives 51.27%. We added a regression test with both tables on one page.",
+  },
+];
 
 const disneyPage = "/filingtrace/filings/disney.pdf#page=97";
 const disneyPeriods = [
@@ -142,6 +167,48 @@ export default function FilingTraceLiveDemoPage() {
             <p className="text-sm text-muted-foreground">Return to the results and point to the share field.</p>
             <blockquote className="border-l-2 border-amber-500 pl-3 text-sm leading-6">“Without a supported U.S. and non-U.S. split, there’s no defensible share to calculate. I score this as a correct abstention because the ground truth also marks these fields as unavailable. If the filing did support a value and FilingTrace missed it, that would count as an extraction miss.”</blockquote>
           </li>
+        </ol>
+      </section>
+      <section className="space-y-5 border-t border-border pt-8" aria-labelledby="uber-demo">
+        <header className="rounded-2xl border border-violet-400/40 bg-linear-to-br from-violet-500/15 to-sky-500/10 p-6 sm:p-8">
+          <h2 id="uber-demo" className="font-heading text-3xl font-semibold tracking-tight">Live demo · Uber FY2024</h2>
+          <p className="mt-3 max-w-3xl leading-7 text-muted-foreground">Uber puts geographic revenue and long-lived assets on the same page. The original run matched 3 of 9 values. The live rerun with a 12-candidate-page limit matched all 9 values and their source page in 33.01 seconds inside the extractor.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link className="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground" href="/projects/filingtrace#upload">Open live extractor</Link>
+            <a className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-semibold" href={uberPage} target="_blank" rel="noreferrer">Open Uber PDF page 123</a>
+          </div>
+        </header>
+        <h3 className="font-heading text-2xl font-semibold">Exact live results</h3>
+        <div className="overflow-x-auto rounded-xl border border-border">
+          <table className="w-full min-w-[460px] text-left text-sm">
+            <caption className="sr-only">Uber revenue by fiscal year, in millions of U.S. dollars, with non-U.S. share.</caption>
+            <thead className="bg-muted/60">
+              <tr>{["Fiscal year", "U.S. revenue (USD millions)", "Non-U.S. revenue (USD millions)", "Non-U.S. share"].map((label) => (
+                <th key={label} scope="col" className="px-4 py-3">{label}</th>
+              ))}</tr>
+            </thead>
+            <tbody>
+              {uberResults.map(([year, us, nonUs, share]) => (
+                <tr key={year} className="border-t border-border tabular-nums">
+                  <th scope="row" className="px-4 py-3">{year}</th>
+                  <td className="px-4 py-3">{us}</td>
+                  <td className="px-4 py-3">{nonUs}</td>
+                  <td className="px-4 py-3 font-semibold">{share}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm leading-6 text-muted-foreground">All nine results cite <a className="font-medium text-primary underline underline-offset-4" href={uberPage} target="_blank" rel="noreferrer">PDF page 123 (printed page 121)</a>. On that page, the 2024 foreign long-lived assets figure is $353 million. The 2024 foreign revenue total is $22,549 million.</p>
+        <h3 className="font-heading text-2xl font-semibold">What to say in the interview</h3>
+        <ol className="grid gap-4 lg:grid-cols-3">
+          {uberWalkthrough.map(({ title, action, script }, index) => (
+            <li key={title} className="space-y-2 rounded-xl border border-border bg-card p-5">
+              <h4 className="font-heading font-semibold">{index + 1}. {title}</h4>
+              <p className="text-sm text-muted-foreground">{action}</p>
+              <blockquote className="border-l-2 border-violet-500 pl-3 text-sm leading-6">“{script}”</blockquote>
+            </li>
+          ))}
         </ol>
       </section>
     </>

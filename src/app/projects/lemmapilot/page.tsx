@@ -178,6 +178,11 @@ export default async function LemmaPilotPage() {
             </li>
           ))}
         </ul>
+        <p className="mt-4 text-sm text-muted-foreground">
+          <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/257417">
+            Left to Solve #257417 · Missing PRs on the contributor profile
+          </a>
+        </p>
         <h3 id="pr-index" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">50 Left to Solve PRs by problem</h3>
         <p className="mt-2 text-sm text-muted-foreground">
           This index covers the 50 pull requests in the December 10, 2026 archive. It includes conjecture proposals, reductions, proofs, and supporting research.

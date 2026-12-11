@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import data from "./demo-data.json";
+import { EvidenceViewer, type EvidenceSelection } from "./pdf-evidence";
 
 const limits = ["1", "4", "12"] as const;
 const fields = [
@@ -32,19 +33,28 @@ const labels: Record<string, string> = {
   parse: "Parse", locate: "Locate", extract: "Extract", normalize: "Normalize",
 };
 
-function FieldValue({ field, url }: { field: Field; url: string }) {
+function FieldValue({ field, open, reviewPage }: {
+  field: Field;
+  open: (page: number) => void;
+  reviewPage?: number;
+}) {
   if (field.status !== "found" || field.value === undefined) {
-    return <><span className="font-medium">Abstained</span><span className="mt-1 block text-xs text-muted-foreground">{field.reason}</span></>;
+    return <>
+      {reviewPage ? <button type="button" onClick={() => open(reviewPage)} className="font-medium text-primary underline">Abstained</button> : <span className="font-medium">Abstained</span>}
+      <span className="mt-1 block text-xs text-muted-foreground">{field.reason}</span>
+    </>;
   }
+  const pages = field.pages ?? [];
+  const display = field.unit === "percent" ? `${field.value}%` : amountText(field.value);
   return (
     <>
-      <span className="font-semibold tabular-nums">
-        {field.unit === "percent" ? `${field.value}%` : amountText(field.value)}
-      </span>
+      {pages.length ? <button type="button" onClick={() => open(pages[0])}
+        className="font-semibold tabular-nums text-primary underline decoration-primary/50 underline-offset-4"
+        title="Show the value on its source PDF page">{display}</button> : <span className="font-semibold tabular-nums">{display}</span>}
       {field.unit !== "percent" && <span className="ml-1 text-xs text-muted-foreground">{field.unit}</span>}
       <span className="mt-1 flex flex-wrap gap-2 text-xs">
-        {field.pages?.map((page) => (
-          <a key={page} className="font-medium text-primary underline underline-offset-2" href={`${url}#page=${page}`} target="_blank" rel="noreferrer">PDF p. {page}</a>
+        {pages.map((page) => (
+          <button type="button" key={page} className="font-medium text-primary underline underline-offset-2" onClick={() => open(page)}>PDF p. {page}</button>
         ))}
       </span>
       {field.source_labels?.length ? <span className="mt-1 block text-xs text-muted-foreground">{field.source_labels.join(" + ")}</span> : null}
@@ -58,8 +68,10 @@ export type FilingPeriod = {
   fields: Record<(typeof fields)[number][0], Field>;
 };
 
-export function ResultsTable({ periods, url }: { periods: FilingPeriod[]; url: string }) {
+export function ResultsTable({ periods, url, note }: { periods: FilingPeriod[]; url: string; note?: string }) {
+  const [selection, setSelection] = useState<EvidenceSelection>();
   return (
+    <>
     <div className="overflow-x-auto rounded-lg border border-border">
       <table className="w-full min-w-[650px] text-left text-sm">
         <caption className="sr-only">FilingTrace results by fiscal period</caption>
@@ -73,12 +85,22 @@ export function ResultsTable({ periods, url }: { periods: FilingPeriod[]; url: s
           {periods.map((period) => (
             <tr className="border-t border-border align-top" key={period.period_end ?? period.fiscal_year}>
               <th scope="row" className="whitespace-nowrap px-4 py-3 font-mono text-xs font-medium">{period.period_end ?? period.fiscal_year}</th>
-              {fields.map(([key]) => <td key={key} className="px-4 py-3"><FieldValue field={period.fields[key]} url={url} /></td>)}
+              {fields.map(([key, label]) => {
+                const field = period.fields[key];
+                const pages = period.fields.us_revenue.pages;
+                const reviewPage = key === "non_us_revenue_share" && url === "/filingtrace/filings/alphabet.pdf" && pages?.includes(70) ? 70 : undefined;
+                return <td key={key} className="px-4 py-3"><FieldValue field={field} reviewPage={reviewPage} open={(page) => setSelection({
+                  page, year: period.fiscal_year, label, kind: key,
+                  value: field.value, unit: field.unit, labels: field.source_labels, reason: field.reason,
+                })} /></td>;
+              })}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
+    {selection && <EvidenceViewer selection={selection} url={url} note={note} onClose={() => setSelection(undefined)} />}
+    </>
   );
 }
 
@@ -122,7 +144,7 @@ export function FilingTraceDemo() {
             </div>
           ))}
         </div>
-        <ResultsTable periods={report.periods} url={sample.url} />
+        <ResultsTable periods={report.periods} url={sample.url} note={sample.note} />
         <div className="grid gap-4 text-sm md:grid-cols-2">
           <div>
             <p className="font-medium">Source evidence</p>

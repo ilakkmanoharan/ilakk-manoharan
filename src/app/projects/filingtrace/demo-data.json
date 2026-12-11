@@ -2,7 +2,7 @@
   "samples": [
     {
       "company": "Alphabet",
-      "url": "https://companiesmarketcap.com/annual-reports/4.ar.en.2024.pdf",
+      "url": "/filingtrace/filings/alphabet.pdf",
       "page": 70,
       "note": "The split excludes separately reported hedging gains. Both direct amounts are valid, but the share correctly abstains.",
       "runs": {

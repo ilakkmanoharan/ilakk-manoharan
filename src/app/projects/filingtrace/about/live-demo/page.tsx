@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { AboutNavigation } from "../navigation";
 import { LiveDemoArchitecture } from "./architecture";
+import { RankingWalkthrough } from "./ranking-walkthrough";
 
 export const metadata: Metadata = {
   title: "FilingTrace Live Demo",
@@ -84,6 +85,7 @@ export default function FilingTraceLiveDemoPage() {
           <p>“I measure quality against page-cited ground truth, tracking accuracy and coverage separately. At the same 12-page candidate limit, these runs took about 5, 8, and 33 seconds inside the extractor. Those are individual runs, so I use benchmark p95 to compare processing time across configurations. The pipeline makes zero runtime LLM calls, and parsing and hosting still cost money. I’d profile parsing first, then check whether each change improves quality enough to justify its time and compute cost.”</p>
         </blockquote>
       </section>
+      <RankingWalkthrough />
       <LiveDemoArchitecture />
       <header className="rounded-2xl border border-sky-400/40 bg-linear-to-br from-sky-500/15 via-violet-500/10 to-emerald-500/10 p-6 sm:p-8">
         <h2 className="font-heading text-3xl font-semibold tracking-tight">Live demo · Amazon FY2024</h2>

@@ -74,6 +74,15 @@ export default function FilingTraceLiveDemoPage() {
   return (
     <>
       <AboutNavigation current="Live Demo" />
+      <section className="space-y-3 rounded-2xl border border-violet-400/40 bg-violet-500/10 p-6 sm:p-8" aria-labelledby="short-interview-script">
+        <h2 id="short-interview-script" className="font-heading text-2xl font-semibold">60-second interview script</h2>
+        <blockquote className="max-w-3xl space-y-3 border-l-2 border-violet-500 pl-4 text-sm leading-6 sm:text-base">
+          <p>“I’ll start with Amazon. It reports a U.S. row and a complete set of foreign rows. FilingTrace adds the foreign rows, checks the consolidated total, and cites the table behind the 31.34% non-U.S. share.”</p>
+          <p>“Next is Disney. It groups the U.S. into Americas, so FilingTrace leaves the split and share blank. I count that as a correct abstention because the filing doesn’t support those values.”</p>
+          <p>“Finally, Uber shows a failure we fixed. Its revenue and assets tables repeat geographic labels. We taught the parser to recognize the assets table’s point-in-time heading and added a regression test. The same PDF went from three correct values to nine.”</p>
+          <p>“I measure quality against page-cited ground truth, tracking accuracy and coverage separately. At the same 12-page candidate limit, these runs took about 5, 8, and 33 seconds inside the extractor. Those are individual runs, so I use benchmark p95 to compare processing time across configurations. The pipeline makes zero runtime LLM calls, and parsing and hosting still cost money. I’d profile parsing first, then check whether each change improves quality enough to justify its time and compute cost.”</p>
+        </blockquote>
+      </section>
       <header className="rounded-2xl border border-sky-400/40 bg-linear-to-br from-sky-500/15 via-violet-500/10 to-emerald-500/10 p-6 sm:p-8">
         <h2 className="font-heading text-3xl font-semibold tracking-tight">Live demo · Amazon FY2024</h2>
         <p className="mt-3 max-w-3xl leading-7 text-muted-foreground">One country net sales table supports all nine results. The verified run used a 12-candidate-page limit and took 4.79 seconds inside the extractor.</p>

@@ -16,27 +16,15 @@ export type EvidenceSelection = {
   inputs?: RevenueEvidence[];
 };
 
-export function EvidenceViewer({ selection, url, note, onClose }: {
-  selection: EvidenceSelection;
-  url: string;
-  note?: string;
-  onClose: () => void;
-}) {
-  const { page, year, label, kind, value, unit, labels, reason } = selection;
-  const dialog = useRef<HTMLDialogElement>(null);
-  const canvas = useRef<HTMLCanvasElement>(null);
-  const highlight = useRef<HTMLSpanElement>(null);
-  const [size, setSize] = useState<{ width: number; height: number }>();
-  const [failed, setFailed] = useState(false);
-  const [located, setLocated] = useState<SourceCell[][]>([]);
-  const inputs = selection.inputs;
+type VerifiedEvidence = { rects: number[][]; located: SourceCell[][] };
+
+function mappedEvidence(url: string, selection: EvidenceSelection) {
+  const { page, year, value, kind } = selection;
   const filename = url.split("/").pop()?.replace(/\.pdf$/, "");
   const known = filename ? positions[filename as keyof typeof positions] : undefined;
   const evidence = url.startsWith("/filingtrace/filings/") && known?.page === page
     ? (known.years as Record<string, { values: number[]; rects: number[][] }>)[year]
     : undefined;
-  const original = `${url}#page=${page}`;
-  const format = (amount: number) => amount.toLocaleString("en-US");
   const components = evidence?.values.slice(1, filename === "alphabet" ? -2 : -1);
   const matchesResult = evidence && components && (
     value === undefined ||
@@ -51,22 +39,83 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
           kind === "non_us_revenue" ? index > 0 && index <= (components?.length ?? 0) : true,
     )
     : [];
-  const rects = mappedRects.length ? mappedRects : located.flat().map(({ rect }, index) => ({ rect, index }));
+  return { filename, evidence, components, matchesResult, rects: mappedRects.map(({ rect }) => rect) };
+}
+
+async function openPdf(url: string) {
+  const pdfjs = await import("pdfjs-dist");
+  pdfjs.GlobalWorkerOptions.workerSrc = "/filingtrace/pdf.worker-5.7.284.min.mjs";
+  return pdfjs.getDocument({ url });
+}
+
+export async function verifyEvidence(url: string, selections: EvidenceSelection[]) {
+  const verified = new Map<EvidenceSelection, VerifiedEvidence>();
+  const dynamic = selections.filter((selection) => {
+    const { rects } = mappedEvidence(url, selection);
+    if (rects.length) verified.set(selection, { rects, located: [] });
+    return !rects.length && selection.inputs?.every((input) => input.value !== undefined && input.labels?.length);
+  });
+  if (!dynamic.length) return verified;
+  const task = await openPdf(url);
+  try {
+    const document = await task.promise;
+    for (const page of new Set(dynamic.map((selection) => selection.page))) {
+      try {
+        const source = await document.getPage(page);
+        const viewport = source.getViewport({ scale: 1.6 });
+        const text = await source.getTextContent();
+        for (const selection of dynamic.filter((item) => item.page === page)) {
+          const located = selection.inputs!.map((input) => matchRevenueCells(text, viewport, selection.year, input));
+          if (located.length && located.every((group) => group.length)) {
+            verified.set(selection, { located, rects: located.flat().map(({ rect }) => rect) });
+          }
+        }
+      } catch {
+        // Other source pages can still be verified.
+      }
+    }
+  } catch {
+    // Source page links remain available if the PDF cannot be inspected.
+  } finally {
+    await task.destroy();
+  }
+  return verified;
+}
+
+export function EvidenceViewer({ selection, url, note, verified, onClose }: {
+  selection: EvidenceSelection;
+  url: string;
+  note?: string;
+  verified?: VerifiedEvidence;
+  onClose: () => void;
+}) {
+  const { page, year, label, kind, value, unit, labels, reason } = selection;
+  const dialog = useRef<HTMLDialogElement>(null);
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const highlight = useRef<HTMLSpanElement>(null);
+  const [size, setSize] = useState<{ width: number; height: number }>();
+  const [failed, setFailed] = useState(false);
+  const located = verified?.located ?? [];
+  const rects = verified?.rects ?? [];
+  const inputs = selection.inputs;
+  const { filename, evidence, components, matchesResult } = mappedEvidence(url, selection);
+  const original = `${url}#page=${page}`;
+  const format = (amount: number) => amount.toLocaleString("en-US", { maximumFractionDigits: 12 });
 
   useEffect(() => {
     dialog.current?.showModal();
   }, []);
 
-  const mappedCount = mappedRects.length;
   useEffect(() => {
     let cancelled = false;
     let dispose: (() => void) | undefined;
     async function render() {
       try {
-        const pdfjs = await import("pdfjs-dist");
-        if (cancelled) return;
-        pdfjs.GlobalWorkerOptions.workerSrc = "/filingtrace/pdf.worker-5.7.284.min.mjs";
-        const task = pdfjs.getDocument({ url });
+        const task = await openPdf(url);
+        if (cancelled) {
+          void task.destroy();
+          return;
+        }
         dispose = () => { void task.destroy(); };
         const document = await task.promise;
         if (cancelled || !canvas.current) return;
@@ -77,13 +126,20 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
         target.width = viewport.width;
         target.height = viewport.height;
         await source.render({ canvas: target, viewport }).promise;
-        if (!mappedCount && inputs?.length) {
-          try {
-            const text = await source.getTextContent();
-            const matched = inputs.map((input) => matchRevenueCells(text, viewport, year, input));
-            if (!cancelled && matched.every((group) => group.length)) setLocated(matched);
-          } catch {
-            // The source page remains available even when its text layer cannot be matched.
+        const context = target.getContext("2d");
+        if (context) {
+          for (const [x, y, width, height] of verified?.rects ?? []) {
+            const left = x * target.width - 3;
+            const top = y * target.height - 2;
+            const w = width * target.width + 6;
+            const h = height * target.height + 4;
+            context.fillStyle = "rgba(255, 224, 0, 0.85)";
+            context.globalCompositeOperation = "multiply";
+            context.fillRect(left, top, w, h);
+            context.globalCompositeOperation = "source-over";
+            context.strokeStyle = "#a14c00";
+            context.lineWidth = 2;
+            context.strokeRect(left, top, w, h);
           }
         }
         if (!cancelled) setSize({ width: viewport.width, height: viewport.height });
@@ -96,7 +152,7 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
       cancelled = true;
       dispose?.();
     };
-  }, [page, url, year, mappedCount, inputs]);
+  }, [page, url, verified]);
 
   useEffect(() => {
     if (size) highlight.current?.scrollIntoView({ block: "center", inline: "nearest" });
@@ -141,10 +197,10 @@ export function EvidenceViewer({ selection, url, note, onClose }: {
             {!size && <p role="status" className="p-3 text-sm">Loading PDF page…</p>}
             <div className={`relative mx-auto w-full max-w-[800px] bg-white ${size ? "" : "hidden"}`}>
               <canvas ref={canvas} className="block h-auto w-full" role="img" aria-label={`PDF page ${page}`} />
-              {size && rects.map(({ rect: [x, y, width, height], index }, position) => (
-                <span key={index} ref={position === 0 ? highlight : undefined} aria-hidden
-                  className="pointer-events-none absolute rounded-sm border border-amber-600 bg-amber-300/45"
-                  style={{ left: `${x * 100}%`, top: `${y * 100}%`, width: `${width * 100}%`, height: `${height * 100}%` }} />
+              {size && rects.slice(0, 1).map(([x, y], index) => (
+                <span key={index} ref={highlight} aria-hidden
+                  className="pointer-events-none absolute"
+                  style={{ left: `${x * 100}%`, top: `${y * 100}%`, width: 1, height: 1 }} />
               ))}
             </div>
           </>

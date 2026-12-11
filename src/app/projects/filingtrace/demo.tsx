@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import data from "./demo-data.json";
-import { EvidenceViewer, type EvidenceSelection } from "./pdf-evidence";
+import { EvidenceViewer, verifyEvidence, type EvidenceSelection } from "./pdf-evidence";
 
 const limits = ["1", "4", "12"] as const;
 const fields = [
@@ -33,10 +33,11 @@ const labels: Record<string, string> = {
   parse: "Parse", locate: "Locate", extract: "Extract", normalize: "Normalize",
 };
 
-function FieldValue({ field, open, reviewPage }: {
+function FieldValue({ field, open, reviewPage, highlightPage }: {
   field: Field;
   open: (page: number) => void;
   reviewPage?: number;
+  highlightPage?: number;
 }) {
   if (field.status !== "found" || field.value === undefined) {
     return <>
@@ -48,7 +49,7 @@ function FieldValue({ field, open, reviewPage }: {
   const display = field.unit === "percent" ? `${field.value}%` : amountText(field.value);
   return (
     <>
-      {pages.length ? <button type="button" onClick={() => open(pages[0])}
+      {highlightPage ? <button type="button" onClick={() => open(highlightPage)}
         className="font-semibold tabular-nums text-primary underline decoration-primary/50 underline-offset-4"
         title="Show the value on its source PDF page">{display}</button> : <span className="font-semibold tabular-nums">{display}</span>}
       {field.unit !== "percent" && <span className="ml-1 text-xs text-muted-foreground">{field.unit}</span>}
@@ -70,6 +71,29 @@ export type FilingPeriod = {
 
 export function ResultsTable({ periods, url, note }: { periods: FilingPeriod[]; url: string; note?: string }) {
   const [selection, setSelection] = useState<EvidenceSelection>();
+  const candidates = useMemo(() => periods.map((period) => fields.map(([key, label]) => {
+    const field = period.fields[key];
+    const reviewPage = key === "non_us_revenue_share" && url === "/filingtrace/filings/alphabet.pdf"
+      && period.fields.us_revenue.pages?.includes(70) ? 70 : undefined;
+    const pages = field.pages ?? (reviewPage ? [reviewPage] : []);
+    return { reviewPage, options: pages.map((page): EvidenceSelection => ({
+      page, year: period.fiscal_year, label, kind: key,
+      value: field.value, unit: field.unit, labels: field.source_labels, reason: field.reason,
+      inputs: (key === "non_us_revenue_share" ? ["us_revenue", "non_us_revenue"] as const : [key])
+        .map((input) => ({
+          value: period.fields[input].pages?.includes(page) ? period.fields[input].value : undefined,
+          labels: period.fields[input].source_labels,
+        })),
+    })) };
+  })), [periods, url]);
+  const [verified, setVerified] = useState<Awaited<ReturnType<typeof verifyEvidence>>>();
+  useEffect(() => {
+    let current = true;
+    void verifyEvidence(url, candidates.flatMap((row) => row.flatMap(({ options }) => options)))
+      .then((result) => { if (current) setVerified(result); })
+      .catch(() => { /* Keep page links if the PDF cannot be verified. */ });
+    return () => { current = false; };
+  }, [candidates, url]);
   return (
     <>
     <div className="overflow-x-auto rounded-lg border border-border">
@@ -82,29 +106,21 @@ export function ResultsTable({ periods, url, note }: { periods: FilingPeriod[]; 
           </tr>
         </thead>
         <tbody>
-          {periods.map((period) => (
+          {periods.map((period, row) => (
             <tr className="border-t border-border align-top" key={period.period_end ?? period.fiscal_year}>
               <th scope="row" className="whitespace-nowrap px-4 py-3 font-mono text-xs font-medium">{period.period_end ?? period.fiscal_year}</th>
-              {fields.map(([key, label]) => {
-                const field = period.fields[key];
-                const pages = period.fields.us_revenue.pages;
-                const reviewPage = key === "non_us_revenue_share" && url === "/filingtrace/filings/alphabet.pdf" && pages?.includes(70) ? 70 : undefined;
-                return <td key={key} className="px-4 py-3"><FieldValue field={field} reviewPage={reviewPage} open={(page) => setSelection({
-                  page, year: period.fiscal_year, label, kind: key,
-                  value: field.value, unit: field.unit, labels: field.source_labels, reason: field.reason,
-                  inputs: (key === "non_us_revenue_share" ? ["us_revenue", "non_us_revenue"] as const : [key])
-                    .map((input) => ({
-                      value: period.fields[input].pages?.includes(page) ? period.fields[input].value : undefined,
-                      labels: period.fields[input].source_labels,
-                    })),
-                })} /></td>;
+              {fields.map(([key], column) => {
+                const { options, reviewPage } = candidates[row][column];
+                const highlightPage = options.find((option) => verified?.has(option))?.page;
+                return <td key={key} className="px-4 py-3"><FieldValue field={period.fields[key]} reviewPage={reviewPage}
+                  highlightPage={highlightPage} open={(page) => setSelection(options.find((option) => option.page === page))} /></td>;
               })}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-    {selection && <EvidenceViewer selection={selection} url={url} note={note} onClose={() => setSelection(undefined)} />}
+    {selection && <EvidenceViewer selection={selection} url={url} note={note} verified={verified?.get(selection)} onClose={() => setSelection(undefined)} />}
     </>
   );
 }

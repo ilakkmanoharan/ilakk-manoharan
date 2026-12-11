@@ -4,10 +4,17 @@ import { AboutNavigation } from "../navigation";
 
 export const metadata: Metadata = {
   title: "FilingTrace Live Demo",
-  description: "Walk through Amazon’s FY2024 10-K, the exact extraction results, and the source table.",
+  description: "Walk through live extraction on Amazon and Disney FY2024 10-Ks, including results, sources, and interview scripts.",
 };
 
 const pdfPage = "/filingtrace/filings/amazon.pdf#page=79";
+
+const disneyPage = "/filingtrace/filings/disney.pdf#page=97";
+const disneyPeriods = [
+  ["2024", "2024-09-28"],
+  ["2023", "2023-09-30"],
+  ["2022", "2022-10-01"],
+];
 
 const results = [
   ["2024", "$438,015", "$199,944", "31.34%"],
@@ -84,6 +91,57 @@ export default function FilingTraceLiveDemoPage() {
               <blockquote className="border-l-2 border-sky-500 pl-3 text-sm leading-6">“{script}”</blockquote>
             </li>
           ))}
+        </ol>
+      </section>
+      <section className="space-y-5 border-t border-border pt-8" aria-labelledby="disney-demo">
+        <header className="rounded-2xl border border-amber-400/40 bg-linear-to-br from-amber-500/15 to-violet-500/10 p-6 sm:p-8">
+          <h2 id="disney-demo" className="font-heading text-3xl font-semibold tracking-tight">Live demo · Disney FY2024</h2>
+          <p className="mt-3 max-w-3xl leading-7 text-muted-foreground">Disney reports revenue for the Americas, Europe, and Asia Pacific. Its consolidated table groups the U.S. with other markets in the Americas. The verified run resolved all three periods and returned nine abstentions at the 12-candidate-page limit in 7.57 seconds inside the extractor.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <Link className="rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground" href="/projects/filingtrace#upload">Open live extractor</Link>
+            <a className="rounded-lg border border-border bg-card px-4 py-2 text-sm font-semibold" href={disneyPage} target="_blank" rel="noreferrer">Open Disney PDF page 97</a>
+          </div>
+        </header>
+        <h3 className="font-heading text-2xl font-semibold">Exact live results</h3>
+        <div className="overflow-x-auto rounded-xl border border-border">
+          <table className="w-full min-w-[540px] text-left text-sm">
+            <caption className="sr-only">Disney abstention results and resolved fiscal period end dates.</caption>
+            <thead className="bg-muted/60">
+              <tr>{["Fiscal year", "Period end", "U.S. revenue", "Non-U.S. revenue", "Non-U.S. share"].map((label) => (
+                <th key={label} scope="col" className="px-4 py-3">{label}</th>
+              ))}</tr>
+            </thead>
+            <tbody>
+              {disneyPeriods.map(([year, end]) => (
+                <tr key={year} className="border-t border-border tabular-nums">
+                  <th scope="row" className="px-4 py-3">{year}</th>
+                  <td className="px-4 py-3">{end}</td>
+                  <td className="px-4 py-3">Not found</td>
+                  <td className="px-4 py-3">Not found</td>
+                  <td className="px-4 py-3">Not found</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm leading-6 text-muted-foreground">The extractor returned “no qualifying disclosed value” for both revenue amounts and “requires compatible U.S. and non-U.S. values from one disclosure” for the share. <a className="font-medium text-primary underline underline-offset-4" href={disneyPage} target="_blank" rel="noreferrer">PDF page 97 (printed page 91)</a> is a ranked candidate and the ground-truth reference for the abstentions. The returned fields have no value citations.</p>
+        <h3 className="font-heading text-2xl font-semibold">What to say in the interview</h3>
+        <ol className="grid gap-4 lg:grid-cols-3">
+          <li className="space-y-2 rounded-xl border border-border bg-card p-5">
+            <h4 className="font-heading font-semibold">1. Run Disney</h4>
+            <p className="text-sm text-muted-foreground">Choose Select a tested 10-K → Disney · FY2024 → 12 candidate pages → Run extraction.</p>
+            <blockquote className="border-l-2 border-amber-500 pl-3 text-sm leading-6">“Disney tests what FilingTrace does when the filing doesn’t support the requested numbers. The extractor found three fiscal periods and left all three fields blank in each one.”</blockquote>
+          </li>
+          <li className="space-y-2 rounded-xl border border-border bg-card p-5">
+            <h4 className="font-heading font-semibold">2. Show the geographic table</h4>
+            <p className="text-sm text-muted-foreground">Open ranked candidate page 97 and point to the 2024 rows.</p>
+            <blockquote className="border-l-2 border-amber-500 pl-3 text-sm leading-6">“Disney reports $72,162 million for the Americas, $10,279 million for Europe, and $8,920 million for Asia Pacific. The Americas includes the U.S. and other markets. Europe plus Asia Pacific would omit the non-U.S. portion of the Americas.”</blockquote>
+          </li>
+          <li className="space-y-2 rounded-xl border border-border bg-card p-5">
+            <h4 className="font-heading font-semibold">3. Explain the abstention</h4>
+            <p className="text-sm text-muted-foreground">Return to the results and point to the share field.</p>
+            <blockquote className="border-l-2 border-amber-500 pl-3 text-sm leading-6">“Without a supported U.S. and non-U.S. split, there’s no defensible share to calculate. I score this as a correct abstention because the ground truth also marks these fields as unavailable. If the filing did support a value and FilingTrace missed it, that would count as an extraction miss.”</blockquote>
+          </li>
         </ol>
       </section>
     </>

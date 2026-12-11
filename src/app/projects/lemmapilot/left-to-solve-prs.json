@@ -62,7 +62,15 @@
     {
       "lemmaPilot": 8,
       "title": "Bound block complexity of all-expanding ternary itineraries",
-      "leftToSolve": 251065
+      "leftToSolve": 251065,
+      "verification": {
+        "anchor": "ternary-fractional-evidence",
+        "toolchain": "Lean 4.33.1",
+        "environment": "GitHub Codespaces",
+        "result": "Expanding-block divisibility, restricted ceiling transitions, exact stopping families, and fractional-window arithmetic. Universal termination remains open.",
+        "axioms": "listed per declaration in the supporting research PR.",
+        "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/pull/251065/files"
+      }
     },
     {
       "lemmaPilot": 7,

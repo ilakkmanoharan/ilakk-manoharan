@@ -1,0 +1,263 @@
+{
+  "paired": [
+    {
+      "lemmaPilot": 13,
+      "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
+      "leftToSolve": 251061
+    },
+    {
+      "lemmaPilot": 12,
+      "title": "Classical Collatz research: finite residue exclusions for aperiodic words",
+      "leftToSolve": 251056
+    },
+    {
+      "lemmaPilot": 11,
+      "title": "Record the verified ternary seven-cycle least-period theorem",
+      "leftToSolve": 251065
+    },
+    {
+      "lemmaPilot": 10,
+      "title": "Ternary seven-cycle research: returns to the 4/3 termination class",
+      "leftToSolve": 250974
+    },
+    {
+      "lemmaPilot": 9,
+      "title": "Classical Collatz repeating parity blocks and least positive starts",
+      "leftToSolve": 251049
+    },
+    {
+      "lemmaPilot": 8,
+      "title": "Bound block complexity of all-expanding ternary itineraries",
+      "leftToSolve": 251065
+    },
+    {
+      "lemmaPilot": 7,
+      "title": "Hilbert map: excluding short-repeat strings by exact residue lifts",
+      "leftToSolve": 251063
+    },
+    {
+      "lemmaPilot": 6,
+      "title": "Document signed credit for Lean-verified mathematical building blocks",
+      "leftToSolve": 248158
+    },
+    {
+      "lemmaPilot": 5,
+      "title": "Add Lean and Rust evidence for the Ternary Seven-Cycle",
+      "leftToSolve": 251065
+    },
+    {
+      "lemmaPilot": 4,
+      "title": "Lean-checked proof-piece fits for Lonely Runner",
+      "leftToSolve": 251064
+    },
+    {
+      "lemmaPilot": 3,
+      "title": "Simulate recursive GPU splitting for 3-SAT",
+      "leftToSolve": 251062
+    },
+    {
+      "lemmaPilot": 2,
+      "title": "Lean checks for adaptive SAT splitting and renaming caches",
+      "leftToSolve": 251062
+    },
+    {
+      "lemmaPilot": 1,
+      "title": "Prove interval survival for a family where every fastest pair fails",
+      "leftToSolve": 251064
+    }
+  ],
+  "submissions": [
+    {
+      "number": 251065,
+      "title": "Ternary seven-cycle research: cycle evidence and expanding block complexity"
+    },
+    {
+      "number": 251064,
+      "title": "Lonely Runner research: interval survival and proof-piece evidence"
+    },
+    {
+      "number": 251063,
+      "title": "Hilbert cycle research: exact residue lifts and survivor exclusions"
+    },
+    {
+      "number": 251062,
+      "title": "SAT proof-complexity research: checked cache bounds and verifier adapters"
+    },
+    {
+      "number": 251061,
+      "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class"
+    },
+    {
+      "number": 251056,
+      "title": "Classical Collatz research: finite residue exclusions for aperiodic words"
+    },
+    {
+      "number": 251049,
+      "title": "Classical Collatz research: exact residue constraints for repeating parity blocks"
+    },
+    {
+      "number": 250974,
+      "title": "Ternary seven-cycle research: returns to the 4/3 termination class"
+    },
+    {
+      "number": 248456,
+      "title": "[batch] Shorter Beal quartic residue proofs"
+    },
+    {
+      "number": 248283,
+      "title": "Propose the 23-of-47 Cantor Cycle-Entry Conjecture"
+    },
+    {
+      "number": 248275,
+      "title": "Propose the 19-of-39 Cantor Cycle-Entry Conjecture"
+    },
+    {
+      "number": 248273,
+      "title": "Propose the 17-of-35 Cantor Cycle-Entry Conjecture"
+    },
+    {
+      "number": 248223,
+      "title": "Propose the Revised Sierpiński Arrowhead Cycle-Entry Conjecture"
+    },
+    {
+      "number": 248192,
+      "title": "Propose the Revised Peano Cycle-Entry Conjecture"
+    },
+    {
+      "number": 248191,
+      "title": "Propose the Quadratic Koch Cycle-Entry Conjecture"
+    },
+    {
+      "number": 248158,
+      "title": "Propose signed credit for Lean-verified mathematical building blocks"
+    },
+    {
+      "number": 248096,
+      "title": "[batch] Collatz parity-count reduction for residue 27"
+    },
+    {
+      "number": 245894,
+      "title": "Erdos590.erdos_590.variants.two"
+    },
+    {
+      "number": 244462,
+      "title": "[batch] Collatz parity deficit via smaller orbit intersections"
+    },
+    {
+      "number": 244188,
+      "title": "[batch] CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2 via smaller orbit intersections"
+    },
+    {
+      "number": 242580,
+      "title": "Problem proposal: Four-by-four Cantor product Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242578,
+      "title": "Problem proposal: Three-by-five Cantor product Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242573,
+      "title": "Problem proposal: Thirteen-of-fifteen Cantor set Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242572,
+      "title": "Problem proposal: Eleven-of-thirteen Cantor set Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242571,
+      "title": "Problem proposal: Four-by-five Cantor product Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242570,
+      "title": "Problem proposal: Three-by-four Cantor product Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242568,
+      "title": "Problem proposal: Two-by-five Cantor product Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242565,
+      "title": "[batch] Collatz parity deficit via maximal odd blocks"
+    },
+    {
+      "number": 242564,
+      "title": "Problem proposal: Minkowski sausage Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242562,
+      "title": "Problem proposal: Sierpiński hexagon Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242559,
+      "title": "Problem proposal: Sierpiński pentagon Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242558,
+      "title": "Problem proposal: Hilbert curve Cycle-Entry Conjecture"
+    },
+    {
+      "number": 242554,
+      "title": "Problem proposal: Terdragon Cycle-Entry Conjecture"
+    },
+    {
+      "number": 241985,
+      "title": "Problem proposal: Menger Sponge Six-Cycle Conjecture"
+    },
+    {
+      "number": 241984,
+      "title": "Problem proposal: Gosper Seven-Cycle Conjecture"
+    },
+    {
+      "number": 241983,
+      "title": "Problem proposal: Pentaflake Five-Cycle Conjecture"
+    },
+    {
+      "number": 241606,
+      "title": "Problem proposal: Three-of-Four Cantor Product Collatz Cycle Conjecture"
+    },
+    {
+      "number": 241604,
+      "title": "Problem proposal: Sierpinski Carpet Collatz Cycle Conjecture"
+    },
+    {
+      "number": 241603,
+      "title": "Problem proposal: Hexaflake Collatz Cycle Conjecture"
+    },
+    {
+      "number": 241601,
+      "title": "Problem proposal: Vicsek Collatz Cycle Conjecture"
+    },
+    {
+      "number": 241600,
+      "title": "Problem proposal: Cantor Dust Collatz Cycle Conjecture"
+    },
+    {
+      "number": 241599,
+      "title": "Problem proposal: Koch Curve Collatz Cycle Conjecture"
+    },
+    {
+      "number": 241598,
+      "title": "Problem proposal: Sierpinski Triangle Collatz Cycle Conjecture"
+    },
+    {
+      "number": 241198,
+      "title": "Problem proposal: Ternary Seven-Cycle Conjecture"
+    },
+    {
+      "number": 235868,
+      "title": "Physics proposal: Symmetric retrocausal quantum capacity of two qubit erasure channels"
+    },
+    {
+      "number": 231185,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1"
+    },
+    {
+      "number": 225197,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1"
+    },
+    {
+      "number": 188764,
+      "title": "[batch] oeis-a374464.R1 reduction"
+    }
+  ]
+}

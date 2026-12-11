@@ -4,6 +4,7 @@ import { base, problems, repo } from "./problems";
 import { interests } from "./interests";
 import pnpCatalogue from "./p-versus-np/verified-results.json";
 import papers from "./papers.json";
+import leftToSolvePrs from "./left-to-solve-prs.json";
 import { otherSubmissions } from "./submissions";
 import { getProgress, trackedProblem } from "./progress";
 
@@ -151,13 +152,35 @@ export default async function LemmaPilotPage() {
         <Link className="mt-3 inline-block underline underline-offset-4" href={base + "/collatz-conjecture#fractal-cycle-proposals"}>
           Eleven fractal-inspired cycle proposals and their exact cycles
         </Link>
-        <h3 className="mt-4 font-semibold">Other pull requests</h3>
-        <ul className="mt-2 list-disc space-y-1 pl-5">
-          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/235868">#235868 · Symmetric retrocausal quantum capacity of two qubit erasure channels</a></li>
-          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/231185">#231185 · Collatz finite-range parity-count proof</a></li>
-          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/225197">#225197 · Collatz parity-count reduction</a></li>
-          <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/188764">#188764 · OEIS A374464 finiteness reduction</a></li>
+        <h3 className="mt-4 font-semibold">LemmaPilot research and its Left to Solve records</h3>
+        <p className="mt-2 text-sm text-muted-foreground">
+          Related LemmaPilot PRs can share a Left to Solve research record. Open the upstream PR for its current status and any checker verdict.
+        </p>
+        <ul className="mt-2 list-disc space-y-2 pl-5">
+          {leftToSolvePrs.paired.map(({ lemmaPilot, title, leftToSolve }) => (
+            <li key={lemmaPilot}>
+              <a className="underline underline-offset-4" href={`https://github.com/ilakkmanoharan/LemmaPilot/pull/${lemmaPilot}`}>
+                LemmaPilot #{lemmaPilot} · {title}
+              </a>
+              {" · "}
+              <a className="underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${leftToSolve}`}>
+                Left to Solve #{leftToSolve}
+              </a>
+            </li>
+          ))}
         </ul>
+        <details className="mt-5">
+          <summary className="cursor-pointer font-semibold">All Left to Solve pull requests ({leftToSolvePrs.submissions.length})</summary>
+          <ul className="mt-2 list-disc space-y-1 pl-5">
+            {leftToSolvePrs.submissions.map(({ number, title }) => (
+              <li key={number}>
+                <a className="underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${number}`}>
+                  #{number} · {title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
       </section>
       <section id="papers" className="mt-12 scroll-mt-24" aria-labelledby="papers-heading">
         <h2 id="papers-heading" className="font-heading text-2xl font-semibold">Research papers</h2>

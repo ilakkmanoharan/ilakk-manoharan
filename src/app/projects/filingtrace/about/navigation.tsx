@@ -3,6 +3,7 @@ import Link from "next/link";
 const tabs = [
   { label: "Overview", href: "/projects/filingtrace/about" },
   { label: "Project Details", href: "/projects/filingtrace/about/details" },
+  { label: "Fields", href: "/projects/filingtrace/about/fields" },
 ] as const;
 
 export function AboutNavigation({ current }: { current: (typeof tabs)[number]["label"] }) {

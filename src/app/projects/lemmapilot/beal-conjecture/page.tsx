@@ -16,8 +16,8 @@ export default function Page() {
           The Beal conjecture remains open.
         </p>
         <ul className="mt-4 list-disc space-y-2 pl-6">
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces">Primitive Normalization and Branch Interfaces for the Beal Conjecture</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/beal-local-residue-certificates">Local Residue Certificates for Mixed Beal Signatures</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces">Primitive Normalization and Branch Interfaces for the Beal Conjecture</a> · <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25076495">Zenodo DOI</a></li>
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/beal-local-residue-certificates">Local Residue Certificates for Mixed Beal Signatures</a> · <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25076482">Zenodo DOI</a></li>
           <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/papers/beal-research-graph.json">Research graph and verification status</a></li>
           <li><a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/248456">Quartic proof replacements on Left to Solve</a></li>
         </ul>

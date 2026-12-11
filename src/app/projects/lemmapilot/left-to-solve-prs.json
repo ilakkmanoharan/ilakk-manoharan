@@ -3,7 +3,15 @@
     {
       "lemmaPilot": 13,
       "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
-      "leftToSolve": 251061
+      "leftToSolve": 251061,
+      "verification": {
+        "anchor": "ternary-five-step-gaps",
+        "toolchain": "Lean 4.33.1",
+        "environment": "GitHub Codespaces",
+        "result": "In every starting residue class modulo 7, arbitrarily large seeds realize arbitrarily many copies of the residue block 22220. Each completed gap between visits to multiples of 3 is five steps. The mean-gap bound for a single aperiodic orbit remains open.",
+        "axioms": "propext and Quot.sound for the repetition theorem. The exact itinerary also uses Classical.choice.",
+        "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/blob/0cf23fbb3c643a0d82860a1676dfacd5c072502d/research/ternary-phase-gaps/TernaryPhaseGaps.lean"
+      }
     },
     {
       "lemmaPilot": 12,

@@ -157,8 +157,8 @@ export default async function LemmaPilotPage() {
           Related LemmaPilot PRs can share a Left to Solve research record. Open the upstream PR for its current status and any checker verdict.
         </p>
         <ul className="mt-2 list-disc space-y-2 pl-5">
-          {leftToSolvePrs.paired.map(({ lemmaPilot, title, leftToSolve }) => (
-            <li key={lemmaPilot}>
+          {leftToSolvePrs.paired.map(({ lemmaPilot, title, leftToSolve, verification }) => (
+            <li key={lemmaPilot} id={verification?.anchor} className={verification ? "scroll-mt-24" : undefined}>
               <a className="underline underline-offset-4" href={`https://github.com/ilakkmanoharan/LemmaPilot/pull/${lemmaPilot}`}>
                 LemmaPilot #{lemmaPilot} · {title}
               </a>
@@ -166,6 +166,13 @@ export default async function LemmaPilotPage() {
               <a className="underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${leftToSolve}`}>
                 Left to Solve #{leftToSolve}
               </a>
+              {verification && (
+                <div className="mt-2 max-w-3xl space-y-1 text-sm leading-relaxed text-muted-foreground">
+                  <p><strong>Verified with {verification.toolchain} in {verification.environment}.</strong> {verification.result}</p>
+                  <p>Lean axiom dependencies are {verification.axioms}</p>
+                  <p><a className="underline underline-offset-4" href={verification.sourceUrl}>Pinned Lean source and axiom audit</a></p>
+                </div>
+              )}
             </li>
           ))}
         </ul>

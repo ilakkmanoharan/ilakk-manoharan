@@ -1,6 +1,19 @@
 {
   "paired": [
     {
+      "lemmaPilot": 14,
+      "title": "Hilbert map: affine rigidity and the obstruction to equally spaced copies",
+      "leftToSolve": 251063,
+      "verification": {
+        "anchor": "hilbert-affine-rigidity",
+        "toolchain": "Lean 4.33.1",
+        "environment": "GitHub Codespaces",
+        "result": "The checked lemmas support affine rigidity and the obstruction to equally spaced time shifts. Universal Hilbert cycle entry remains open.",
+        "axioms": "propext, Classical.choice, and Quot.sound across the 33 declaration reports. No new axiom was proposed.",
+        "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/AXIOMS.md"
+      }
+    },
+    {
       "lemmaPilot": 13,
       "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
       "leftToSolve": 251061,

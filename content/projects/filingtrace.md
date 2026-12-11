@@ -7,6 +7,7 @@ status: "Live demo"
 featured: true
 websiteUrl: "/projects/filingtrace"
 caseStudyUrl: "/filingtrace/FilingTrace-report.pdf"
+relatedLinks: '[{"label":"About","url":"/projects/filingtrace/about"}]'
 filterTags: '["Backend","Full Stack"]'
 techStack: '["Python","pypdf","Decimal","Next.js"]'
 ---

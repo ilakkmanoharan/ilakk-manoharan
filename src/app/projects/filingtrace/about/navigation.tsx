@@ -5,6 +5,7 @@ const tabs = [
   { label: "Project Details", href: "/projects/filingtrace/about/details" },
   { label: "Fields", href: "/projects/filingtrace/about/fields" },
   { label: "Live Demo", href: "/projects/filingtrace/about/live-demo" },
+  { label: "Technical Slides", href: "/projects/filingtrace/about/slides" },
 ] as const;
 
 export function AboutNavigation({ current }: { current: (typeof tabs)[number]["label"] }) {

@@ -1,0 +1,53 @@
+[
+  {
+    "filename": "airbnb.pdf",
+    "fiscalYear": 2024,
+    "company": "Airbnb",
+    "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001559720/2395a7f3-5507-497a-971b-f3e4b606c6c7.pdf",
+    "source_page": 83,
+    "sha256": "ed6a6462f90edd7fc13abed523ce57a6576f49a1b468c53145c124964cd0df41"
+  },
+  {
+    "filename": "amazon.pdf",
+    "fiscalYear": 2024,
+    "company": "Amazon",
+    "source_url": "https://s2.q4cdn.com/299287126/files/doc_financials/2025/ar/Amazon-2024-Annual-Report.pdf",
+    "sha256": "d6c8919af431fbf38d5d92f2060ba8f45d084f26495c6f17ce81232102977908"
+  },
+  {
+    "filename": "apple.pdf",
+    "fiscalYear": 2024,
+    "company": "Apple",
+    "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0000320193/c87043b9-5d89-4717-9f49-c4f9663d0061.pdf",
+    "sha256": "ec74758cd767465362c641cf2fd5d8fedd477aed2bf7f62117e67610435dcb88"
+  },
+  {
+    "filename": "costco.pdf",
+    "fiscalYear": 2024,
+    "company": "Costco",
+    "source_url": "https://s201.q4cdn.com/287523651/files/doc_financials/2024/ar/COST-2024-Annual-Report.pdf",
+    "sha256": "bdeca9c1891ffbee65796ade60212f61f7a29790b962e15076b6159c6d288612"
+  },
+  {
+    "filename": "disney.pdf",
+    "fiscalYear": 2024,
+    "company": "Disney",
+    "source_url": "https://thewaltdisneycompany.com/app/uploads/2025/01/2024-Annual-Report.pdf",
+    "sha256": "8887cce1a4b609edc9f0b6aac241a1a097fa611cdaf46a84906e5c105eea66fd"
+  },
+  {
+    "filename": "mcdonalds.pdf",
+    "fiscalYear": 2024,
+    "company": "McDonald's",
+    "source_url": "https://www.lobbyregister.bundestag.de/media/36/f4/626965/10-K-2024.pdf",
+    "sha256": "f6980270ac9c1eb66ed06a17ab2fbde80beedabf6339d739e2e2cf1c81ff7e66"
+  },
+  {
+    "filename": "uber.pdf",
+    "fiscalYear": 2024,
+    "company": "Uber",
+    "source_url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001543151/a05d1617-4787-43eb-8018-5ccf90c7ecf8.pdf",
+    "source_page": 123,
+    "sha256": "ab5f074a0afc29ad8b0ab365a83e4bc6dc5781feacc16c2062ada10ffb759920"
+  }
+]

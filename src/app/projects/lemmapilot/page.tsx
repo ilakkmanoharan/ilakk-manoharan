@@ -51,6 +51,7 @@ export default async function LemmaPilotPage() {
         </p>
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
           <a className="underline underline-offset-4" href="#left-to-solve-prs">Pull requests</a>
+          <a className="underline underline-offset-4" href="/lemmapilot/master-list.html">Research master list</a>
           <a className="underline underline-offset-4" href="#papers">Research papers</a>
           <a className="underline underline-offset-4" href="#submissions">Submissions</a>
           <Link className="underline underline-offset-4" href={base + "/collatz-conjecture#experimental-cycle-conjectures"}>Experimental cycle conjectures</Link>

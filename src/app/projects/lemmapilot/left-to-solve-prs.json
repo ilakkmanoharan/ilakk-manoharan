@@ -1,6 +1,19 @@
 {
   "paired": [
     {
+      "lemmaPilot": 15,
+      "title": "Classical Collatz: matching parity factors recover exact prefix residues",
+      "leftToSolve": 251173,
+      "verification": {
+        "anchor": "collatz-repeat-residue",
+        "toolchain": "Lean 4.33.1",
+        "environment": "GitHub Codespaces",
+        "result": "The integer-arithmetic converse recovers the exact seed residue from one matching pair. The divergent-orbit exclusion remains open.",
+        "axioms": "cancel_odd and repeat_residue both report propext, Classical.choice, and Quot.sound.",
+        "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/blob/6f08219e2f6f87685ef4464547cb95cf121976dd/research/collatz-repeat-residue/README.md"
+      }
+    },
+    {
       "lemmaPilot": 14,
       "title": "Hilbert map: affine rigidity and the obstruction to equally spaced copies",
       "leftToSolve": 251063,
@@ -88,6 +101,14 @@
     }
   ],
   "submissions": [
+    {
+      "number": 251173,
+      "title": "Classical Collatz research: matching parity factors recover exact prefix residues"
+    },
+    {
+      "number": 251078,
+      "title": "Ternary seven-cycle research: verified least period and Lean axiom audit"
+    },
     {
       "number": 251065,
       "title": "Ternary seven-cycle research: cycle evidence and expanding block complexity"

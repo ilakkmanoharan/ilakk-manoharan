@@ -5,6 +5,7 @@ import { interests } from "./interests";
 import pnpCatalogue from "./p-versus-np/verified-results.json";
 import papers from "./papers.json";
 import leftToSolvePrs from "./left-to-solve-prs.json";
+import leftToSolvePrIndex from "./left-to-solve-pr-index.json";
 import { otherSubmissions } from "./submissions";
 import { getProgress, trackedProblem } from "./progress";
 
@@ -177,18 +178,34 @@ export default async function LemmaPilotPage() {
             </li>
           ))}
         </ul>
-        <details className="mt-5">
-          <summary className="cursor-pointer font-semibold">All Left to Solve pull requests ({leftToSolvePrs.submissions.length})</summary>
-          <ul className="mt-2 list-disc space-y-1 pl-5">
-            {leftToSolvePrs.submissions.map(({ number, title }) => (
-              <li key={number}>
-                <a className="underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${number}`}>
-                  #{number} · {title}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </details>
+        <h3 id="pr-index" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">50 Left to Solve PRs by problem</h3>
+        <p className="mt-2 text-sm text-muted-foreground">
+          This index covers the 50 pull requests in the December 10, 2026 archive. It includes conjecture proposals, reductions, proofs, and supporting research.
+        </p>
+        {leftToSolvePrIndex.map(({ title, entries }, index) => (
+          <details key={title} className="mt-3 rounded-xl border p-4" open={index === 0 ? true : undefined}>
+            <summary className="cursor-pointer font-semibold">{title}</summary>
+            <p className="mt-2 text-sm text-muted-foreground">
+              {entries.map(({ number }, entryIndex) => (
+                <span key={number}>
+                  {entryIndex > 0 && ", "}
+                  <a className="underline underline-offset-4" href={`#left-to-solve-pr-${number}`}>#{number}</a>
+                </span>
+              ))}
+            </p>
+            <ul className="mt-3 divide-y divide-border">
+              {entries.map(({ number, title, description, reference }) => (
+                <li key={number} id={`left-to-solve-pr-${number}`} className="scroll-mt-24 py-3">
+                  <a className="font-medium underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${number}`}>
+                    #{number} · {title}
+                  </a>
+                  <p className="mt-1 text-sm text-muted-foreground">{description}</p>
+                  <a className="mt-1 inline-block text-sm underline underline-offset-4" href={reference.href}>{reference.label}</a>
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
       </section>
       <section id="papers" className="mt-12 scroll-mt-24" aria-labelledby="papers-heading">
         <h2 id="papers-heading" className="font-heading text-2xl font-semibold">Research papers</h2>

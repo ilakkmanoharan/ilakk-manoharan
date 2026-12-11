@@ -1,5 +1,27 @@
 [
   {
+    "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
+    "summary": "A matching pair of parity factors recovers the exact Collatz prefix residue. The preprint gives the proof, the scope of the Lean verification, and the remaining divergent-orbit question.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/collatz-repeat-parity/collatz-repeat-parity.pdf"
+      },
+      {
+        "label": "LemmaPilot research PR",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15"
+      },
+      {
+        "label": "Left to Solve research PR",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      }
+    ]
+  },
+  {
     "title": "The Backward Collatz Fractal and the Problem of Descent",
     "summary": "We study the geometry of the backward Collatz tree and give a growing-precision sieve for strict descent.",
     "links": [

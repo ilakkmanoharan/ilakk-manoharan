@@ -53,7 +53,7 @@ export default async function LemmaPilotPage() {
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
           <a className="underline underline-offset-4" href="#left-to-solve-prs">Pull requests</a>
           <a className="underline underline-offset-4" href="/lemmapilot/master-list.html">Research master list</a>
-          <a className="underline underline-offset-4" href="#papers">Research papers</a>
+          <Link className="underline underline-offset-4" href={base + "/papers"}>Papers</Link>
           <a className="underline underline-offset-4" href="#submissions">Submissions</a>
           <Link className="underline underline-offset-4" href={base + "/collatz-conjecture#experimental-cycle-conjectures"}>Experimental cycle conjectures</Link>
         </nav>
@@ -214,6 +214,7 @@ export default async function LemmaPilotPage() {
       </section>
       <section id="papers" className="mt-12 scroll-mt-24" aria-labelledby="papers-heading">
         <h2 id="papers-heading" className="font-heading text-2xl font-semibold">Research papers</h2>
+        <Link className="mt-2 inline-block underline underline-offset-4" href={base + "/papers"}>Browse papers by venue</Link>
         <div id="submissions" className="mt-4 scroll-mt-24 rounded-xl border p-5">
           <h3 className="font-heading text-xl font-semibold">Confirmed submissions</h3>
           <Link className="mt-2 inline-block underline underline-offset-4" href={base + "/collatz-conjecture#collatz-publications"}>

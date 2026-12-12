@@ -36,6 +36,14 @@
       {
         "label": "Left to Solve research PR",
         "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026q"
+      },
+      {
+        "label": "CollatzRepeatResidue.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/collatz-repeat-parity/CollatzRepeatResidue.lean"
       }
     ]
   },
@@ -50,6 +58,18 @@
       {
         "label": "Paper (PDF)",
         "href": "https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026j"
+      },
+      {
+        "label": "BackwardCollatz.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/BackwardCollatz.lean"
+      },
+      {
+        "label": "ResidueDescent.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/ResidueDescent.lean"
       }
     ]
   },
@@ -68,6 +88,14 @@
       {
         "label": "Manuscript (Word)",
         "href": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.docx"
+      },
+      {
+        "label": "SatResolutionCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatResolutionCache.lean"
+      },
+      {
+        "label": "SatRenamingCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatRenamingCache.lean"
       }
     ]
   },
@@ -86,6 +114,14 @@
       {
         "label": "Zenodo archive and DOI",
         "href": "https://doi.org/10.5281/zenodo.25014267"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026g"
+      },
+      {
+        "label": "TernarySevenCycle.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
       }
     ]
   },
@@ -112,6 +148,10 @@
       {
         "label": "Collatz research page",
         "href": "/projects/lemmapilot/collatz-conjecture#eight-cycle-survey"
+      },
+      {
+        "label": "TernarySevenCycle.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
       }
     ]
   },
@@ -182,6 +222,10 @@
       {
         "label": "Collatz research page",
         "href": "/projects/lemmapilot/collatz-conjecture#seven-fractal-inspired-maps"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026f"
       }
     ]
   },
@@ -196,6 +240,10 @@
       {
         "label": "Paper PDF",
         "href": "https://sci-layer.vercel.app/papers/collatz-fractal-energy-first-descent/collatz-fractal-energy-first-descent.pdf"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026h"
       }
     ]
   },
@@ -210,6 +258,14 @@
       {
         "label": "Read the full paper (PDF)",
         "href": "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026i"
+      },
+      {
+        "label": "CollatzFourBlocksCertificates.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
       }
     ]
   },
@@ -224,6 +280,14 @@
       {
         "label": "Paper (PDF)",
         "href": "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026e"
+      },
+      {
+        "label": "CollatzFourBlocksCertificates.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
       }
     ]
   },
@@ -242,6 +306,14 @@
       {
         "label": "Manuscript (Word)",
         "href": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.docx"
+      },
+      {
+        "label": "SatNeuralCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatNeuralCache.lean"
+      },
+      {
+        "label": "SatEncodedCost.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatEncodedCost.lean"
       }
     ]
   },
@@ -260,6 +332,14 @@
       {
         "label": "Fixture verifier (Python)",
         "href": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/girth_fixture.py"
+      },
+      {
+        "label": "SatTseitinGirth.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinGirth.lean"
+      },
+      {
+        "label": "SatTseitinCache.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-resolution-replay/SatTseitinCache.lean"
       }
     ]
   },
@@ -274,6 +354,10 @@
       {
         "label": "Paper (PDF)",
         "href": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/lemmapilot-p-versus-np-research.pdf"
+      },
+      {
+        "label": "VerifierAdapter.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/d09782453c66f9e413bd9b25e011cc710e6c1ad7/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
       }
     ]
   },
@@ -306,6 +390,14 @@
       {
         "label": "Zenodo preprint DOI",
         "href": "https://doi.org/10.5281/zenodo.25015176"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.lemmapilot-composable-proof-pieces"
+      },
+      {
+        "label": "Lean case study",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/tree/main/activity/lonely-runner"
       }
     ]
   },
@@ -320,6 +412,10 @@
       {
         "label": "Paper (PDF)",
         "href": "https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf"
+      },
+      {
+        "label": "GpuHarness.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean"
       }
     ]
   },
@@ -356,6 +452,14 @@
       {
         "label": "Paper (PDF)",
         "href": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf"
+      },
+      {
+        "label": "GpuHarness.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/GpuHarness.lean"
+      },
+      {
+        "label": "CacheWork.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/8a99883ad1baa5fee1dd0e2fd0b37ee9bd3b84d2/research/pnp-gpu-harness/CacheWork.lean"
       }
     ]
   },
@@ -406,6 +510,182 @@
       {
         "label": "Paper PDF",
         "href": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026k"
+      }
+    ]
+  },
+  {
+    "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+    "summary": "A catalogue of 29 fractal-inspired cycle-entry conjectures for residue-affine integer maps.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026d"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures"
+      }
+    ]
+  },
+  {
+    "title": "A Research Note on Geometric Descent for Collatz",
+    "summary": "A geometric rank criterion for descent and the open problem of constructing such a rank.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026l"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note"
+      }
+    ]
+  },
+  {
+    "title": "The 17-of-35 Cantor Cycle-Entry Conjecture",
+    "summary": "Cycle entry for the residue-affine map inspired by the 17-of-35 Cantor construction.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026m"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/17-of-35-cantor-cycle-entry"
+      },
+      {
+        "label": "Left to Solve conjecture",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/248273"
+      }
+    ]
+  },
+  {
+    "title": "The 19-of-39 Cantor Cycle-Entry Conjecture",
+    "summary": "Cycle entry for the residue-affine map inspired by the 19-of-39 Cantor construction.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026n"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/19-of-39-cantor-cycle-entry"
+      },
+      {
+        "label": "Left to Solve conjecture",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/248275"
+      }
+    ]
+  },
+  {
+    "title": "The 23-of-47 Cantor Cycle-Entry Conjecture",
+    "summary": "Cycle entry for the residue-affine map inspired by the 23-of-47 Cantor construction.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026o"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/23-of-47-cantor-cycle-entry"
+      },
+      {
+        "label": "Left to Solve conjecture",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/248283"
+      }
+    ]
+  },
+  {
+    "title": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+    "summary": "Repeated shortcut parity factors determine a prefix residue through an exact congruence.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026p"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues"
+      },
+      {
+        "label": "CollatzRepeatResidue.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/3ca41193304911ab9736dc51a93f1025122fdbff/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"
+      }
+    ]
+  },
+  {
+    "title": "The Quadratic Koch Cycle-Entry Conjecture",
+    "summary": "A cycle-entry conjecture for a residue-affine map inspired by the quadratic Koch curve.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026r"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/quadratic-koch-cycle-entry"
+      },
+      {
+        "label": "Left to Solve conjecture",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/248191"
+      }
+    ]
+  },
+  {
+    "title": "The Revised Peano Cycle-Entry Conjecture",
+    "summary": "A cycle-entry conjecture for the revised Peano-inspired integer map.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026s"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/revised-peano-cycle-entry"
+      },
+      {
+        "label": "Left to Solve conjecture",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/248192"
+      }
+    ]
+  },
+  {
+    "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+    "summary": "Lean checks that the ternary orbit starting at 4 first returns after seven steps.",
+    "links": [
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026t"
+      },
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+      },
+      {
+        "label": "TernarySevenCycle.lean",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/b317a9eb7fb5526cb924aac680caa21d61295cce/activity/collatz-ternary-seven-cycle/TernarySevenCycle.lean"
+      }
+    ]
+  },
+  {
+    "title": "Collatz Tail Density and Convergence",
+    "summary": "A Lean-checked equivalence between convergence and a fixed slack below the odd-step density threshold.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/collatz-tail-density-equivalence"
+      },
+      {
+        "label": "CollatzTailDensity.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensity.lean"
+      },
+      {
+        "label": "CollatzTailDensityCutoff.lean",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensityCutoff.lean"
       }
     ]
   }

@@ -1,5 +1,39 @@
 [
   {
+    "title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
+    "summary": "A formal four-hypothesis reduction of strong BSD over the rationals, conditional conductor-32 Sha[3] work, and a pinned Lean reproducibility archive.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/formal-reductions-strong-bsd-lean/formal-reductions-strong-bsd-lean.pdf"
+      },
+      {
+        "label": "Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/formal-reductions-strong-bsd-lean/formal-reductions-strong-bsd-lean-lean.zip"
+      },
+      {
+        "label": "Pinned Lean source and axiom report",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/formal-reductions-strong-bsd-lean/Formal"
+      },
+      {
+        "label": "Left to Solve fixed-curve research PR #273896",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/273896"
+      },
+      {
+        "label": "Left to Solve exact-target reduction PR #274551",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+      },
+      {
+        "label": "Formal Conjectures dependency fix PR #10342",
+        "href": "https://github.com/google-deepmind/formal-conjectures/pull/10342"
+      }
+    ]
+  },
+  {
     "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
     "summary": "Defines 59 residue-affine maps, checks their designated cycles in Lean, and reports bounded orbit audits. All 59 universal cycle-entry conjectures remain open.",
     "links": [

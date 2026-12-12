@@ -14,6 +14,8 @@ export const metadata: Metadata = {
   description: "Ilakkuvaselvi Manoharan’s proofs, partial results, and problem reviews, with worked examples and video explanations.",
 };
 
+const leftToSolvePrCount = leftToSolvePrIndex.reduce((count, { entries }) => count + entries.length, 0);
+
 const sections = [
   { title: "Proofs and partial results", phase: "research" },
   { title: "Statement and proof reviews", phase: "review" },
@@ -159,7 +161,7 @@ export default async function LemmaPilotPage() {
           Related LemmaPilot PRs can share a Left to Solve research record. Open the upstream PR for its current status and any checker verdict.
         </p>
         <ul className="mt-2 list-disc space-y-2 pl-5">
-          <li id="left-to-solve-pr-274551" className="scroll-mt-24">
+          <li id="left-to-solve-featured-pr-274551" className="scroll-mt-24">
             <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/274551">
               Left to Solve #274551 · Four-hypothesis Lean reduction for strong BSD over ℚ
             </a>
@@ -168,7 +170,7 @@ export default async function LemmaPilotPage() {
               Formal Conjectures #10342 · Statement dependency fix
             </a>
           </li>
-          <li id="left-to-solve-pr-273896" className="scroll-mt-24">
+          <li id="left-to-solve-featured-pr-273896" className="scroll-mt-24">
             <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/273896">
               Left to Solve #273896 · Strong BSD research for the conductor-32 curve
             </a>
@@ -198,9 +200,9 @@ export default async function LemmaPilotPage() {
             Left to Solve #257417 · Missing PRs on the contributor profile
           </a>
         </p>
-        <h3 id="pr-index" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">50 Left to Solve PRs by problem</h3>
+        <h3 id="pr-index" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">{leftToSolvePrCount} Left to Solve PRs by problem</h3>
         <p className="mt-2 text-sm text-muted-foreground">
-          This index covers the 50 pull requests in the December 10, 2026 archive. It includes conjecture proposals, reductions, proofs, and supporting research.
+          The archive covers conjecture proposals, reductions, proofs, supporting research, and project records. Each entry links to the original PR and the associated papers where available.
         </p>
         {leftToSolvePrIndex.map(({ title, entries }, index) => (
           <details key={title} className="mt-3 rounded-xl border p-4" open={index === 0 ? true : undefined}>
@@ -214,13 +216,25 @@ export default async function LemmaPilotPage() {
               ))}
             </p>
             <ul className="mt-3 divide-y divide-border">
-              {entries.map(({ number, title, description, reference }) => (
+              {entries.map(({ number, title, description, reference, relatedPapers }) => (
                 <li key={number} id={`left-to-solve-pr-${number}`} className="scroll-mt-24 py-3">
                   <a className="font-medium underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${number}`}>
                     #{number} · {title}
                   </a>
                   <p className="mt-1 text-sm text-muted-foreground">{description}</p>
-                  <a className="mt-1 inline-block text-sm underline underline-offset-4" href={reference.href}>{reference.label}</a>
+                  {reference.href && !relatedPapers.some(({ href }) => href === reference.href) && (
+                    <a className="mt-1 inline-block text-sm underline underline-offset-4" href={reference.href}>{reference.label}</a>
+                  )}
+                  {relatedPapers.length > 0 && (
+                    <ul className="mt-1 space-y-1 text-sm">
+                      {relatedPapers.map(({ href, title, relationship }) => (
+                        <li key={href}>
+                          <a className="underline underline-offset-4" href={href}>{title}</a>
+                          {relationship === "related" && <span className="text-muted-foreground"> · Related research</span>}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </li>
               ))}
             </ul>

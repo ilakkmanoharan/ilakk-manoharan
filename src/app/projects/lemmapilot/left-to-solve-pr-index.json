@@ -9,7 +9,34 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle",
+            "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
+            "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 241598,
@@ -18,7 +45,29 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+            "title": "Seven Fractal-Inspired Collatz Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241599,
@@ -27,7 +76,29 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+            "title": "Seven Fractal-Inspired Collatz Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241600,
@@ -36,7 +107,29 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+            "title": "Seven Fractal-Inspired Collatz Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241601,
@@ -45,7 +138,29 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+            "title": "Seven Fractal-Inspired Collatz Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241603,
@@ -54,7 +169,29 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+            "title": "Seven Fractal-Inspired Collatz Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241604,
@@ -63,7 +200,29 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+            "title": "Seven Fractal-Inspired Collatz Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241606,
@@ -72,7 +231,29 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps",
+            "title": "Seven Fractal-Inspired Collatz Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures",
+            "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241983,
@@ -81,7 +262,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps",
+            "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241984,
@@ -90,7 +288,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps",
+            "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 241985,
@@ -99,7 +314,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps",
+            "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242554,
@@ -108,7 +340,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242558,
@@ -117,7 +366,29 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity",
+            "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 242559,
@@ -126,7 +397,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242562,
@@ -135,7 +423,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242564,
@@ -144,7 +449,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242568,
@@ -153,7 +475,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242570,
@@ -162,7 +501,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242571,
@@ -171,7 +527,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242572,
@@ -180,7 +553,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242573,
@@ -189,7 +579,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242578,
@@ -198,7 +605,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 242580,
@@ -207,7 +631,24 @@
         "reference": {
           "label": "Preprint and reproducibility archive",
           "href": "https://doi.org/10.5281/zenodo.25028717"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twelve-fractal-inspired-collatz-type-maps",
+            "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 248191,
@@ -216,7 +657,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/quadratic-koch-cycle-entry"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/quadratic-koch-cycle-entry",
+            "title": "The Quadratic Koch Cycle-Entry Conjecture",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 248192,
@@ -225,7 +683,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/revised-peano-cycle-entry"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/revised-peano-cycle-entry",
+            "title": "The Revised Peano Cycle-Entry Conjecture",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 248223,
@@ -234,7 +709,19 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 248273,
@@ -243,7 +730,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/17-of-35-cantor-cycle-entry"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/17-of-35-cantor-cycle-entry",
+            "title": "The 17-of-35 Cantor Cycle-Entry Conjecture",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 248275,
@@ -252,7 +756,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/19-of-39-cantor-cycle-entry"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/19-of-39-cantor-cycle-entry",
+            "title": "The 19-of-39 Cantor Cycle-Entry Conjecture",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 248283,
@@ -261,7 +782,24 @@
         "reference": {
           "label": "Preprint",
           "href": "https://sci-layer.vercel.app/articles/23-of-47-cantor-cycle-entry"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/23-of-47-cantor-cycle-entry",
+            "title": "The 23-of-47 Cantor Cycle-Entry Conjecture",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures",
+            "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -275,7 +813,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent",
+            "title": "Collatz Geometry, Parity, and Descent",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 231185,
@@ -284,7 +829,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent",
+            "title": "Collatz Geometry, Parity, and Descent",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 242565,
@@ -293,7 +845,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent",
+            "title": "Collatz Geometry, Parity, and Descent",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 244188,
@@ -302,7 +861,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent",
+            "title": "Collatz Geometry, Parity, and Descent",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 244462,
@@ -311,7 +877,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent",
+            "title": "Collatz Geometry, Parity, and Descent",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 248096,
@@ -320,7 +893,19 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent",
+            "title": "Collatz Geometry, Parity, and Descent",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-tail-density-equivalence",
+            "title": "An Odd-Density Criterion for Collatz Convergence",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 251049,
@@ -329,7 +914,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity",
+            "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 251056,
@@ -338,7 +930,19 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity",
+            "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues",
+            "title": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 251173,
@@ -347,7 +951,24 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues",
+            "title": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity",
+            "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-tail-density-equivalence",
+            "title": "An Odd-Density Criterion for Collatz Convergence",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -361,7 +982,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle",
+            "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 251061,
@@ -370,7 +998,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle",
+            "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 251065,
@@ -379,7 +1014,19 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle",
+            "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
+            "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+            "relationship": "related"
+          }
+        ]
       },
       {
         "number": 251078,
@@ -388,7 +1035,19 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle",
+            "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
+            "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -402,7 +1061,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity",
+            "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -416,7 +1082,8 @@
         "reference": {
           "label": "OEIS problem reference",
           "href": "https://oeis.org/A374464"
-        }
+        },
+        "relatedPapers": []
       }
     ]
   },
@@ -430,7 +1097,8 @@
         "reference": {
           "label": "Specker’s paper",
           "href": "https://doi.org/10.1007/BF02564361"
-        }
+        },
+        "relatedPapers": []
       }
     ]
   },
@@ -444,7 +1112,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates",
+            "title": "Local Residue Certificates for Mixed Beal Signatures",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -458,7 +1133,19 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research",
+            "title": "LemmaPilot and the P versus NP Problem",
+            "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/recursive-gpu-splitting-3sat",
+            "title": "Recursive GPU splitting for 3-SAT",
+            "relationship": "related"
+          }
+        ]
       }
     ]
   },
@@ -472,7 +1159,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces",
+            "title": "LemmaPilot: Evolving Interfaces for Composable Proof Pieces",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -486,7 +1180,14 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/retrocausal-erasure-capacity"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/retrocausal-erasure-capacity",
+            "title": "A Positivity Threshold for Retrocausal Quantum Communication with Erasure Noise",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -500,7 +1201,554 @@
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
-        }
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/left-to-solve-research-credit",
+            "title": "How Left to Solve Could Credit the Research Behind a Proof",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces",
+            "title": "LemmaPilot: Evolving Interfaces for Composable Proof Pieces",
+            "relationship": "related"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Additional fractal-inspired conjecture proposals",
+    "entries": [
+      {
+        "number": 273327,
+        "title": "Hilbert Octant Cycle-Entry Conjecture",
+        "description": "Rule 30 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273332,
+        "title": "Vicsek Corners and Center Cycle-Entry Conjecture",
+        "description": "Rule 31 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273334,
+        "title": "Ternary Cantor Endpoints Cycle-Entry Conjecture",
+        "description": "Rule 32 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273338,
+        "title": "Binary Sierpiński Triangle Cycle-Entry Conjecture",
+        "description": "Rule 33 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273343,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 2",
+        "description": "Rule 34 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273347,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 3",
+        "description": "Rule 35 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273350,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 4",
+        "description": "Rule 36 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273360,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 5",
+        "description": "Rule 37 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273358,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 6",
+        "description": "Rule 38 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273359,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 7",
+        "description": "Rule 39 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273368,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 8",
+        "description": "Rule 40 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273367,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 9",
+        "description": "Rule 41 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273369,
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 10",
+        "description": "Rule 42 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273373,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 2",
+        "description": "Rule 43 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273376,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 3",
+        "description": "Rule 44 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273375,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 4",
+        "description": "Rule 45 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273380,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 5",
+        "description": "Rule 46 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273383,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 6",
+        "description": "Rule 47 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273382,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 7",
+        "description": "Rule 48 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273390,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 8",
+        "description": "Rule 49 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273387,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 9",
+        "description": "Rule 50 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273389,
+        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 10",
+        "description": "Rule 51 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273394,
+        "title": "Bedford–McMullen Carpet Cycle-Entry Conjecture",
+        "description": "Rule 52 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273396,
+        "title": "Pascal Cells Modulo 3 Cycle-Entry Conjecture",
+        "description": "Rule 53 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273395,
+        "title": "Fibonacci-Word Curve Cycle-Entry Conjecture",
+        "description": "Rule 54 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273398,
+        "title": "Paperfolding Dragon Cycle-Entry Conjecture",
+        "description": "Rule 55 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273399,
+        "title": "Vicsek Cross Adjacency Cycle-Entry Conjecture",
+        "description": "Rule 56 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273400,
+        "title": "Rauzy Substitution Cycle-Entry Conjecture",
+        "description": "Rule 57 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273403,
+        "title": "Sierpiński Tetrahedron Omitted Corners Cycle-Entry Conjecture",
+        "description": "Rule 58 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 273404,
+        "title": "Koch Turns at Two Scales Cycle-Entry Conjecture",
+        "description": "Rule 59 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "reference": {
+          "label": "",
+          "href": ""
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
+            "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+            "relationship": "paper"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Birch and Swinnerton-Dyer conjecture",
+    "entries": [
+      {
+        "number": 274551,
+        "title": "Strong BSD over ℚ: a four-hypothesis reduction",
+        "description": "Reduces the registered strong BSD statement to four explicit hypotheses. The draft tracks a dependency in the registered target.",
+        "reference": {
+          "label": "Registered strong BSD target",
+          "href": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 273896,
+        "title": "3-torsion in Sha for the conductor-32 curve",
+        "description": "Checks that the 3-division polynomial has no rational zero. The proof that the curve’s Sha[3] vanishes remains open in this work.",
+        "reference": {
+          "label": "Registered strong BSD target",
+          "href": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 273950,
+        "title": "Supporting draft on Sha[3] for the conductor-32 curve",
+        "description": "Records a proposed Lean formalization of Sha[3] vanishing for the curve y² = x³ − x.",
+        "reference": {
+          "label": "Registered strong BSD target",
+          "href": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD"
+        },
+        "relatedPapers": []
+      }
+    ]
+  },
+  {
+    "title": "Left to Solve project records",
+    "entries": [
+      {
+        "number": 257417,
+        "title": "Missing PRs in the Left to Solve contributor profile",
+        "description": "Reports 50 PRs for inclusion in the contributor profile and lists the original links by problem.",
+        "reference": {
+          "label": "Contributor profile",
+          "href": "https://lefttosolve.com/a/ilakkmanoharan#submissions"
+        },
+        "relatedPapers": []
       }
     ]
   }

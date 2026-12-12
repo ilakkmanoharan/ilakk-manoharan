@@ -772,5 +772,23 @@
         "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-local-residue-certificates"
       }
     ]
+  },
+  {
+    "title": "How Left to Solve Could Credit the Research Behind a Proof",
+    "summary": "A proposal for every Left to Solve profile to show progress by problem and credit research notes alongside Lean-checked proofs. Linked examples for P versus NP and the Collatz conjecture illustrate how to show documented reuse, proof credit, and the hypotheses that remain open.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/left-to-solve-research-credit"
+      },
+      {
+        "label": "Article (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/left-to-solve-research-credit/left-to-solve-research-credit.pdf"
+      },
+      {
+        "label": "LemmaPilot progress maps",
+        "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps"
+      }
+    ]
   }
 ]

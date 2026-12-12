@@ -33,9 +33,13 @@ const papersWithPullRequests = papers.map((paper) => {
   const article = paper.links.find(({ href }) => href.startsWith("https://sci-layer.vercel.app/articles/"));
   const slug = article?.href.split("/").at(-1) ?? "";
   const related = secondaryPaperMatches[slug] ?? [];
-  const prs = pullRequests.filter(({ number, reference }) =>
-    urls.has(reference.href) || urls.has(prBase + number) || related.includes(number),
-  );
+  const prs = pullRequests.flatMap((request) => {
+    const match = request.relatedPapers.find(({ href }) => urls.has(href));
+    if (match || urls.has(request.reference.href) || urls.has(prBase + request.number) || related.includes(request.number)) {
+      return [{ ...request, relationship: match?.relationship }];
+    }
+    return [];
+  });
 
   return { ...paper, prs };
 });
@@ -77,9 +81,10 @@ export default function PapersPage() {
                     <details className="mt-4 border-t pt-3 text-sm">
                       <summary className="cursor-pointer font-medium">Left to Solve PRs ({paper.prs.length})</summary>
                       <ul className="mt-2 space-y-2">
-                        {paper.prs.map(({ number, title }) => (
+                        {paper.prs.map(({ number, title, relationship }) => (
                           <li key={number}>
                             <a className="underline underline-offset-4" href={prBase + number}>#{number} · {title}</a>
+                            {relationship === "related" && <span className="text-muted-foreground"> · Related research</span>}
                           </li>
                         ))}
                       </ul>

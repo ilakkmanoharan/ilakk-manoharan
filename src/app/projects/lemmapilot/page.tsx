@@ -159,6 +159,15 @@ export default async function LemmaPilotPage() {
           Related LemmaPilot PRs can share a Left to Solve research record. Open the upstream PR for its current status and any checker verdict.
         </p>
         <ul className="mt-2 list-disc space-y-2 pl-5">
+          <li id="left-to-solve-pr-274551" className="scroll-mt-24">
+            <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/274551">
+              Left to Solve #274551 · Four-hypothesis Lean reduction for strong BSD over ℚ
+            </a>
+            {" · "}
+            <a className="underline underline-offset-4" href="https://github.com/google-deepmind/formal-conjectures/pull/10342">
+              Formal Conjectures #10342 · Statement dependency fix
+            </a>
+          </li>
           <li id="left-to-solve-pr-273896" className="scroll-mt-24">
             <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/273896">
               Left to Solve #273896 · Strong BSD research for the conductor-32 curve

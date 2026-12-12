@@ -30,6 +30,10 @@
       {
         "label": "Formal Conjectures dependency fix PR #10342",
         "href": "https://github.com/google-deepmind/formal-conjectures/pull/10342"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25135110"
       }
     ]
   },

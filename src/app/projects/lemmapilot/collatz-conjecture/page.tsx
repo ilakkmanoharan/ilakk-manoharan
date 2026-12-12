@@ -1,3 +1,4 @@
+import { expandedCatalogueProposals } from "./expanded-catalogue-proposals";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { collatzSubmissions } from "../submissions";
@@ -54,10 +55,29 @@ export default function CollatzConjecturePage() {
         </header>
         <section id="collatz-book" aria-labelledby="collatz-book-heading" className="rounded-xl border border-border bg-muted/35 p-5 md:p-6">
           <h2 id="collatz-book-heading" className="font-heading text-2xl font-semibold">Collatz and the Shape of a Loop</h2>
-          <p className="mt-2">The research book by Ilakkuvaselvi Manoharan brings together classical Collatz, all 29 fractal-inspired cycle conjectures, and the LemmaPilot proofs and axiom audits.</p>
+          <p className="mt-2">The expanded edition by Ilakkuvaselvi Manoharan brings together classical Collatz, 59 fractal-inspired cycle conjectures, and the LemmaPilot proofs and axiom audits.</p>
           <p className="mt-3">
             <a className="font-medium underline underline-offset-4" href="/books/collatz-and-the-shape-of-a-loop.html">Read the complete book</a>
           </p>
+        </section>
+        <section id="fifty-nine-fractal-cycle-entry-conjectures" aria-labelledby="fifty-nine-fractal-cycle-entry-conjectures-heading" className="scroll-mt-24">
+          <h2 id="fifty-nine-fractal-cycle-entry-conjectures-heading" className="font-heading text-3xl font-semibold">59 fractal-inspired cycle conjectures</h2>
+          <p className="mt-3">The expanded catalogue keeps the original 29 rules and adds 30 follow-up maps. Each designated cycle was verified, and exact arithmetic checked every positive start through 1,000,000 per rule. All universal cycle-entry claims remain open.</p>
+          <nav aria-label="Expanded catalogue and evidence" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+            <a className="underline underline-offset-4" href="/books/collatz-and-the-shape-of-a-loop.html#07-atlas-of-29-conjectures">Read the exact rules and audits</a>
+          </nav>
+          {expandedCatalogueProposals.length > 0 && (
+            <>
+              <h3 className="mt-4 text-xl font-semibold">Follow-up Left to Solve proposals</h3>
+              <ul className="mt-3 list-disc space-y-1 pl-5">
+                {expandedCatalogueProposals.map((proposal) => (
+                  <li key={proposal.rule}>
+                    <a className="underline underline-offset-4" href={proposal.url}>{proposal.rule}. {proposal.name}</a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </section>
         <section id="collatz-publications" aria-labelledby="collatz-publications-heading">
           <h2 id="collatz-publications-heading" className="font-heading text-3xl font-semibold">Collatz papers and submission record</h2>

@@ -159,6 +159,12 @@ export default async function LemmaPilotPage() {
           Related LemmaPilot PRs can share a Left to Solve research record. Open the upstream PR for its current status and any checker verdict.
         </p>
         <ul className="mt-2 list-disc space-y-2 pl-5">
+          <li id="left-to-solve-pr-273896" className="scroll-mt-24">
+            <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/273896">
+              Left to Solve #273896 · Strong BSD research for the conductor-32 curve
+            </a>
+            {" · Supporting research draft"}
+          </li>
           {leftToSolvePrs.paired.map(({ lemmaPilot, title, leftToSolve, verification }) => (
             <li key={lemmaPilot} id={verification?.anchor} className={verification ? "scroll-mt-24" : undefined}>
               <a className="underline underline-offset-4" href={`https://github.com/ilakkmanoharan/LemmaPilot/pull/${lemmaPilot}`}>

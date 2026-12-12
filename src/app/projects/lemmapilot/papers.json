@@ -1,5 +1,31 @@
 [
   {
+    "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+    "summary": "Defines 59 residue-affine maps, checks their designated cycles in Lean, and reports bounded orbit audits. All 59 universal cycle-entry conjectures remain open.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/fifty-nine-fractal-cycle-entry-conjectures.pdf"
+      },
+      {
+        "label": "CCC bibliography",
+        "href": "https://ccchallenge.org/#Manoharan2026u"
+      },
+      {
+        "label": "Lean formalization and axiom report",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/ce7bda42ac3a58215bc873d59582a1e3433f8ed6/content/articles/fifty-nine-fractal-cycle-entry-conjectures/Formal"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25134345"
+      }
+    ]
+  },
+  {
     "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
     "summary": "A Hilbert Collatz-type preprint on fixed-seven affine rigidity, arithmetic-progression obstructions, and survivor bounds supported by Lean checks. Universal cycle entry remains open.",
     "links": [
@@ -292,6 +318,14 @@
       {
         "label": "CollatzFourBlocksCertificates.lean",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25134404"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.collatz-parity-lean-verified-block-minimum"
       }
     ]
   },

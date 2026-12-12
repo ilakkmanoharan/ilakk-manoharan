@@ -14,6 +14,10 @@
       {
         "label": "Left to Solve supporting evidence",
         "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+      },
+      {
+        "label": "Lean arithmetic and survivor bounds",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/a5698817c0ed3d922cf1aea29ed95752dc7d4fac/activity/collatz-hilbert/hilbert-density-arithmetic.lean"
       }
     ]
   },
@@ -372,6 +376,10 @@
       {
         "label": "Paper (PDF)",
         "href": "https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf"
+      },
+      {
+        "label": "Lean verifier adapter",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/research/pnp-cook-levin-bridge/VerifierAdapter.lean"
       }
     ]
   },
@@ -438,6 +446,10 @@
       {
         "label": "Dekking, arXiv:2001.08915 (prior work)",
         "href": "https://arxiv.org/abs/2001.08915"
+      },
+      {
+        "label": "Lean proof candidate",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/oeis-a026225/replacement/oeis-a026225.lean"
       }
     ]
   },

@@ -1759,6 +1759,16 @@
     "title": "Left to Solve project records",
     "entries": [
       {
+        "number": 275604,
+        "title": "Document how to triage zero-job Actions startup failures",
+        "description": "Ilakkuvaselvi Manoharan’s documentation PR explains how to look for a checker verdict after a zero-job Actions run and what evidence to include in an infrastructure report.",
+        "reference": {
+          "label": "Strong BSD Actions run",
+          "href": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49013490499"
+        },
+        "relatedPapers": []
+      },
+      {
         "number": 257417,
         "title": "Missing PRs in the Left to Solve contributor profile",
         "description": "Reports 50 PRs for inclusion in the contributor profile and lists the original links by problem.",

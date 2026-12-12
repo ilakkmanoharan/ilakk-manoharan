@@ -22,6 +22,10 @@
       {
         "label": "Zenodo",
         "href": "https://doi.org/10.5281/zenodo.25134345"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.fifty-nine-fractal-cycle-entry-conjectures"
       }
     ]
   },
@@ -296,6 +300,14 @@
       {
         "label": "CollatzFourBlocksCertificates.lean",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/main/activity/collatz-four-blocks/CollatzFourBlocksCertificates.lean"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25134557"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.collatz-parity-descent-geometry"
       }
     ]
   },

@@ -1713,7 +1713,13 @@
           "label": "Registered strong BSD target",
           "href": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean",
+            "title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 273896,
@@ -1723,7 +1729,13 @@
           "label": "Registered strong BSD target",
           "href": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean",
+            "title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 273950,
@@ -1733,7 +1745,13 @@
           "label": "Registered strong BSD target",
           "href": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean",
+            "title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
+            "relationship": "related"
+          }
+        ]
       }
     ]
   },

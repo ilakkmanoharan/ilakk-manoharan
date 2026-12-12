@@ -626,6 +626,10 @@
       {
         "label": "CollatzRepeatResidue.lean",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/3ca41193304911ab9736dc51a93f1025122fdbff/activity/collatz-repeat-residue/CollatzRepeatResidue.lean"
+      },
+      {
+        "label": "Lean aperiodic residue exclusion",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/blob/af7347ee6014ac3b0d70a689b5e2b590995e0b93/activity/collatz-aperiodic-residue/CollatzAperiodicResidue.lean"
       }
     ]
   },
@@ -698,6 +702,28 @@
       {
         "label": "CollatzTailDensityCutoff.lean",
         "href": "https://github.com/ilakkmanoharan/SciLayer/blob/4f5ebb26a080268e36b6db9452ce1a11902c4c11/content/articles/collatz-tail-density-equivalence/CollatzTailDensityCutoff.lean"
+      }
+    ]
+  },
+  {
+    "title": "Local Residue Certificates for Mixed Beal Signatures",
+    "summary": "Lean certificates for local residue filters and explicit surviving primitive residue classes.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+      },
+      {
+        "label": "Zenodo",
+        "href": "https://doi.org/10.5281/zenodo.25076482"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.mixed-beal-residue-certificates"
+      },
+      {
+        "label": "Lean evidence and manuscript",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-local-residue-certificates"
       }
     ]
   }

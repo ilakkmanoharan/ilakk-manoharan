@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import papers from "../papers.json";
+import prGroups from "../left-to-solve-pr-index.json";
 
 export const metadata: Metadata = {
   title: "Research Papers | LemmaPilot",
@@ -14,6 +15,34 @@ const venues = [
   { name: "alphaXiv", key: "alphaxiv", match: (href: string) => href.includes("alphaxiv.org/abs/") },
 ];
 
+const prBase = "https://github.com/lefttosolve2/open-math-agents/pull/";
+const pullRequests = prGroups.flatMap(({ entries }) => entries);
+const secondaryPaperMatches: Record<string, readonly number[]> = {
+  "twenty-nine-fractal-cycle-conjectures": prGroups.find(({ title }) => title === "29 fractal-inspired conjecture proposals")?.entries.map(({ number }) => number) ?? [],
+  "collatz-research-survey-and-eight-cycle-conjectures": [241198, 241598, 241599, 241600, 241601, 241603, 241604, 241606],
+  "ternary-seven-cycle-least-period": [241198, 251065],
+  "hilbert-affine-rigidity": [242558],
+  "collatz-tail-density-equivalence": [248096, 251173],
+  "lemmapilot-pnp-claim-register": [251062],
+  "residual-compression-p-versus-np": [251062],
+  "high-girth-tseitin-cache": [251062],
+};
+
+const papersWithPullRequests = papers.map((paper) => {
+  const urls = new Set(paper.links.map(({ href }) => href));
+  const article = paper.links.find(({ href }) => href.startsWith("https://sci-layer.vercel.app/articles/"));
+  const slug = article?.href.split("/").at(-1) ?? "";
+  const related = secondaryPaperMatches[slug] ?? [];
+  const prs = pullRequests.filter(({ number, reference }) =>
+    urls.has(reference.href) || urls.has(prBase + number) || related.includes(number),
+  );
+
+  return { ...paper, prs };
+});
+
+const linkedNumbers = new Set(papersWithPullRequests.flatMap(({ prs }) => prs.map(({ number }) => number)));
+const unassigned = pullRequests.filter(({ number }) => !linkedNumbers.has(number));
+
 export default function PapersPage() {
   return (
     <main className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
@@ -24,10 +53,11 @@ export default function PapersPage() {
         <a className="underline underline-offset-4" href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a>
       </p>
       <nav aria-label="Publication venues" className="mt-5 flex flex-wrap gap-4 text-sm">
+        {unassigned.length > 0 && <a className="underline underline-offset-4" href="#standalone-prs">Standalone PRs</a>}
         {venues.map(({ name, key }) => <a key={key} className="underline underline-offset-4" href={`#${key}`}>{name}</a>)}
       </nav>
       {venues.map(({ name, key, url, match }) => {
-        const entries = papers.filter((paper) => paper.links.some(({ href }) => match(href)));
+        const entries = papersWithPullRequests.filter((paper) => paper.links.some(({ href }) => match(href)));
 
         return (
           <section key={key} id={key} className="mt-10 scroll-mt-24" aria-labelledby={`${key}-heading`}>
@@ -39,16 +69,41 @@ export default function PapersPage() {
                   <h3 className="font-semibold">{paper.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{paper.summary}</p>
                   <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-                    {paper.links.map(({ label, href }) => (
+                    {paper.links.filter(({ href }) => !paper.prs.some(({ number }) => href === prBase + number)).map(({ label, href }) => (
                       <a key={href} className="break-all underline underline-offset-4" href={href}>{label}</a>
                     ))}
                   </div>
+                  {paper.prs.length > 0 && (
+                    <details className="mt-4 border-t pt-3 text-sm">
+                      <summary className="cursor-pointer font-medium">Left to Solve PRs ({paper.prs.length})</summary>
+                      <ul className="mt-2 space-y-2">
+                        {paper.prs.map(({ number, title }) => (
+                          <li key={number}>
+                            <a className="underline underline-offset-4" href={prBase + number}>#{number} · {title}</a>
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
                 </li>
               ))}
             </ul>
           </section>
         );
       })}
+      {unassigned.length > 0 && (
+        <section id="standalone-prs" className="mt-10 scroll-mt-24" aria-labelledby="standalone-prs-heading">
+          <h2 id="standalone-prs-heading" className="font-heading text-2xl font-semibold">Standalone Left to Solve PRs</h2>
+          <ul className="mt-4 grid gap-4 md:grid-cols-2">
+            {unassigned.map(({ number, title, description }) => (
+              <li key={number} className="rounded-xl border p-5">
+                <a className="font-semibold underline underline-offset-4" href={prBase + number}>#{number} · {title}</a>
+                <p className="mt-2 text-sm text-muted-foreground">{description}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </main>
   );
 }

@@ -52,6 +52,13 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <section id="collatz-book" aria-labelledby="collatz-book-heading" className="rounded-xl border border-border bg-muted/35 p-5 md:p-6">
+          <h2 id="collatz-book-heading" className="font-heading text-2xl font-semibold">Collatz and the Shape of a Loop</h2>
+          <p className="mt-2">The research book by Ilakkuvaselvi Manoharan brings together classical Collatz, all 29 fractal-inspired cycle conjectures, and the LemmaPilot proofs and axiom audits.</p>
+          <p className="mt-3">
+            <a className="font-medium underline underline-offset-4" href="/books/collatz-and-the-shape-of-a-loop.html">Read the complete book</a>
+          </p>
+        </section>
         <section id="collatz-publications" aria-labelledby="collatz-publications-heading">
           <h2 id="collatz-publications-heading" className="font-heading text-3xl font-semibold">Collatz papers and submission record</h2>
           <ul className="mt-3 list-disc space-y-1 pl-5">

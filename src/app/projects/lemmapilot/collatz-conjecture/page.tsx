@@ -65,6 +65,9 @@ export default function CollatzConjecturePage() {
           <p className="mt-3">The expanded catalogue keeps the original 29 rules and adds 30 follow-up maps. Each designated cycle was verified, and exact arithmetic checked every positive start through 1,000,000 per rule. All universal cycle-entry claims remain open.</p>
           <nav aria-label="Expanded catalogue and evidence" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
             <a className="underline underline-offset-4" href="/books/collatz-and-the-shape-of-a-loop.html#07-atlas-of-29-conjectures">Read the exact rules and audits</a>
+            <a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures">Read the SciLayer preprint</a>
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/fifty-nine-fractal-cycle-entry-conjectures">Lean source, axiom report, and audit</a>
+            <a className="underline underline-offset-4" href="https://ccchallenge.org/#Manoharan2026u">CCC listing</a>
           </nav>
           {expandedCatalogueProposals.length > 0 && (
             <>
@@ -82,6 +85,7 @@ export default function CollatzConjecturePage() {
         <section id="collatz-publications" aria-labelledby="collatz-publications-heading">
           <h2 id="collatz-publications-heading" className="font-heading text-3xl font-semibold">Collatz papers and submission record</h2>
           <ul className="mt-3 list-disc space-y-1 pl-5">
+            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures">Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures</a></li>
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures">29 Fractal Inspired Collatz Cycle Conjectures</a></li>
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent">The Backward Collatz Fractal and the Problem of Descent</a></li>
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle">Collatz Curvature and the Ternary Seven-Cycle Conjecture</a></li>

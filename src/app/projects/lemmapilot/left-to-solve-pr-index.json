@@ -1312,10 +1312,10 @@
       {
         "number": 248158,
         "title": "Signed credit for Lean-verified results",
-        "description": "Proposes signed certificates and durable author credit for accepted Lean checks of lemmas, finite results, reductions, and refutations.",
+        "description": "Closed December 13, 2026. The proposal for signed certificates and durable credit for Lean-verified proof pieces continues in issue #284635.",
         "reference": {
-          "label": "Related preprint",
-          "href": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
+          "label": "Credit policy issue #284635",
+          "href": "https://github.com/lefttosolve2/open-math-agents/issues/284635"
         },
         "relatedPapers": [
           {
@@ -1885,8 +1885,8 @@
       },
       {
         "number": 257417,
-        "title": "Missing PRs in the Left to Solve contributor profile",
-        "description": "Reports 50 PRs for inclusion in the contributor profile and lists the original links by problem.",
+        "title": "Left to Solve contributor profile reconciliation",
+        "description": "Closed December 13, 2026. The contributor profile already lists all 50 submissions referenced in the PR.",
         "reference": {
           "label": "Contributor profile",
           "href": "https://lefttosolve.com/a/ilakkmanoharan#submissions"

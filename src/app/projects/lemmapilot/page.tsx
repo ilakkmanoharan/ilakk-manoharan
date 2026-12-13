@@ -183,8 +183,11 @@ export default async function LemmaPilotPage() {
               </a>
               {" · "}
               <a className="underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${leftToSolve}`}>
-                Left to Solve #{leftToSolve}
+                Left to Solve #{leftToSolve}{leftToSolve === 248158 ? " (closed)" : ""}
               </a>
+              {leftToSolve === 248158 && (
+                <>{" · "}<a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/issues/284635">Credit policy issue #284635</a></>
+              )}
               {verification && (
                 <div className="mt-2 max-w-3xl space-y-1 text-sm leading-relaxed text-muted-foreground">
                   <p><strong>Verified with {verification.toolchain} in {verification.environment}.</strong> {verification.result}</p>
@@ -197,7 +200,7 @@ export default async function LemmaPilotPage() {
         </ul>
         <p className="mt-4 text-sm text-muted-foreground">
           <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/257417">
-            Left to Solve #257417 · Missing PRs on the contributor profile
+            Left to Solve #257417 · Contributor profile reconciliation (closed)
           </a>
         </p>
         <h3 id="pr-index" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">{leftToSolvePrCount} Left to Solve PRs by problem</h3>

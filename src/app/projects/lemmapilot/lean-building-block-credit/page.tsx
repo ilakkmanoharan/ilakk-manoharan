@@ -18,7 +18,8 @@ export default function LeanBuildingBlockCreditPage() {
         <h1 className="font-heading text-4xl font-semibold tracking-tight md:text-5xl">{title}</h1>
         <nav aria-label="Write-up and proposal sources" className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm underline underline-offset-4">
           <a href="https://github.com/ilakkmanoharan/LemmaPilot/pull/6">LemmaPilot write-up PR</a>
-          <a href="https://github.com/lefttosolve2/open-math-agents/pull/248158">Left to Solve proposal PR</a>
+          <a href="https://github.com/lefttosolve2/open-math-agents/pull/248158">Left to Solve proposal PR (closed)</a>
+          <a href="https://github.com/lefttosolve2/open-math-agents/issues/284635">Credit policy issue #284635</a>
         </nav>
         <div className="mt-6 space-y-5 leading-relaxed [&_a]:underline [&_a]:underline-offset-4 [&_h2]:pt-5 [&_li]:my-2 [&_table]:w-full [&_td]:min-w-44 [&_td]:border [&_td]:p-3 [&_td]:align-top [&_th]:border [&_th]:bg-muted [&_th]:p-3 [&_th]:text-left [&_ul]:list-disc [&_ul]:pl-5">
           <p><strong>Ilakkuvaselvi Manoharan</strong><br />

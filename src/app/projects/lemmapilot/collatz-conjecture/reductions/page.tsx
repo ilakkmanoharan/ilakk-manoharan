@@ -70,6 +70,7 @@ const data = archive as {
 
 const project = "/projects/lemmapilot/collatz-conjecture";
 const assets = "/lemmapilot/collatz-research-dossier";
+const consolidatedPublicationLinks: Reference[] = [{"label": "SciLayer preprint", "url": "https://sci-layer.vercel.app/articles/collatz-research-record"}, {"label": "Zenodo version DOI", "url": "https://doi.org/10.5281/zenodo.25143332"}];
 const allPrs = data.pullRequests.length;
 const leftToSolvePrs = data.pullRequests.filter((entry) => entry.venue === "Left to Solve").length;
 
@@ -218,6 +219,7 @@ export default function CollatzReductionsPage() {
           <a href={`${assets}/paper.html`} className="rounded-lg bg-emerald-800 px-4 py-2.5 font-semibold text-white shadow-sm transition-colors hover:bg-emerald-900 dark:bg-emerald-300 dark:text-emerald-950 dark:hover:bg-emerald-200">Read the consolidated paper</a>
           <a className={textLink} href={`${assets}/collatz-research-dossier.pdf`}>PDF</a>
           <a className={textLink} href={`${assets}/collatz-research-sources.zip`}>Source archive</a>
+          {consolidatedPublicationLinks.map(({ label, url }) => <a className={textLink} key={url} href={url}>{label}</a>)}
           <a className={textLink} href="https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture">Left to Solve statement</a>
         </nav>
       </header>
@@ -285,6 +287,11 @@ export default function CollatzReductionsPage() {
           </Section>
           <Section id="papers" title="Paper and publication record">
             <ul className="divide-y divide-border rounded-2xl border border-border">
+              <li id="consolidated-paper-publications" className="space-y-2 px-5 py-4">
+                <h3 className="font-heading text-lg font-semibold">The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics</h3>
+                <p className="text-sm leading-6 text-muted-foreground">The 156-page preprint consolidates the Collatz reductions, checked Lean declarations, 59-map atlas, and publication record. Universal Collatz convergence remains open.</p>
+                <References links={consolidatedPublicationLinks} />
+              </li>
               {data.papers.map((paper) => (
                 <li key={paper.id} className="space-y-2 px-5 py-4">
                   <h3 className="font-heading text-lg font-semibold">{paper.title}</h3>

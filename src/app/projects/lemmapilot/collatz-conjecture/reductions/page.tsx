@@ -70,7 +70,7 @@ const data = archive as {
 
 const project = "/projects/lemmapilot/collatz-conjecture";
 const assets = "/lemmapilot/collatz-research-dossier";
-const consolidatedPublicationLinks: Reference[] = [{"label": "SciLayer preprint", "url": "https://sci-layer.vercel.app/articles/collatz-research-record"}, {"label": "Zenodo version DOI", "url": "https://doi.org/10.5281/zenodo.25143332"}];
+const consolidatedPublicationLinks: Reference[] = [{"label": "SciLayer preprint", "url": "https://sci-layer.vercel.app/articles/collatz-research-record"}, {"label": "Zenodo version DOI", "url": "https://doi.org/10.5281/zenodo.25143332"}, {"label": "Collatz Conjecture Challenge", "url": "https://ccchallenge.org/#Manoharan2026v"}];
 const allPrs = data.pullRequests.length;
 const leftToSolvePrs = data.pullRequests.filter((entry) => entry.venue === "Left to Solve").length;
 

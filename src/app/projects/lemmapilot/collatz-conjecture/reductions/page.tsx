@@ -228,6 +228,7 @@ export default function CollatzReductionsPage() {
         <aside className="min-w-0 lg:sticky lg:top-24 lg:self-start">
           <nav aria-label="Proof record contents" className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-3 lg:grid-cols-1">
             <a className={textLink} href="#exact-target">Exact target</a>
+            <a className={textLink} href="#analytic-collatz-reductions">Analytic reductions</a>
             <a className={textLink} href="#registered">Registered reductions</a>
             <a className={textLink} href="#lemmapilot">LemmaPilot reductions</a>
             <a className={textLink} href="#atlas">59-map atlas</a>
@@ -250,6 +251,26 @@ export default function CollatzReductionsPage() {
               The pointwise witness remains open.
             </p>
             <References links={[{"label": "Left to Solve #288015", "url": "https://github.com/lefttosolve2/open-math-agents/pull/288015"}, {"label": "LemmaPilot #25", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25"}, {"label": "Pinned source and axiom reports", "url": "https://github.com/lefttosolve2/open-math-agents/tree/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds"}, {"label": "SciLayer preprint", "url": "https://sci-layer.vercel.app/articles/collatz-parity-witness-counts"}, {"label": "Zenodo archive", "url": "https://doi.org/10.5281/zenodo.25166722"}]} />
+          </Section>
+          <Section id="analytic-collatz-reductions" title="Analytic Collatz reductions">
+            <p className="max-w-3xl leading-relaxed text-muted-foreground">
+              December 13, 2026 · Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA. Lean 4.33.1 checked the supporting results in GitHub Codespaces. The universal Collatz conjecture remains open.
+            </p>
+            <div className="space-y-2">
+              <h3 className="font-heading text-lg font-semibold">Seed-dependent harmonic bound</h3>
+              <p className="max-w-3xl leading-relaxed text-muted-foreground">The paper bounds the logarithmic correction by a shifted reciprocal sum. The formal reduction connects a sound finite descent certificate to the absence of injective positive orbits and then to cycle entry under cycle exclusion.</p>
+              <References links={[{"label": "Left to Solve #289164", "url": "https://github.com/lefttosolve2/open-math-agents/pull/289164"}, {"label": "LemmaPilot #27", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27"}, {"label": "Pinned Lean source and axiom report", "url": "https://github.com/ilakkmanoharan/open-math-agents/tree/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent"}]} />
+            </div>
+            <div className="space-y-2">
+              <h3 className="font-heading text-lg font-semibold">Odd-count descent and a finite stopping deadline</h3>
+              <p className="max-w-3xl leading-relaxed text-muted-foreground">A seed at least 500 descends if at most 756k of its first 1200k shortcut steps have odd inputs. With the dyadic size bound, the same count gives an ordinary stopping deadline of 2400k + 258.</p>
+              <References links={[{"label": "Left to Solve #289230", "url": "https://github.com/lefttosolve2/open-math-agents/pull/289230"}, {"label": "LemmaPilot #28", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28"}, {"label": "Pinned Lean source and axiom report", "url": "https://github.com/ilakkmanoharan/open-math-agents/tree/7c0a1aeb430f197a16e53803c454eecb03b96148/research/collatz-odd-window"}]} />
+            </div>
+            <div className="space-y-2">
+              <h3 className="font-heading text-lg font-semibold">Survivor exhaustion and Dirichlet energy</h3>
+              <p className="max-w-3xl leading-relaxed text-muted-foreground">Finite survivor exhaustion characterizes Collatz convergence. The paper derives the finite log-frequency mean and the equivalent small-energy criterion at exponent 2σ for σ > 1/2.</p>
+              <References links={[{"label": "Left to Solve #289150", "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150"}, {"label": "LemmaPilot #26", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26"}, {"label": "Pinned Lean source and axiom report", "url": "https://github.com/ilakkmanoharan/open-math-agents/tree/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy"}]} />
+            </div>
           </Section>
           <Section id="registered" title="Registered reductions">
             <p className="text-sm leading-6 text-muted-foreground">Each reduction gives an alternative route to the same conjecture. All hypotheses within the chosen reduction must hold.</p>

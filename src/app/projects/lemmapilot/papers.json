@@ -1,5 +1,73 @@
 [
   {
+    "title": "Arithmetic Progression Rigidity for Four Expanding Collatz Blocks",
+    "summary": "Proves gap divisibility for equally spaced survivors of four aligned Collatz blocks and counts the modular progressions at every depth. The existence of an individual infinite survivor remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-four-block-progression-rigidity/collatz-four-block-progression-rigidity.pdf"
+      },
+      {
+        "label": "Source and Lean evidence",
+        "href": "https://sci-layer.vercel.app/papers/collatz-four-block-progression-rigidity/collatz-four-block-progression-rigidity-source.zip"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25139713"
+      },
+      {
+        "label": "Left to Solve PR #277424",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/277424"
+      },
+      {
+        "label": "LemmaPilot PR #18",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/18"
+      }
+    ]
+  },
+  {
+    "title": "Finite Wave Damping and Parity Certificates for Collatz",
+    "summary": "Bounds the additive correction in a finite Collatz segment and verifies residue-27 parity certificates in Lean 4.33.1. Universal convergence remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-finite-wave-damping"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping.pdf"
+      },
+      {
+        "label": "Source and Lean evidence",
+        "href": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping-source.zip"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25139702"
+      },
+      {
+        "label": "Left to Solve PR #277414",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/277414"
+      },
+      {
+        "label": "Left to Solve PR #277443",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/277443"
+      },
+      {
+        "label": "LemmaPilot PR #17",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17"
+      },
+      {
+        "label": "LemmaPilot PR #19",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19"
+      }
+    ]
+  },
+  {
     "title": "Formal Reductions for Strong Birch–Swinnerton–Dyer over the Rationals",
     "summary": "A formal four-hypothesis reduction of strong BSD over the rationals, conditional conductor-32 Sha[3] work, and a pinned Lean reproducibility archive.",
     "links": [

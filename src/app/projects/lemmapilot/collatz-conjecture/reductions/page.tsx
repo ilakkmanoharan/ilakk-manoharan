@@ -249,7 +249,7 @@ export default function CollatzReductionsPage() {
               December 13, 2026 · Ilakkuvaselvi Manoharan. For residue 27 modulo 4096, Lean 4.33.1 checks an exponential bound on the cofactor classes still without a witness by ordinary time 19 + 54k. The accompanying note proves the exact exponential rate at shortcut boundaries.
               The pointwise witness remains open.
             </p>
-            <References links={[{"label": "Left to Solve #288015", "url": "https://github.com/lefttosolve2/open-math-agents/pull/288015"}, {"label": "LemmaPilot #25", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25"}, {"label": "Pinned source and axiom reports", "url": "https://github.com/lefttosolve2/open-math-agents/tree/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds"}]} />
+            <References links={[{"label": "Left to Solve #288015", "url": "https://github.com/lefttosolve2/open-math-agents/pull/288015"}, {"label": "LemmaPilot #25", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25"}, {"label": "Pinned source and axiom reports", "url": "https://github.com/lefttosolve2/open-math-agents/tree/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds"}, {"label": "SciLayer preprint", "url": "https://sci-layer.vercel.app/articles/collatz-parity-witness-counts"}, {"label": "Zenodo archive", "url": "https://doi.org/10.5281/zenodo.25166722"}]} />
           </Section>
           <Section id="registered" title="Registered reductions">
             <p className="text-sm leading-6 text-muted-foreground">Each reduction gives an alternative route to the same conjecture. All hypotheses within the chosen reduction must hold.</p>

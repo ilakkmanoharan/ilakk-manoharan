@@ -268,7 +268,7 @@ export default function CollatzReductionsPage() {
             </div>
             <div className="space-y-2">
               <h3 className="font-heading text-lg font-semibold">Survivor exhaustion and Dirichlet energy</h3>
-              <p className="max-w-3xl leading-relaxed text-muted-foreground">Finite survivor exhaustion characterizes Collatz convergence. The paper derives the finite log-frequency mean and the equivalent small-energy criterion at exponent 2σ for σ > 1/2.</p>
+              <p className="max-w-3xl leading-relaxed text-muted-foreground">Finite survivor exhaustion characterizes Collatz convergence. The paper derives the finite log-frequency mean and the equivalent small-energy criterion at exponent 2σ for σ &gt; 1/2.</p>
               <References links={[{"label": "Left to Solve #289150", "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150"}, {"label": "LemmaPilot #26", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26"}, {"label": "Pinned Lean source and axiom report", "url": "https://github.com/ilakkmanoharan/open-math-agents/tree/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy"}]} />
             </div>
           </Section>

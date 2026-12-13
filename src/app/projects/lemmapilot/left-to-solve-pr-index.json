@@ -804,6 +804,61 @@
     ]
   },
   {
+    "title": "Collatz reductions and hypotheses from the energy discussion",
+    "entries": [
+      {
+        "number": 278119,
+        "title": "Collatz research: Cofinal amplification bounds and the boundedness hypothesis",
+        "description": "A seed’s odd-only orbit is eventually periodic exactly when its multiplicative amplification is bounded along arbitrarily late indices. The paper argument applies Garcia and Tal’s orbit-sparsity estimate. The universal amplification condition is equivalent to the registered boundedness question and remains open.",
+        "reference": {
+          "label": "LemmaPilot companion PR",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/24"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 278116,
+        "title": "Verify maximal Collatz halving blocks and state the mixed-block descent hypothesis",
+        "description": "Writing n+1 as 2^r times an odd u determines the initial single-halving run. With s the 2-adic valuation of 3^r u−1, the complete block reaches (3^r u−1)/2^s after 2r+s ordinary steps. The claim that some such endpoint falls below every odd seed above 1 remains open.",
+        "reference": {
+          "label": "LemmaPilot companion PR",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/23"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 278106,
+        "title": "Collatz research: fixed-horizon obstruction for bounded log corrections",
+        "description": "For every fixed positive horizon and bounded additive correction to logarithmic size, a shortcut Collatz seed has no strict potential decrease within that horizon. A natural-valued rank with a strict eventual drop, allowing seed-dependent times, remains an open construction. Such a rank also certifies entry to a designated cycle for each of the 59 residue-affine maps.",
+        "reference": {
+          "label": "LemmaPilot companion PR",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/22"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 278104,
+        "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+        "description": "For a stopped map with positive summable weights on every seed, mass outside the absorbing target can be made arbitrarily small exactly when every seed reaches the target. Any nonhitting seed retains its positive contribution. The vanishing-mass condition for the classical Collatz map remains open.",
+        "reference": {
+          "label": "LemmaPilot companion PR",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/20"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 278103,
+        "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
+        "description": "For an odd-only trajectory, the cumulative halving exponents and affine offsets give an exact integer endpoint identity. Each contracting prefix imposes an explicit upper bound on surviving starts. The 3001/1000 budget forces a smaller state for a seed at least 1000. The input-wide budget and exclusion of a positive seed surviving every prefix remain open.",
+        "reference": {
+          "label": "LemmaPilot companion PR",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/21"
+        },
+        "relatedPapers": []
+      }
+    ]
+  },
+  {
     "title": "Classical Collatz conjecture",
     "entries": [
       {

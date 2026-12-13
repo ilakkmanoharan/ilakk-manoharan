@@ -807,6 +807,16 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 277443,
+        "title": "Fixed-window parity witnesses for Collatz residue 27",
+        "description": "Lean classifies the five cofactor classes with positive parity credit by shortcut 16 and proves short residual witnesses for the classes 9 and 11 modulo 16.",
+        "reference": {
+          "label": "LemmaPilot companion PR #19",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19"
+        },
+        "relatedPapers": []
+      },
+      {
         "number": 277424,
         "title": "Arithmetic progression rigidity for four expanding Collatz blocks",
         "description": "Lean checks gap divisibility for three starts surviving the four aligned expanding blocks. The research note counts the surviving modular progressions at each depth.",

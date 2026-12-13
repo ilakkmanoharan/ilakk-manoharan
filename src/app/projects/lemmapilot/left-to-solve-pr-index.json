@@ -807,6 +807,26 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 277424,
+        "title": "Arithmetic progression rigidity for four expanding Collatz blocks",
+        "description": "Lean checks gap divisibility for three starts surviving the four aligned expanding blocks. The research note counts the surviving modular progressions at each depth.",
+        "reference": {
+          "label": "LemmaPilot companion PR #18",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/18"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 277414,
+        "title": "Finite correction bound for Collatz waves",
+        "description": "Lean checks a finite bound on the additive correction along distinct odd inputs coprime to 3. The bound yields an explicit sufficient condition for first descent.",
+        "reference": {
+          "label": "LemmaPilot companion PR #17",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17"
+        },
+        "relatedPapers": []
+      },
+      {
         "number": 225197,
         "title": "Finite and unbounded parity-count cases",
         "description": "Splits a parity-count target into a 240-step finite check below 32,768 and an unbounded tail after the forced odd–even prefix.",

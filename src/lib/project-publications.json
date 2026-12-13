@@ -1,0 +1,413 @@
+{
+  "papers": {
+    "17-of-35-cantor-cycle-entry": {
+      "title": "The 17-of-35 Cantor Cycle-Entry Conjecture",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/17-of-35-cantor-cycle-entry/17-of-35-cantor-cycle-entry.pdf"
+    },
+    "19-of-39-cantor-cycle-entry": {
+      "title": "The 19-of-39 Cantor Cycle-Entry Conjecture",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/19-of-39-cantor-cycle-entry/19-of-39-cantor-cycle-entry.pdf"
+    },
+    "23-of-47-cantor-cycle-entry": {
+      "title": "The 23-of-47 Cantor Cycle-Entry Conjecture",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/23-of-47-cantor-cycle-entry/23-of-47-cantor-cycle-entry.pdf"
+    },
+    "adaptive-scientific-discovery-benchmark-asdb": {
+      "title": "Adaptive Scientific Discovery Benchmark (ASDB): A Two-Track Framework for Evaluating Interactive Agents",
+      "publishedAt": "2026-06-19",
+      "pdf": null
+    },
+    "agent-context-as-a-data-layer": {
+      "title": "Agent Context as a Data Layer: Beyond Chat History and RAG",
+      "publishedAt": "2026-06-23",
+      "pdf": null,
+      "source": "https://github.com/ilakkmanoharan/ilakk-manoharan/tree/main/content/projects/publications/hire-my-agents/agent-context-as-a-data-layer"
+    },
+    "arc-agi-3-kaggle-gateway-deployment-spec": {
+      "title": "ARC-AGI-3 Kaggle Gateway Deployment Specification",
+      "publishedAt": "2026-05-28",
+      "pdf": null
+    },
+    "architectures-adaptive-scientific-reasoning-under-uncertainty": {
+      "title": "Architectures for Adaptive Scientific Reasoning Under Uncertainty",
+      "publishedAt": "2026-05-15",
+      "pdf": null
+    },
+    "asra-arc-agi-3-evaluation-report-v0": {
+      "title": "ASRA Evaluation Report — ARC-AGI-3 & Phase Benchmarks (v0)",
+      "publishedAt": "2026-05-28",
+      "pdf": null
+    },
+    "asra-for-decision-biology": {
+      "title": "ASRA for Decision Biology",
+      "publishedAt": "2026-05-10",
+      "pdf": null
+    },
+    "asra-integrated-architecture": {
+      "title": "ASRA Integrated Architecture — Nine-Layer Stack Reference",
+      "publishedAt": "2026-05-28",
+      "pdf": null
+    },
+    "asra-lora-adaptive-scientific-reasoning-lora-fine-tuning": {
+      "title": "ASRA-LoRA: Adaptive Scientific Reasoning through LoRA Fine-Tuning",
+      "publishedAt": "2026-06-24",
+      "pdf": null
+    },
+    "asra-phase-2-original-arc-evaluation-results": {
+      "title": "ASRA Phase 2 — Original ARC Full-Dataset Evaluation Results",
+      "publishedAt": "2026-05-28",
+      "pdf": null
+    },
+    "asra-phase-3-exploration-memory-navigation-spec": {
+      "title": "ASRA Phase 3 — Exploration, Memory, and Navigation (Technical Specification)",
+      "publishedAt": "2026-07-01",
+      "pdf": null
+    },
+    "asra-repeated-run-eval-arc-agi-3": {
+      "title": "Repeated-Run Learning Evaluation for ARC-AGI-3 — Protocol and ASRA Mapping",
+      "publishedAt": "2026-05-28",
+      "pdf": null
+    },
+    "asra-vs-buchanan-mathematical-theory-of-memory": {
+      "title": "ASRA vs Buchanan–Ma: A Mathematical Theory of Memory",
+      "publishedAt": "2026-06-08",
+      "pdf": null
+    },
+    "backward-collatz-fractal-descent": {
+      "title": "The Backward Collatz Fractal and the Problem of Descent",
+      "publishedAt": "2026-12-07",
+      "pdf": "https://sci-layer.vercel.app/papers/backward-collatz-fractal-descent/backward-collatz.pdf"
+    },
+    "causal-action-semantics-asra-phase-4": {
+      "title": "Causal Action Semantics: ASRA Phase 4 — From Observed Effects to Intervention Reasoning",
+      "publishedAt": "2026-07-15",
+      "pdf": null
+    },
+    "certified-clause-learning-neural-sat": {
+      "title": "Certified Clause Learning and Neural Ranking in SAT Search",
+      "publishedAt": "2026-12-05",
+      "pdf": "https://sci-layer.vercel.app/papers/certified-clause-learning-neural-sat/certified-clause-learning-neural-sat.pdf"
+    },
+    "collatz-curvature-and-ternary-seven-cycle": {
+      "title": "Collatz Curvature and the Ternary Seven-Cycle Conjecture",
+      "publishedAt": "2026-12-09",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-curvature-and-ternary-seven-cycle/collatz-curvature-and-ternary-seven-cycle.pdf"
+    },
+    "collatz-finite-wave-damping": {
+      "title": "Finite Wave Damping and Parity Certificates for Collatz",
+      "publishedAt": "2026-12-12",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-finite-wave-damping/collatz-finite-wave-damping.pdf"
+    },
+    "collatz-four-block-progression-rigidity": {
+      "title": "Arithmetic Progression Rigidity for Four Expanding Collatz Blocks",
+      "publishedAt": "2026-12-12",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-four-block-progression-rigidity/collatz-four-block-progression-rigidity.pdf"
+    },
+    "collatz-fractal-energy-first-descent": {
+      "title": "The Collatz Parity Fractal and the First-Descent Barrier",
+      "publishedAt": "2026-12-08",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-fractal-energy-first-descent/collatz-fractal-energy-first-descent.pdf"
+    },
+    "collatz-geometric-descent-research-note": {
+      "title": "A Research Note on Geometric Descent for Collatz",
+      "publishedAt": "2026-12-07",
+      "pdf": null
+    },
+    "collatz-geometry-parity-and-descent": {
+      "title": "Collatz Geometry, Parity, and Descent",
+      "publishedAt": "2026-12-08",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-geometry-parity-and-descent/collatz-geometry-parity-and-descent.pdf"
+    },
+    "collatz-parity-factor-residues": {
+      "title": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-parity-factor-residues/collatz-parity-factor-residues.pdf"
+    },
+    "collatz-parity-fractals-lean-15-block-minimum": {
+      "title": "From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum",
+      "publishedAt": "2026-12-07",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf"
+    },
+    "collatz-repeat-parity": {
+      "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-repeat-parity/collatz-repeat-parity.pdf"
+    },
+    "collatz-research-survey-and-eight-cycle-conjectures": {
+      "title": "Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures",
+      "publishedAt": "2026-12-09",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-research-survey-and-eight-cycle-conjectures/collatz-research-survey-and-eight-cycle-conjectures.pdf"
+    },
+    "collatz-tail-density-equivalence": {
+      "title": "An Odd-Density Criterion for Collatz Convergence",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/collatz-tail-density-equivalence/collatz-tail-density-equivalence.pdf"
+    },
+    "concepts-used-in-asra-nfm-implementation": {
+      "title": "Concepts Used in the ASRA-NFM Implementation",
+      "publishedAt": "2026-09-19",
+      "pdf": null
+    },
+    "decision-biology-bridge-asra-phase-8": {
+      "title": "Decision Biology Bridge: ASRA Phase 8 — From Grid Worlds to Perturbation–Response Reasoning",
+      "publishedAt": "2026-10-15",
+      "pdf": null
+    },
+    "directed-exploration-episodic-memory-asra-phase-3": {
+      "title": "Directed Exploration and Episodic Memory: ASRA Phase 3 — From Structure to Navigation",
+      "publishedAt": "2026-07-01",
+      "pdf": null
+    },
+    "distributed-spatial-intelligence-for-tomo": {
+      "title": "Distributed Spatial Intelligence for TOMO: A local-first architecture for parallel decisions and decoupled memory management",
+      "publishedAt": "2026-12-02",
+      "pdf": "/tomo/tomo-distributed-spatial-intelligence.pdf",
+      "source": "https://github.com/ilakkmanoharan/ilakk-manoharan/tree/main/content/projects/publications/tomo/distributed-spatial-intelligence-for-tomo"
+    },
+    "exact-neural-sat-work-bounds": {
+      "title": "An Exact Neural Guided SAT Solver and Its Work Bounds",
+      "publishedAt": "2026-12-05",
+      "pdf": "https://sci-layer.vercel.app/papers/exact-neural-sat-work-bounds/exact-neural-sat-work-bounds.pdf"
+    },
+    "fifty-nine-fractal-cycle-entry-conjectures": {
+      "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+      "publishedAt": "2026-12-12",
+      "pdf": "https://sci-layer.vercel.app/papers/fifty-nine-fractal-cycle-entry-conjectures/fifty-nine-fractal-cycle-entry-conjectures.pdf"
+    },
+    "final-submission-research-story-asra-phase-9": {
+      "title": "Final Submission and Research Story: ASRA Phase 9 — Integrating Adaptive Scientific Reasoning",
+      "publishedAt": "2026-11-15",
+      "pdf": null
+    },
+    "from-databricks-meets-pytorch-to-keras-ai-platform-evolution": {
+      "title": "From \"Databricks Meets PyTorch\" to \"Databricks Meets Keras\": AI Platform Evolution with ASRA",
+      "publishedAt": "2026-06-08",
+      "pdf": null
+    },
+    "goal-inference-hypothesis-ranking-asra-phase-5": {
+      "title": "Goal Inference and Hypothesis Ranking: ASRA Phase 5 — From Interventions to Scientific Objectives",
+      "publishedAt": "2026-08-01",
+      "pdf": null
+    },
+    "high-girth-tseitin-cache": {
+      "title": "High Girth and Cache Collisions in Tseitin Search",
+      "publishedAt": "2026-12-05",
+      "pdf": "https://sci-layer.vercel.app/papers/high-girth-tseitin-cache/high-girth-tseitin-cache.pdf"
+    },
+    "hilbert-affine-rigidity": {
+      "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/hilbert-affine-rigidity/hilbert-affine-rigidity.pdf"
+    },
+    "intelligence-as-representation": {
+      "title": "Intelligence as Representation Discovery: Ontologies, Semantics, and the Foundations of Adaptive Scientific Reasoning",
+      "publishedAt": "2026-05-28",
+      "pdf": null
+    },
+    "lemmapilot-p-versus-np-research": {
+      "title": "LemmaPilot and the P versus NP Problem",
+      "publishedAt": "2026-12-05",
+      "pdf": "https://sci-layer.vercel.app/papers/lemmapilot-p-versus-np-research/lemmapilot-p-versus-np-research.pdf"
+    },
+    "lemmapilot-pnp-claim-register": {
+      "title": "LemmaPilot’s P versus NP research",
+      "publishedAt": "2026-12-06",
+      "pdf": "https://sci-layer.vercel.app/papers/lemmapilot-pnp-claim-register/lemmapilot-pnp-claim-register.pdf"
+    },
+    "object-centric-adaptive-reasoning-asra-phase-2": {
+      "title": "Object-Centric Adaptive Reasoning: ASRA Phase 2 — From Pixel Transitions to Symbolic Structure",
+      "publishedAt": "2026-06-15",
+      "pdf": null
+    },
+    "orbit-wars-nfm-asra-atlas-phase-4": {
+      "title": "Orbit Wars Phase 4: Applying NFM, ASRA, and Atlas-GS to Multi-Agent RTS Competition",
+      "publishedAt": "2026-06-11",
+      "pdf": null
+    },
+    "parallel-sat-search-with-gpu-workers": {
+      "title": "Parallel SAT Search with GPU Workers",
+      "publishedAt": "2026-12-04",
+      "pdf": "https://sci-layer.vercel.app/papers/parallel-sat-search-with-gpu-workers/parallel-sat-search.pdf"
+    },
+    "planning-strategy-invention-asra-phase-6": {
+      "title": "Planning and Strategy Invention: ASRA Phase 6 — From Goals to Action Sequences",
+      "publishedAt": "2026-08-15",
+      "pdf": null
+    },
+    "quadratic-koch-cycle-entry": {
+      "title": "The Quadratic Koch Cycle-Entry Conjecture",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/quadratic-koch-cycle-entry/quadratic-koch-cycle-entry.pdf"
+    },
+    "recursive-gpu-splitting-3sat": {
+      "title": "Recursive GPU splitting for 3-SAT",
+      "publishedAt": "2026-12-05",
+      "pdf": "https://sci-layer.vercel.app/papers/recursive-gpu-splitting-3sat/recursive-gpu-splitting-3sat.pdf"
+    },
+    "residual-compression-p-versus-np": {
+      "title": "Residual Compression in SAT Search and the P versus NP Problem",
+      "publishedAt": "2026-12-05",
+      "pdf": "https://sci-layer.vercel.app/papers/residual-compression-p-versus-np/residual-compression-p-versus-np.pdf"
+    },
+    "revised-peano-cycle-entry": {
+      "title": "The Revised Peano Cycle-Entry Conjecture",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/revised-peano-cycle-entry/revised-peano-cycle-entry.pdf"
+    },
+    "robustness-generalization-asra-phase-7": {
+      "title": "Robustness and Generalization: ASRA Phase 7 — From Capability to Reliability",
+      "publishedAt": "2026-09-15",
+      "pdf": null
+    },
+    "seven-fractal-inspired-collatz-maps": {
+      "title": "Seven Fractal-Inspired Collatz Maps",
+      "publishedAt": "2026-12-09",
+      "pdf": "https://sci-layer.vercel.app/papers/seven-fractal-inspired-collatz-maps/seven-fractal-inspired-collatz-maps.pdf"
+    },
+    "ternary-seven-cycle-least-period": {
+      "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/ternary-seven-cycle-least-period/ternary-seven-cycle-least-period.pdf"
+    },
+    "three-dimensional-collatz-descent": {
+      "title": "Three Dimensional Geometry and Collatz Descent",
+      "publishedAt": "2026-12-07",
+      "pdf": "https://sci-layer.vercel.app/papers/three-dimensional-collatz-descent/three-dimensional-collatz-descent.pdf"
+    },
+    "three-fractal-inspired-collatz-maps": {
+      "title": "Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge",
+      "publishedAt": "2026-12-09",
+      "pdf": "https://sci-layer.vercel.app/papers/three-fractal-inspired-collatz-maps/three-fractal-inspired-collatz-maps.pdf"
+    },
+    "transition-centric-adaptive-reasoning-asra-phase-1": {
+      "title": "Transition-Centric Experience: ASRA Phase 1 — From Unknown Actions to Empirical Reasoning",
+      "publishedAt": "2026-06-08",
+      "pdf": null
+    },
+    "transition-centric-memory-and-directed-exploration-asra": {
+      "title": "Transition-Centric Memory and Directed Exploration: Beyond Compressive Observation Memory in ASRA",
+      "publishedAt": "2026-07-02",
+      "pdf": null
+    },
+    "twelve-fractal-inspired-collatz-type-maps": {
+      "title": "Twelve Fractal-Inspired Collatz-Type Maps",
+      "publishedAt": "2026-12-09",
+      "pdf": "https://sci-layer.vercel.app/papers/twelve-fractal-inspired-collatz-type-maps/twelve-fractal-collatz-maps.pdf"
+    },
+    "twenty-nine-fractal-cycle-conjectures": {
+      "title": "29 Fractal Inspired Collatz Cycle Conjectures",
+      "publishedAt": "2026-12-10",
+      "pdf": "https://sci-layer.vercel.app/papers/twenty-nine-fractal-cycle-conjectures/twenty-nine-fractal-cycle-conjectures.pdf"
+    },
+    "understanding-action-semantics-inference-through-state-transitions-in-asra": {
+      "title": "Understanding Action Semantics Inference Through State Transitions in ASRA",
+      "publishedAt": "2026-05-20",
+      "pdf": null
+    },
+    "world-as-graph-database-distributed-robotic-intelligence": {
+      "title": "The World as a Graph Database for Distributed Robotic Intelligence and Autonomous Optimization",
+      "publishedAt": "2026-11-03",
+      "pdf": "/tomo/world-as-graph-database-preprint.pdf",
+      "source": "https://github.com/ilakkmanoharan/ilakk-manoharan/tree/main/content/projects/publications/tomo/world-as-graph-database-distributed-robotic-intelligence"
+    }
+  },
+  "projects": {
+    "asra": [
+      "final-submission-research-story-asra-phase-9",
+      "decision-biology-bridge-asra-phase-8",
+      "robustness-generalization-asra-phase-7",
+      "planning-strategy-invention-asra-phase-6",
+      "goal-inference-hypothesis-ranking-asra-phase-5",
+      "causal-action-semantics-asra-phase-4",
+      "transition-centric-memory-and-directed-exploration-asra",
+      "directed-exploration-episodic-memory-asra-phase-3",
+      "asra-phase-3-exploration-memory-navigation-spec",
+      "object-centric-adaptive-reasoning-asra-phase-2",
+      "transition-centric-adaptive-reasoning-asra-phase-1",
+      "from-databricks-meets-pytorch-to-keras-ai-platform-evolution",
+      "asra-vs-buchanan-mathematical-theory-of-memory",
+      "asra-repeated-run-eval-arc-agi-3",
+      "intelligence-as-representation",
+      "asra-phase-2-original-arc-evaluation-results",
+      "asra-integrated-architecture",
+      "asra-arc-agi-3-evaluation-report-v0",
+      "arc-agi-3-kaggle-gateway-deployment-spec",
+      "understanding-action-semantics-inference-through-state-transitions-in-asra",
+      "architectures-adaptive-scientific-reasoning-under-uncertainty",
+      "asra-for-decision-biology"
+    ],
+    "arc-agi-3": [
+      "final-submission-research-story-asra-phase-9",
+      "decision-biology-bridge-asra-phase-8",
+      "robustness-generalization-asra-phase-7",
+      "planning-strategy-invention-asra-phase-6",
+      "goal-inference-hypothesis-ranking-asra-phase-5",
+      "causal-action-semantics-asra-phase-4",
+      "directed-exploration-episodic-memory-asra-phase-3",
+      "object-centric-adaptive-reasoning-asra-phase-2",
+      "transition-centric-adaptive-reasoning-asra-phase-1",
+      "asra-repeated-run-eval-arc-agi-3",
+      "asra-arc-agi-3-evaluation-report-v0",
+      "arc-agi-3-kaggle-gateway-deployment-spec"
+    ],
+    "asra-lora": [
+      "asra-lora-adaptive-scientific-reasoning-lora-fine-tuning"
+    ],
+    "asra-nfm": [
+      "concepts-used-in-asra-nfm-implementation"
+    ],
+    "asdb": [
+      "adaptive-scientific-discovery-benchmark-asdb"
+    ],
+    "orbit-wars": [
+      "orbit-wars-nfm-asra-atlas-phase-4"
+    ],
+    "hire-my-agents": [
+      "agent-context-as-a-data-layer"
+    ],
+    "tomo": [
+      "distributed-spatial-intelligence-for-tomo",
+      "world-as-graph-database-distributed-robotic-intelligence"
+    ],
+    "collatz": [
+      "collatz-finite-wave-damping",
+      "fifty-nine-fractal-cycle-entry-conjectures",
+      "collatz-four-block-progression-rigidity",
+      "revised-peano-cycle-entry",
+      "quadratic-koch-cycle-entry",
+      "23-of-47-cantor-cycle-entry",
+      "19-of-39-cantor-cycle-entry",
+      "17-of-35-cantor-cycle-entry",
+      "collatz-parity-factor-residues",
+      "collatz-repeat-parity",
+      "collatz-tail-density-equivalence",
+      "hilbert-affine-rigidity",
+      "ternary-seven-cycle-least-period",
+      "twenty-nine-fractal-cycle-conjectures",
+      "twelve-fractal-inspired-collatz-type-maps",
+      "three-fractal-inspired-collatz-maps",
+      "seven-fractal-inspired-collatz-maps",
+      "collatz-research-survey-and-eight-cycle-conjectures",
+      "collatz-curvature-and-ternary-seven-cycle",
+      "collatz-fractal-energy-first-descent",
+      "collatz-geometry-parity-and-descent",
+      "three-dimensional-collatz-descent",
+      "backward-collatz-fractal-descent",
+      "collatz-parity-fractals-lean-15-block-minimum",
+      "collatz-geometric-descent-research-note"
+    ],
+    "p-versus-np": [
+      "lemmapilot-pnp-claim-register",
+      "residual-compression-p-versus-np",
+      "recursive-gpu-splitting-3sat",
+      "lemmapilot-p-versus-np-research",
+      "high-girth-tseitin-cache",
+      "certified-clause-learning-neural-sat",
+      "exact-neural-sat-work-bounds",
+      "parallel-sat-search-with-gpu-workers"
+    ]
+  }
+}

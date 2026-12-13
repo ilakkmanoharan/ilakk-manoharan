@@ -1,3 +1,4 @@
+import { PublicationList } from "@/components/project-publications";
 import { expandedCatalogueProposals } from "./expanded-catalogue-proposals";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -84,20 +85,7 @@ export default function CollatzConjecturePage() {
         </section>
         <section id="collatz-publications" aria-labelledby="collatz-publications-heading">
           <h2 id="collatz-publications-heading" className="font-heading text-3xl font-semibold">Collatz papers and submission record</h2>
-          <ul className="mt-3 list-disc space-y-1 pl-5">
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures">Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/twenty-nine-fractal-cycle-conjectures">29 Fractal Inspired Collatz Cycle Conjectures</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/backward-collatz-fractal-descent">The Backward Collatz Fractal and the Problem of Descent</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle">Collatz Curvature and the Ternary Seven-Cycle Conjecture</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-fractal-energy-first-descent">The Collatz Parity Fractal and the First-Descent Barrier</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-geometric-descent-research-note">A Research Note on Geometric Descent for Collatz</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent">Collatz Geometry, Parity, and Descent</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum">From Collatz Parity Fractals to a Lean-Verified 15-Block Minimum</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/collatz-research-survey-and-eight-cycle-conjectures">Collatz Research Survey and Eight Fractal-Inspired Cycle Conjectures</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/seven-fractal-inspired-collatz-maps">Seven Fractal-Inspired Collatz Maps</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-dimensional-collatz-descent">Three Dimensional Geometry and Collatz Descent</a></li>
-            <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/three-fractal-inspired-collatz-maps">Three Fractal-Inspired Collatz Maps from the Pentaflake, Gosper Curve, and Menger Sponge</a></li>
-          </ul>
+          <PublicationList project="collatz" />
           <h3 className="mt-5 font-heading text-xl font-semibold">Confirmed submissions</h3>
           <dl className="mt-2 divide-y divide-border">
             {collatzSubmissions.map(({ title, filings }) => (

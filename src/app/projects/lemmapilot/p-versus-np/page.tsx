@@ -1,3 +1,4 @@
+import { ProjectPublications } from "@/components/project-publications";
 import Link from "next/link";
 import { ResearchDossier } from "./research-dossier";
 
@@ -16,6 +17,8 @@ export default function Page() {
         <p className="mt-3 text-lg">Ilakkuvaselvi Manoharan’s SAT research program</p>
       </header>
       <ResearchDossier />
+      <ProjectPublications project="p-versus-np" />
+
       <nav className="mt-8 max-w-3xl" aria-label="SAT research series">
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium">
           <li><a className="underline underline-offset-4" href="#parallel-sat">GPU search</a></li>

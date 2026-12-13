@@ -9,6 +9,7 @@ githubUrl: "https://github.com/ilakkmanoharan/orbit-wars"
 websiteUrl: "https://www.kaggle.com/competitions/orbit-wars"
 demoVideoUrl: ""
 caseStudyUrl: "https://sci-layer.vercel.app/articles/orbit-wars-nfm-asra-atlas-phase-4"
+relatedLinks: '[{"label":"Publications","url":"/projects/orbit-wars/papers"}]'
 filterTags: '["AI / ML","Open Source","Scientific AI"]'
 techStack: '["Python","Kaggle Environments","Kaggle CLI","Game AI","Heuristic Search","Forward Simulation","NFM","ASRA","Atlas-GS"]'
 ---

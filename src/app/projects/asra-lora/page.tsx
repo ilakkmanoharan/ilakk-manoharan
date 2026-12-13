@@ -1,3 +1,4 @@
+import { ProjectPublications } from "@/components/project-publications";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
@@ -169,6 +170,8 @@ export default function AsraLoraProjectPage() {
             </CardHeader>
           </Card>
         </section>
+
+        <ProjectPublications project="asra-lora" />
 
         <section className="mt-10" aria-labelledby="datasets-heading">
           <h2

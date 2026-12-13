@@ -1,3 +1,4 @@
+import { ProjectPublications } from "@/components/project-publications";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
@@ -184,6 +185,8 @@ export default function AsraNfmProjectPage() {
             All projects
           </Link>
         </div>
+
+        <ProjectPublications project="asra-nfm" />
 
         <section className="mt-12" aria-labelledby="approach-heading">
           <h2

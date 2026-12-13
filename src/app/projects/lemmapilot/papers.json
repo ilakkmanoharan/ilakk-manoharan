@@ -858,6 +858,32 @@
     ]
   },
   {
+    "title": "Primitive Normalization and Branch Interfaces for the Beal Conjecture",
+    "summary": "This Lean 4 formalization reduces the exact Beal statement to the exclusion of pairwise coprime power sums with exponents four or odd primes. It provides checked interfaces for three signature families and for importing signed exclusions, square-right exclusions, and the theorem on consecutive perfect powers.",
+    "links": [
+      {
+        "label": "SciLayer",
+        "href": "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces"
+      },
+      {
+        "label": "Paper (PDF)",
+        "href": "https://sci-layer.vercel.app/papers/beal-normalization-and-branch-interfaces/beal-normalization-and-branch-interfaces.pdf"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25076495"
+      },
+      {
+        "label": "alphaXiv",
+        "href": "https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces"
+      },
+      {
+        "label": "Lean evidence and manuscript",
+        "href": "https://github.com/ilakkmanoharan/SciLayer/tree/main/content/articles/beal-normalization-and-branch-interfaces"
+      }
+    ]
+  },
+  {
     "title": "Local Residue Certificates for Mixed Beal Signatures",
     "summary": "Lean certificates for local residue filters and explicit surviving primitive residue classes.",
     "links": [

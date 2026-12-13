@@ -1,3 +1,4 @@
+import { ProjectPublications } from "@/components/project-publications";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -89,8 +90,10 @@ export default function TomoProjectPage() {
         </header>
 
         <nav aria-label="TOMO page sections" className="mt-7 flex flex-wrap gap-x-6 gap-y-3 border-b pb-6 text-sm text-muted-foreground">
-          {[["idea", "The idea"], ["architecture", "Architecture"], ["scenario", "TOMO scenario"], ["evaluation", "Evaluation"], ["visuals", "Original posts & visuals"], ["paper", "Full paper"]].map(([id, label]) => <a key={id} href={`#${id}`} className="hover:text-foreground hover:underline">{label}</a>)}
+          {[["idea", "The idea"], ["architecture", "Architecture"], ["scenario", "TOMO scenario"], ["evaluation", "Evaluation"], ["visuals", "Original posts & visuals"], ["publications", "Publications"], ["paper", "Full paper"]].map(([id, label]) => <a key={id} href={`#${id}`} className="hover:text-foreground hover:underline">{label}</a>)}
         </nav>
+
+        <ProjectPublications project="tomo" />
 
         <section id="idea" className="scroll-mt-24 py-12 md:py-16">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-700">01 / The idea</p>

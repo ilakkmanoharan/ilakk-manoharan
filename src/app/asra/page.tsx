@@ -1,3 +1,4 @@
+import { ProjectPublications } from "@/components/project-publications";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
@@ -145,6 +146,8 @@ export default function AsraPage() {
             </CardContent>
           </Card>
         </section>
+
+        <ProjectPublications project="asra" />
 
         <section className="mt-12">
           <h2 className="font-heading text-2xl font-semibold tracking-tight">

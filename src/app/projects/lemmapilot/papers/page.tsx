@@ -56,6 +56,11 @@ export default function PapersPage() {
         Ilakkuvaselvi Manoharan · Independent Researcher, Naperville, Illinois, USA ·{" "}
         <a className="underline underline-offset-4" href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a>
       </p>
+      <nav aria-label="Research topics" className="mt-5 flex flex-wrap gap-4 text-sm">
+        <Link className="underline underline-offset-4" href="/projects/lemmapilot/collatz-conjecture#collatz-publications">Collatz</Link>
+        <Link className="underline underline-offset-4" href="/projects/lemmapilot/p-versus-np#publications">P versus NP</Link>
+        <Link className="underline underline-offset-4" href="/projects/lemmapilot/beal-conjecture#beal-research">Beal</Link>
+      </nav>
       <nav aria-label="Publication venues" className="mt-5 flex flex-wrap gap-4 text-sm">
         {unassigned.length > 0 && <a className="underline underline-offset-4" href="#standalone-prs">Standalone PRs</a>}
         {venues.map(({ name, key }) => <a key={key} className="underline underline-offset-4" href={`#${key}`}>{name}</a>)}

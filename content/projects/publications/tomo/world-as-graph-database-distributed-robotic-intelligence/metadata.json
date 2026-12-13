@@ -1,0 +1,41 @@
+{
+  "slug": "world-as-graph-database-distributed-robotic-intelligence",
+  "title": "The World as a Graph Database for Distributed Robotic Intelligence and Autonomous Optimization",
+  "abstract": "This Perspective proposes a federated world graph connecting specialized onboard capabilities with task-relevant shared knowledge through local gateways that may also provide charging. The graph represents partial observations and their provenance rather than a complete digital copy of reality. Robots retrieve bounded, authorized views while retaining local control and explicitly constrained behavior during disconnection. A hypothetical tomato-monitoring scenario and a falsifiable evaluation agenda make the vision of distributed intelligence and autonomous optimization testable. No implementation or experimental results are claimed.",
+  "articleType": "Perspective",
+  "version": 1,
+  "status": "published_preprint",
+  "license": "CC-BY-4.0",
+  "githubUrl": "https://github.com/ilakkmanoharan/SciLayer",
+  "journal": "SciLayer Systems",
+  "publishedAt": "2026-11-03",
+  "views": 0,
+  "downloads": 0,
+  "keywords": [
+    "multi-robot systems",
+    "knowledge graphs",
+    "distributed robotics",
+    "local autonomy",
+    "energy efficiency",
+    "robotic agriculture",
+    "autonomous optimization"
+  ],
+  "authors": [
+    {
+      "name": "Ilakkuvaselvi Manoharan",
+      "orcid": "0009-0008-8073-5416",
+      "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+      "email": "ilakkmanoharan@gmail.com"
+    }
+  ],
+  "manuscriptFile": "manuscript.md",
+  "versions": [
+    {
+      "version": 1,
+      "manuscriptFile": "manuscript.md",
+      "commit": "content-v1",
+      "createdAt": "2026-11-03",
+      "summary": "Initial SciLayer preprint of the Frontiers-oriented world-as-graph Perspective."
+    }
+  ]
+}

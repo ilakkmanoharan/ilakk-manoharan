@@ -9,7 +9,7 @@ githubUrl: "https://github.com/ilakkmanoharan/asra"
 websiteUrl: ""
 demoVideoUrl: ""
 caseStudyUrl: "https://sci-layer.vercel.app/articles/adaptive-scientific-discovery-benchmark-asdb"
-relatedLinks: '[{"label":"Action semantics (ASRA)","url":"https://sci-layer.vercel.app/articles/understanding-action-semantics-inference-through-state-transitions-in-asra"},{"label":"Transition-centric reasoning","url":"https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"},{"label":"Hire My Agents evals","url":"/hire-my-agents"}]'
+relatedLinks: '[{"label":"Publications","url":"/projects/asdb/papers"},{"label":"Action semantics (ASRA)","url":"https://sci-layer.vercel.app/articles/understanding-action-semantics-inference-through-state-transitions-in-asra"},{"label":"Transition-centric reasoning","url":"https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"},{"label":"Hire My Agents evals","url":"/hire-my-agents"}]'
 filterTags: '["AI / ML","Scientific AI","Open Source"]'
 techStack: '["Benchmark design","Interactive agents","Intervention budgets","Held-out prediction","Decoy falsification","Audit logs","ASRA"]'
 ---

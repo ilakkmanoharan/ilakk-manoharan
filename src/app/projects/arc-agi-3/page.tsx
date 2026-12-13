@@ -1,3 +1,4 @@
+import { ProjectPublications } from "@/components/project-publications";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
@@ -187,6 +188,8 @@ export default function ArcAgi3ResearchPage() {
             </Card>
           </div>
         </section>
+
+        <ProjectPublications project="arc-agi-3" />
 
         <section className="mt-12" aria-labelledby="score-chart-heading">
           <h2

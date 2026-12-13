@@ -1,3 +1,4 @@
+import { ProjectPublications } from "@/components/project-publications";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ViewTracker } from "@/components/view-tracker";
@@ -126,6 +127,10 @@ export default function HireMyAgentsPage() {
         </section>
 
         {/* Featured agents */}
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
+          <ProjectPublications project="hire-my-agents" />
+        </div>
+
         <section id="agents" className="py-16 md:py-20">
           <div className="mx-auto max-w-6xl px-4 md:px-6">
             <SectionHeading

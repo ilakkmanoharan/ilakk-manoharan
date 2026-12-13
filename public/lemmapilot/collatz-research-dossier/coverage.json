@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "upstreamPrs": 81,
+  "pilotPrs": 19,
+  "relatedCreditPrs": 1,
+  "forkPrs": 1,
+  "upstreamGroups": {
+    "classical": 12,
+    "original-proposals": 29,
+    "ternary": 4,
+    "hilbert": 1,
+    "followup-proposals": 30,
+    "energy": 5
+  },
+  "leanSourceLinks": 192,
+  "catalogueRules": 59,
+  "priorCollatzPapers": 27,
+  "registryRoutes": 3,
+  "registryFollowups": 12,
+  "lemmaPilotRoutes": 16,
+  "declarationsWithReports": 124,
+  "codespacesReplayDeclarations": 22
+}

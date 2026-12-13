@@ -1,0 +1,39 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+SHA-256 of original sources
+8cc8f5a588823ace068446c8c0c48db9e61a2c0685a2c2a95bc4bbda1a89c306  FractalCollatz.lean
+5660d9b3d032a99f6129e7a008e6cd7e974267fea3d8193dd6b0a1be515fc390  CollatzTwentyEight.lean
+
+Published Zenodo source archive check
+fractal-cycle-audit.cpp
+successive-block-audit.py
+twelve-fractal-collatz-maps.tex
+The published archive has no uniquely named FractalCollatz.lean. The replay uses the separately retained author source.
+
+Twelve finite cycle edge certificates
+'FractalCollatz.TerdragonCycleEdges' does not depend on any axioms
+'FractalCollatz.HilbertCurveCycleEdges' does not depend on any axioms
+'FractalCollatz.SierpinskiPentagonCycleEdges' does not depend on any axioms
+'FractalCollatz.SierpinskiHexagonCycleEdges' does not depend on any axioms
+'FractalCollatz.MinkowskiSausageCycleEdges' does not depend on any axioms
+'FractalCollatz.TwoByFiveCantorProductCycleEdges' does not depend on any axioms
+'FractalCollatz.ThreeByFourCantorProductCycleEdges' does not depend on any axioms
+'FractalCollatz.FourByFiveCantorProductCycleEdges' does not depend on any axioms
+'FractalCollatz.ElevenOfThirteenCantorSetCycleEdges' does not depend on any axioms
+'FractalCollatz.ThirteenOfFifteenCantorSetCycleEdges' does not depend on any axioms
+'FractalCollatz.ThreeByFiveCantorProductCycleEdges' does not depend on any axioms
+'FractalCollatz.FourByFourCantorProductCycleEdges' does not depend on any axioms
+
+Retained finite parity-refinement source
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+0df444a360eaa60ab8c11dca51a86af692955474
+'CollatzTwentyEight.twentyEight_from_uncovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTwentyEight.every_original_class_has_arbitrarily_late_witnesses' depends on axioms: [propext, Quot.sound]
+'CollatzTwentyEight.covered_lift_count' does not depend on any axioms
+'CollatzTwentyEight.residue1535_exact_witness_time' depends on axioms: [propext, Quot.sound]
+'CollatzTwentyEight.score_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzTwentyEight.score_append' depends on axioms: [propext]
+'CollatzTwentyEight.affine_sound' depends on axioms: [propext, Quot.sound]
+'CollatzTwentyEight.certified_lift_has_negative_prefix' depends on axioms: [propext, Quot.sound]
+'CollatzTwentyEight.uncovered_lift_has_no_negative_prefix_through_fifteen' depends on axioms: [propext, Quot.sound]
+'CollatzTwentyEight.first_negative_after_two_runs' depends on axioms: [propext, Quot.sound]

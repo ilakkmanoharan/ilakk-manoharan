@@ -256,6 +256,8 @@ export default function CollatzReductionsPage() {
             <p className="max-w-3xl leading-relaxed text-muted-foreground">
               December 13, 2026 · Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA. Lean 4.33.1 checked the supporting results in GitHub Codespaces. The universal Collatz conjecture remains open.
             </p>
+            {/* analytic-collatz-release-links */}
+            <References links={[{"label": "SciLayer preprint", "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"}]} />
             <div className="space-y-2">
               <h3 className="font-heading text-lg font-semibold">Seed-dependent harmonic bound</h3>
               <p className="max-w-3xl leading-relaxed text-muted-foreground">The paper bounds the logarithmic correction by a shifted reciprocal sum. The formal reduction connects a sound finite descent certificate to the absence of injective positive orbits and then to cycle entry under cycle exclusion.</p>

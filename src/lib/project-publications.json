@@ -347,9 +347,12 @@
       "goal-inference-hypothesis-ranking-asra-phase-5",
       "causal-action-semantics-asra-phase-4",
       "directed-exploration-episodic-memory-asra-phase-3",
+      "asra-phase-3-exploration-memory-navigation-spec",
       "object-centric-adaptive-reasoning-asra-phase-2",
       "transition-centric-adaptive-reasoning-asra-phase-1",
       "asra-repeated-run-eval-arc-agi-3",
+      "asra-phase-2-original-arc-evaluation-results",
+      "asra-integrated-architecture",
       "asra-arc-agi-3-evaluation-report-v0",
       "arc-agi-3-kaggle-gateway-deployment-spec"
     ],

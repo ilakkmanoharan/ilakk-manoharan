@@ -1,5 +1,49 @@
 [
   {
+    "title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+    "summary": "Exact odd-to-odd affine and halving-block formulas give explicit cutoff tests for surviving starts. The paper compares the accelerated budget with the registered ordinary-time test and identifies the hypotheses still open. Lean 4.33.1 checked eight declarations in Codespaces.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-descent-valuation-word-cutoffs"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs.pdf"
+      },
+      {
+        "label": "Manuscript and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-descent-valuation-word-cutoffs/collatz-descent-valuation-word-cutoffs-source.zip"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25142251"
+      }
+    ]
+  },
+  {
+    "title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+    "summary": "The paper derives quantitative growth constraints for unbounded orbits, characterizes positive cycle words, and compares reverse coverage, stopped transport, and rank descent as criteria for orbit entry. Lean 4.33.1 checked 16 declarations in Codespaces.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates.pdf"
+      },
+      {
+        "label": "Manuscript and Lean reproducibility archive",
+        "href": "https://sci-layer.vercel.app/papers/collatz-orbit-growth-and-cycle-certificates/collatz-orbit-growth-and-cycle-certificates-source.zip"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25142260"
+      }
+    ]
+  },
+  {
     "title": "Arithmetic Progression Rigidity for Four Expanding Collatz Blocks",
     "summary": "Proves gap divisibility for equally spaced survivors of four aligned Collatz blocks and counts the modular progressions at every depth. The existence of an individual infinite survivor remains open.",
     "links": [

@@ -814,7 +814,13 @@
           "label": "LemmaPilot companion PR",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/24"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates",
+            "title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 278116,
@@ -824,7 +830,13 @@
           "label": "LemmaPilot companion PR",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/23"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-descent-valuation-word-cutoffs",
+            "title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 278106,
@@ -834,7 +846,13 @@
           "label": "LemmaPilot companion PR",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/22"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates",
+            "title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 278104,
@@ -844,7 +862,13 @@
           "label": "LemmaPilot companion PR",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/20"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates",
+            "title": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 278103,
@@ -854,7 +878,13 @@
           "label": "LemmaPilot companion PR",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/21"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-descent-valuation-word-cutoffs",
+            "title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },

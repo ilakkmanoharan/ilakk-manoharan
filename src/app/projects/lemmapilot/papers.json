@@ -1,5 +1,263 @@
 [
   {
+    "title": "Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems",
+    "summary": "Affine matrices give exact slope and offset formulas for residue itineraries, and an arithmetic test decides whole-set descent. Eventual descent implies target entry under the stated positive-orbit hypotheses. The unresolved universal claims remain open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.tex"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
+    "title": "Tensor Powers, Polynomial Energies and Descent Certificates for Residue-Affine Dynamics",
+    "summary": "Tensor powers give an exact action on polynomial features. Arbitrarily long expanding shortcut Collatz prefixes exclude one-step energy nonincrease for energies of uniform positive polynomial order. A variable-length criterion remains conditional on coverage and well-foundedness.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/tensor-powers-polynomial-energies-descent"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.tex"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
+    "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+    "summary": "Congruences recover exact seed classes for repeated residue factors. Least-representative stabilization characterizes a fixed positive survivor, and recentering at an orbit minimum reduces universal cycle entry to survivor exclusion. The general exclusion remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.tex"
+      },
+      {
+        "label": "LemmaPilot repeated-factor research PR #29",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/29"
+      },
+      {
+        "label": "Related Left to Solve PR #251049",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251049"
+      },
+      {
+        "label": "Related Left to Solve PR #251056",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251056"
+      },
+      {
+        "label": "Related Left to Solve PR #251173",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+      },
+      {
+        "label": "Related Left to Solve PR #291754",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
+    "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+    "summary": "Eight residue classes modulo 81 realize three expanding branches followed by a contraction. Lean checks that every positive seed admitting this pattern descends except 4, which maps to 5 on the known cycle. Thus 5 is the sharp uniform threshold for this itinerary family. Universal cycle entry remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/ternary-mixed-block-descent/ternary-mixed-block-descent.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #6",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6"
+      },
+      {
+        "label": "LemmaPilot sharp ternary descent PR #30",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30"
+      },
+      {
+        "label": "Pinned Lean source and axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed"
+      },
+      {
+        "label": "Pinned Lean 4.33.1 source",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean"
+      },
+      {
+        "label": "Pinned Lean axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/AXIOMS.txt"
+      },
+      {
+        "label": "Prior least-period formalization",
+        "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+      },
+      {
+        "label": "Related Left to Solve PR #241198",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      },
+      {
+        "label": "Related Left to Solve PR #251065",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
+    "title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+    "summary": "Weighted itinerary covers bound exceptional adic sets for residue-affine maps. The all-expanding ternary set has exact adic dimension log 2 divided by log 3. The presence of ordinary positive seeds in the candidate exceptional sets remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.tex"
+      },
+      {
+        "label": "LemmaPilot prior ternary expanding-block research PR #8",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8"
+      },
+      {
+        "label": "Related Left to Solve PR #241198",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      },
+      {
+        "label": "Related Left to Solve PR #251065",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251065"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
+    "title": "A Formal Certificate Architecture for Residue-Affine Descent",
+    "summary": "A proposed Lean certificate architecture combines exact affine descent on congruence regions with a finite coverage proof. The worked example proves descent for the entire positive class 46 modulo 81. The general checker is a design with paper soundness arguments.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/formal-certificate-architecture-residue-affine-descent"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.tex"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
+    "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+    "summary": "The full congruence test for periodic words handles affine identity returns and gives fixed-point counts when those returns are absent. A dynamical zeta function records the finite counts. An exact calculation illustrates the ternary seven-cycle, while unbounded competing-cycle exclusion remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.tex"
+      },
+      {
+        "label": "Prior least-period formalization",
+        "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+      },
+      {
+        "label": "Related Left to Solve PR #241198",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      },
+      {
+        "label": "Related Left to Solve PR #251078",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/251078"
+      },
+      {
+        "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
+        "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Source research conversation",
+        "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      }
+    ]
+  },
+  {
     "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
     "summary": "Three exact registered reductions for ordinary Collatz orbits use finite survivor exhaustion, harmonic prefix bounds, and a refinement of five cofactor residue classes. The paper also states the four-block escape question and identifies which hypotheses remain open.",
     "links": [

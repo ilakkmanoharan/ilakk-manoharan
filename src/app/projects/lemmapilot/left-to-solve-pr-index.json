@@ -35,6 +35,21 @@
             "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
             "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
             "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta",
+            "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories",
+            "title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+            "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+            "relationship": "related"
           }
         ]
       },
@@ -952,6 +967,11 @@
             "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions",
             "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
             "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+            "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+            "relationship": "related"
           }
         ]
       },
@@ -1120,6 +1140,11 @@
             "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity",
             "title": "Exact Seed Residues from Repeated Collatz Parity Factors",
             "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+            "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+            "relationship": "related"
           }
         ]
       },
@@ -1140,6 +1165,11 @@
           {
             "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues",
             "title": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+            "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
             "relationship": "related"
           }
         ]
@@ -1167,6 +1197,11 @@
             "href": "https://sci-layer.vercel.app/articles/collatz-tail-density-equivalence",
             "title": "An Odd-Density Criterion for Collatz Convergence",
             "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
+            "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+            "relationship": "related"
           }
         ]
       }
@@ -1230,6 +1265,16 @@
             "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
             "relationship": "evidence",
             "title": "Sharp descent after three expansions (public research PR)"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/fractal-structure-exceptional-trajectories",
+            "title": "Fractal Structure and Exceptional Trajectories in Residue-Affine Dynamical Systems",
+            "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent",
+            "title": "Exact Descent for Short Mixed Blocks of a Ternary Collatz-Type Map",
+            "relationship": "related"
           }
         ]
       },
@@ -1251,6 +1296,11 @@
             "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
             "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
             "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/periodic-orbits-residue-affine-zeta",
+            "title": "Periodic Orbits and Dynamical Zeta Functions of Residue-Affine Maps",
+            "relationship": "related"
           }
         ]
       }

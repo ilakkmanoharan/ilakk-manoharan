@@ -894,7 +894,12 @@
       {
         "number": 291789,
         "title": "Shorter exact proof of Syracuse affine-word source injection",
-        "description": "Lean checked the unchanged registered source-injection hypothesis for finite admissible word families. The official length measure fell from 7,961 to 5,459 characters. The original proof credit is retained."
+        "description": "Lean checked the unchanged registered source-injection hypothesis for finite admissible word families. The official length measure fell from 7,961 to 5,459 characters. The original proof credit is retained.",
+        "reference": {
+          "label": "Original exact-proof PR #265230",
+          "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+        },
+        "relatedPapers": []
       },
       {
         "number": 291754,
@@ -1029,7 +1034,7 @@
       {
         "number": 248096,
         "title": "Parity-count reduction for residue 27",
-        "description": "The updated exact reduction proves the required ordinary parity witness within 24 steps from the shifted seed for five cofactor residues modulo 16. The remaining residue classes retain the maximal-halving-run tail hypothesis.",
+        "description": "The checked update on the existing PR branch proves the required ordinary parity witness within 24 steps from the shifted seed for five cofactor residues modulo 16. The remaining classes retain the maximal-halving-run tail hypothesis.",
         "reference": {
           "label": "Related preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"

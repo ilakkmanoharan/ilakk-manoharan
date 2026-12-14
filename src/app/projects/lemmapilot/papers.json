@@ -42,6 +42,10 @@
       {
         "label": "Collatz Conjecture Challenge",
         "href": "https://ccchallenge.org/#Manoharan2026-12-14"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206066"
       }
     ]
   },
@@ -68,6 +72,10 @@
       {
         "label": "Collatz Conjecture Challenge",
         "href": "https://ccchallenge.org/#Manoharan2026-12-14b"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206084"
       }
     ]
   },
@@ -90,6 +98,10 @@
       {
         "label": "Earlier Beal residue certificates",
         "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206091"
       }
     ]
   },
@@ -112,6 +124,10 @@
       {
         "label": "OEIS A374464",
         "href": "https://oeis.org/A374464"
+      },
+      {
+        "label": "Zenodo version 1 DOI",
+        "href": "https://doi.org/10.5281/zenodo.25206150"
       }
     ]
   },

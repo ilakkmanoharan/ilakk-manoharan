@@ -892,6 +892,16 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 291503,
+        "title": "Registered Collatz parity reduction through fixed odd-count windows",
+        "description": "Lean checked the implication to the registered Collatz parity-count hypothesis. It splits the 19 eligible classes modulo 256 into the class 27 and the other 18 classes. Both universal fixed-window hypotheses remain open.",
+        "reference": {
+          "label": "LemmaPilot companion PR #28",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28"
+        },
+        "relatedPapers": []
+      },
+      {
         "number": 277443,
         "title": "Fixed-window parity witnesses for Collatz residue 27",
         "description": "Lean classifies the five cofactor classes with positive parity credit by shortcut 16 and proves short residual witnesses for the classes 9 and 11 modulo 16.",

@@ -892,6 +892,16 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 291754,
+        "title": "Registered Collatz reduction by finite survivor exhaustion",
+        "description": "Lean checked the implication to the exact ordinary Collatz target. The proof splits the 19 eligible residue classes modulo 256 into groups of nine and ten. Both common finite descent-horizon hypotheses remain open.",
+        "reference": {
+          "label": "LemmaPilot companion PR #26",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26"
+        },
+        "relatedPapers": []
+      },
+      {
         "number": 291503,
         "title": "Registered Collatz parity reduction through fixed odd-count windows",
         "description": "Lean checked the implication to the registered Collatz parity-count hypothesis. It splits the 19 eligible classes modulo 256 into the class 27 and the other 18 classes. Both universal fixed-window hypotheses remain open.",
@@ -1203,7 +1213,7 @@
       {
         "number": 188764,
         "title": "Finiteness reduction",
-        "description": "Splits finiteness into three hypotheses covering squarefree members, nonsquarefree prime factors, and shifted prime-power divisor sums.",
+        "description": "The open checker batch contains both the exact reduction and a Lean proof of its exact squarefree hypothesis. The uniform-prime case and rule connecting it to the full statement remain open.",
         "reference": {
           "label": "OEIS problem reference",
           "href": "https://oeis.org/A374464"

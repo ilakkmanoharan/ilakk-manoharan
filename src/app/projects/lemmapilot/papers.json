@@ -182,6 +182,10 @@
         "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed"
       },
       {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213506"
+      },
+      {
         "label": "Pinned Lean 4.33.1 source",
         "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed/TernaryEEED.lean"
       },

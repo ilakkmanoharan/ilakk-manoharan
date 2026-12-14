@@ -1212,8 +1212,8 @@
         "title": "Cycle evidence and expanding-block complexity",
         "description": "Records the period-seven orbit, descent equivalence, finite audits, and a reduction to a restricted 4/3 ceiling problem.",
         "reference": {
-          "label": "Related preprint",
-          "href": "https://sci-layer.vercel.app/articles/collatz-curvature-and-ternary-seven-cycle"
+          "label": "LemmaPilot companion PR #30 for sharp short-block descent",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30"
         },
         "relatedPapers": [
           {
@@ -1225,6 +1225,11 @@
             "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period",
             "title": "A Lean Formalization of the Ternary Seven-Cycle's Least Period",
             "relationship": "related"
+          },
+          {
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+            "relationship": "evidence",
+            "title": "Sharp descent after three expansions (public research PR)"
           }
         ]
       },

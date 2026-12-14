@@ -170,6 +170,12 @@ export default async function LemmaPilotPage() {
               Formal Conjectures #10342 · Statement dependency fix
             </a>
           </li>
+          <li id="left-to-solve-featured-pr-289820" className="scroll-mt-24">
+            <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/289820">
+              Left to Solve #289820 · Strong BSD checker pin repair
+            </a>
+            {" · Draft with a one-file backport and a statement-type audit"}
+          </li>
           <li id="left-to-solve-featured-pr-273896" className="scroll-mt-24">
             <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/273896">
               Left to Solve #273896 · Strong BSD research for the conductor-32 curve

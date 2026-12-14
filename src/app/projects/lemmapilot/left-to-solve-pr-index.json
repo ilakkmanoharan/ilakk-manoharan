@@ -892,6 +892,26 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 291923,
+        "title": "Catalogue proposal for four-block Collatz escape",
+        "description": "Asks whether every positive shortcut Collatz orbit eventually leaves four allowed aligned five-step parity blocks. Lean verifies the least 15-block survivor and a separate progression restriction. The all-depth escape statement remains open.",
+        "reference": {
+          "label": "Lean-verified depth-15 preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
+        },
+        "relatedPapers": []
+      },
+      {
+        "number": 291916,
+        "title": "Registered Collatz reduction by harmonic prefix deficit",
+        "description": "Lean checked the implication from a finite logarithmic upper bound and a negative-budget prefix to the exact registered ordinary Collatz hypothesis. The two assumptions are explicit obligations in the checker PR.",
+        "reference": {
+          "label": "LemmaPilot companion PR #27",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27"
+        },
+        "relatedPapers": []
+      },
+      {
         "number": 291789,
         "title": "Shorter exact proof of Syracuse affine-word source injection",
         "description": "Lean checked the unchanged registered source-injection hypothesis for finite admissible word families. The official length measure fell from 7,961 to 5,459 characters. The original proof credit is retained.",

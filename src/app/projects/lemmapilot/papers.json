@@ -68,8 +68,16 @@
         "href": "https://sci-layer.vercel.app/papers/adic-geometry-collatz-survivor-trees/adic-geometry-collatz-survivor-trees.tex"
       },
       {
+        "label": "Left to Solve repeated-factor research fork PR #7",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7"
+      },
+      {
         "label": "LemmaPilot repeated-factor research PR #29",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/29"
+      },
+      {
+        "label": "Pinned Lean kernel check of the repeated-factor equivalence",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal"
       },
       {
         "label": "Related Left to Solve PR #251049",

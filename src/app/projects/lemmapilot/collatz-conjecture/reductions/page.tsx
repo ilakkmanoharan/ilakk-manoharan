@@ -70,7 +70,7 @@ const data = archive as {
 
 const project = "/projects/lemmapilot/collatz-conjecture";
 const assets = "/lemmapilot/collatz-research-dossier";
-const consolidatedPublicationLinks: Reference[] = [{"label": "SciLayer preprint", "url": "https://sci-layer.vercel.app/articles/collatz-research-record"}, {"label": "Zenodo version DOI", "url": "https://doi.org/10.5281/zenodo.25143332"}, {"label": "Collatz Conjecture Challenge", "url": "https://ccchallenge.org/#Manoharan2026v"}, {"label": "alphaXiv AI Track", "url": "https://www.alphaxiv.org/abs/2612.collatz-research-record"}];
+const consolidatedPublicationLinks: Reference[] = [{"label": "Version 2 on SciLayer", "url": "https://sci-layer.vercel.app/articles/collatz-research-record"}, {"label": "Zenodo version 1 DOI", "url": "https://doi.org/10.5281/zenodo.25143332"}, {"label": "CCC version 1 record", "url": "https://ccchallenge.org/#Manoharan2026v"}, {"label": "Version 1 on alphaXiv", "url": "https://www.alphaxiv.org/abs/2612.collatz-research-record"}];
 const allPrs = data.pullRequests.length;
 const leftToSolvePrs = data.pullRequests.filter((entry) => entry.venue === "Left to Solve").length;
 
@@ -319,7 +319,7 @@ export default function CollatzReductionsPage() {
             <ul className="divide-y divide-border rounded-2xl border border-border">
               <li id="consolidated-paper-publications" className="space-y-2 px-5 py-4">
                 <h3 className="font-heading text-lg font-semibold">The Collatz Research Record: Reductions, Formal Proofs, and Residue-Affine Dynamics</h3>
-                <p className="text-sm leading-6 text-muted-foreground">The 156-page preprint consolidates the Collatz reductions, checked Lean declarations, 59-map atlas, and publication record. Universal Collatz convergence remains open.</p>
+                <p className="text-sm leading-6 text-muted-foreground">The 162-page second edition adds the odd-count deadline, harmonic certificate, and survivor-energy characterization to the consolidated reductions, Lean evidence, and 59-map atlas. Universal Collatz convergence remains open.</p>
                 <References links={consolidatedPublicationLinks} />
               </li>
               {data.papers.map((paper) => (

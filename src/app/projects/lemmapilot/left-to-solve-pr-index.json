@@ -899,7 +899,13 @@
           "label": "Lean-verified depth-15 preprint",
           "href": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions",
+            "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 291916,
@@ -909,7 +915,13 @@
           "label": "LemmaPilot companion PR #27",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions",
+            "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 291789,
@@ -919,7 +931,13 @@
           "label": "Original exact-proof PR #265230",
           "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/syracuse-inverse-word-source-injection",
+            "title": "A Shorter Lean Proof of Syracuse Inverse-Word Source Injection",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 291754,
@@ -929,7 +947,13 @@
           "label": "LemmaPilot companion PR #26",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions",
+            "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 291503,
@@ -939,7 +963,13 @@
           "label": "LemmaPilot companion PR #28",
           "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions",
+            "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 277443,
@@ -1069,6 +1099,11 @@
             "href": "https://sci-layer.vercel.app/articles/collatz-tail-density-equivalence",
             "title": "An Odd-Density Criterion for Collatz Convergence",
             "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions",
+            "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+            "relationship": "paper"
           }
         ]
       },
@@ -1248,7 +1283,13 @@
           "label": "OEIS problem reference",
           "href": "https://oeis.org/A374464"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/oeis-a374464-squarefree-members",
+            "title": "The Squarefree Members of OEIS A374464",
+            "relationship": "paper"
+          }
+        ]
       }
     ]
   },
@@ -1278,7 +1319,13 @@
           "label": "Beal residue research",
           "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
         },
-        "relatedPapers": []
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction",
+            "title": "A Lean-Checked Modulo-16 Reduction for the Fourth-Power Branch of Beal’s Conjecture",
+            "relationship": "paper"
+          }
+        ]
       },
       {
         "number": 248456,

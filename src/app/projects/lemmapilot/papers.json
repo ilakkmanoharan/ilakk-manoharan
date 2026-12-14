@@ -1,5 +1,121 @@
 [
   {
+    "title": "Exact reductions for ordinary Collatz orbits using descent, harmonic bounds, and parity counts",
+    "summary": "Three exact registered reductions for ordinary Collatz orbits use finite survivor exhaustion, harmonic prefix bounds, and a refinement of five cofactor residue classes. The paper also states the four-block escape question and identifies which hypotheses remain open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/ordinary-collatz-exact-reductions/ordinary-collatz-exact-reductions.pdf"
+      },
+      {
+        "label": "Left to Solve PR #291754",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      },
+      {
+        "label": "Left to Solve PR #291916",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291916"
+      },
+      {
+        "label": "Left to Solve PR #248096",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+      },
+      {
+        "label": "Left to Solve PR #291503",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291503"
+      },
+      {
+        "label": "Left to Solve PR #291923",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291923"
+      },
+      {
+        "label": "Earlier analytic preprint",
+        "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+      },
+      {
+        "label": "Four-block progression rigidity",
+        "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+      },
+      {
+        "label": "Collatz Conjecture Challenge",
+        "href": "https://ccchallenge.org/#Manoharan2026-12-14"
+      }
+    ]
+  },
+  {
+    "title": "A Shorter Lean Proof of Syracuse Inverse-Word Source Injection",
+    "summary": "An affine recurrence turns admissible odd-to-odd Syracuse words into distinct integer predecessors with unchanged rational weight. The exact Lean proof is 31.4 percent shorter under Left to Solve's measure. The required existence of sufficiently large families remains a separate registered problem.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/syracuse-inverse-word-source-injection"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/syracuse-inverse-word-source-injection/syracuse-inverse-word-source-injection.pdf"
+      },
+      {
+        "label": "Left to Solve PR #291789",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291789"
+      },
+      {
+        "label": "Earlier exact proof and attribution",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+      },
+      {
+        "label": "Collatz Conjecture Challenge",
+        "href": "https://ccchallenge.org/#Manoharan2026-12-14b"
+      }
+    ]
+  },
+  {
+    "title": "A Lean-Checked Modulo-16 Reduction for the Fourth-Power Branch of Beal’s Conjecture",
+    "summary": "A Lean-checked reduction of the primitive sum-to-fourth-power Beal branch specifies residues modulo 16 for three parity cases, including the cubic exception. The three resulting exclusions are explicit hypotheses.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/beal-mod16-fourth-power-reduction"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/beal-mod16-fourth-power-reduction/beal-mod16-fourth-power-reduction.pdf"
+      },
+      {
+        "label": "Left to Solve PR #291799",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+      },
+      {
+        "label": "Earlier Beal residue certificates",
+        "href": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+      }
+    ]
+  },
+  {
+    "title": "The Squarefree Members of OEIS A374464",
+    "summary": "The squarefree members of OEIS A374464 are exactly 1, 2, 3 and 6. A conditional finiteness reduction records the remaining prime-divisor bound and the role of Bang-Zsigmondy.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/oeis-a374464-squarefree-members"
+      },
+      {
+        "label": "PDF",
+        "href": "https://sci-layer.vercel.app/papers/oeis-a374464-squarefree-members/oeis-a374464-squarefree-members.pdf"
+      },
+      {
+        "label": "Left to Solve PR #188764",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/188764"
+      },
+      {
+        "label": "OEIS A374464",
+        "href": "https://oeis.org/A374464"
+      }
+    ]
+  },
+  {
     "title": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
     "summary": "Exact odd-to-odd affine and halving-block formulas give explicit cutoff tests for surviving starts. The paper compares the accelerated budget with the registered ordinary-time test and identifies the hypotheses still open. Lean 4.33.1 checked eight declarations in Codespaces.",
     "links": [

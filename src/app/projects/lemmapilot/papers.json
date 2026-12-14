@@ -16,6 +16,22 @@
         "href": "https://sci-layer.vercel.app/papers/arithmetic-geometry-collatz-dynamics/arithmetic-geometry-collatz-dynamics.tex"
       },
       {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213063"
+      },
+      {
         "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
         "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
       },
@@ -40,6 +56,22 @@
       {
         "label": "Complete LaTeX manuscript",
         "href": "https://sci-layer.vercel.app/papers/tensor-powers-polynomial-energies-descent/tensor-powers-polynomial-energies-descent.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213279"
       },
       {
         "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
@@ -78,6 +110,22 @@
       {
         "label": "Pinned Lean kernel check of the repeated-factor equivalence",
         "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/a47cece6a9dbeb56246a1bb09023f5aa5865212c/research/residue-affine-repeated-factors/Formal"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213277"
       },
       {
         "label": "Related Left to Solve PR #251049",
@@ -180,6 +228,10 @@
         "href": "https://sci-layer.vercel.app/papers/fractal-structure-exceptional-trajectories/fractal-structure-exceptional-trajectories.tex"
       },
       {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213304"
+      },
+      {
         "label": "LemmaPilot prior ternary expanding-block research PR #8",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8"
       },
@@ -218,6 +270,22 @@
         "href": "https://sci-layer.vercel.app/papers/formal-certificate-architecture-residue-affine-descent/formal-certificate-architecture-residue-affine-descent.tex"
       },
       {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213317"
+      },
+      {
         "label": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
         "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures"
       },
@@ -242,6 +310,22 @@
       {
         "label": "Complete LaTeX manuscript",
         "href": "https://sci-layer.vercel.app/papers/periodic-orbits-residue-affine-zeta/periodic-orbits-residue-affine-zeta.tex"
+      },
+      {
+        "label": "Left to Solve research fork PR #8",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+      },
+      {
+        "label": "LemmaPilot descent foundations PR #32",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32"
+      },
+      {
+        "label": "Pinned Lean source and axiom report for the foundations",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/29474376dda155ded3d9245fa5822212b6aa12b6/research/tensor-geometry-descent-foundations"
+      },
+      {
+        "label": "Zenodo DOI",
+        "href": "https://doi.org/10.5281/zenodo.25213328"
       },
       {
         "label": "Prior least-period formalization",

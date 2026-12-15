@@ -768,6 +768,22 @@
     "href": "https://github.com/ilakkmanoharan/open-math-agents/pulls?q=is%3Apr+author%3Ailakkmanoharan",
     "entries": [
       {
+        "number": 14,
+        "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
+        "status": "Open · supporting research in the public fork",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14/commits/5d524b7bebf29077cbabb9810515fa02963eab81"
+          },
+          {
+            "label": "LemmaPilot research PR #35 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/35"
+          }
+        ]
+      },
+      {
         "number": 13,
         "title": "Hilbert octant research: formalize the full strict initial basin",
         "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",

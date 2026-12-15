@@ -53,6 +53,7 @@ export default async function LemmaPilotPage() {
           </Link>
         </p>
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
+          <a className="font-semibold underline underline-offset-4" href="#product-demo">Product demo</a>
           <a className="underline underline-offset-4" href="#left-to-solve-prs">Pull requests</a>
           <a className="underline underline-offset-4" href="/lemmapilot/master-list.html">Research master list</a>
           <Link className="underline underline-offset-4" href={base + "/papers"}>Papers</Link>
@@ -61,6 +62,26 @@ export default async function LemmaPilotPage() {
           <Link className="underline underline-offset-4" href={base + "/collatz-conjecture#experimental-cycle-conjectures"}>Experimental cycle conjectures</Link>
         </nav>
       </header>
+      <section id="product-demo" className="mt-8 scroll-mt-24 rounded-xl border p-5" aria-labelledby="product-demo-heading">
+        <h2 id="product-demo-heading" className="font-heading text-2xl font-semibold">Product demo</h2>
+        <p id="product-demo-description" className="mt-2 max-w-3xl text-muted-foreground">
+          See the Collatz explorer, a Lean-checked proof composition, and a preview of the planned color-coded proof maps.
+        </p>
+        <video
+          className="mt-4 aspect-video w-full rounded-lg bg-black"
+          controls
+          playsInline
+          preload="metadata"
+          aria-labelledby="product-demo-heading"
+          aria-describedby="product-demo-description"
+        >
+          <source src="/lemmapilot/lemmapilot-demo.mp4" type="video/mp4" />
+          <a href="/lemmapilot/lemmapilot-demo.mp4">Watch the LemmaPilot demo (MP4)</a>
+        </video>
+        <a className="mt-3 inline-block font-medium underline underline-offset-4" href="/lemmapilot/lemmapilot-demo.mp4" download>
+          Download the demo (MP4)
+        </a>
+      </section>
       <section className="mt-8 rounded-xl border p-5" aria-labelledby="pnp-proof-catalogue">
         <h2 id="pnp-proof-catalogue" className="font-heading text-2xl font-semibold">
           Lean-verified P versus NP research

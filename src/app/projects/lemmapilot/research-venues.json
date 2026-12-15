@@ -1135,6 +1135,22 @@
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
           }
         ]
+      },
+      {
+        "number": 6534,
+        "title": "Add finite Collatz parity itineraries and descent certificates roadmap",
+        "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534",
+        "status": "Roadmap proposal open for review. The six prototype statements elaborate on the pinned toolchain.",
+        "links": [
+          {
+            "label": "Left to Solve affine parity source #288015",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/288015"
+          },
+          {
+            "label": "Left to Solve finite window source #289230",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+          }
+        ]
       }
     ]
   },
@@ -1168,24 +1184,45 @@
     "id": "cslib-frontier",
     "name": "CSLib Frontier",
     "href": "https://github.com/cslib-community/cslib-frontier",
-    "note": "The selector-cache lower bound proposal is open for scope and interface review.",
+    "note": "The first selector-residual theorem is open for review. The cache-cardinality bound remains a later milestone.",
     "links": [
       {
         "label": "Exponential selector-cache size under CNF variable renaming · #17405",
         "href": "https://github.com/cslib-community/cslib-frontier/issues/17405"
       }
     ],
-    "entries": []
+    "entries": [
+      {
+        "number": 17580,
+        "title": "Distinguish anchored selector residuals under renaming",
+        "href": "https://github.com/cslib-community/cslib-frontier/pull/17580",
+        "status": "Open. Focused Codespaces build and kernel axiom audit passed.",
+        "links": [
+          {
+            "label": "Maintainer-scoped milestone #17405",
+            "href": "https://github.com/cslib-community/cslib-frontier/issues/17405"
+          },
+          {
+            "label": "Lean proof and generated import",
+            "href": "https://github.com/cslib-community/cslib-frontier/pull/17580/files"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "open-collatz",
     "name": "Open Collatz",
     "href": "https://github.com/bruscaj/open-collatz",
-    "note": "The finite odd-count criterion is open for independent review.",
+    "note": "The finite odd-count descent criterion and coded-seed stopping-time theorem are open for independent review.",
     "links": [
       {
         "label": "Finite odd-count criterion for strict Collatz descent · #152",
         "href": "https://github.com/bruscaj/open-collatz/issues/152"
+      },
+      {
+        "label": "Exact ordinary stopping time for a coded Collatz seed · #153",
+        "href": "https://github.com/bruscaj/open-collatz/issues/153"
       }
     ],
     "entries": []
@@ -1235,5 +1272,51 @@
         ]
       }
     ]
+  },
+  {
+    "id": "mathlib-research-fork",
+    "name": "Mathlib research fork",
+    "href": "https://github.com/ilakkmanoharan/mathlib4/pulls?q=is%3Apr+author%3Ailakkmanoharan",
+    "entries": [
+      {
+        "number": 1,
+        "title": "Review the synchronized Collatz Archive port",
+        "href": "https://github.com/ilakkmanoharan/mathlib4/pull/1",
+        "status": "Open draft",
+        "links": [
+          {
+            "label": "Pinned Archive port",
+            "href": "https://github.com/ilakkmanoharan/mathlib4/commit/100272a9b92fa26049590d3ef4dab6530e147050"
+          }
+        ]
+      }
+    ],
+    "note": "Drafts in the author’s research fork.",
+    "links": []
+  },
+  {
+    "id": "palomar-source",
+    "name": "Palomar source package",
+    "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window",
+    "entries": [
+      {
+        "number": 1,
+        "title": "Prepare a synchronized Collatz quota and stopping-time submission",
+        "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1",
+        "status": "Open draft",
+        "links": [
+          {
+            "label": "Pinned source package",
+            "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window/commit/fdcf2bbf1e04a9a98b50817429173f0a1a8bf4d9"
+          },
+          {
+            "label": "Mechanical preflight",
+            "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window/actions/runs/49669433940"
+          }
+        ]
+      }
+    ],
+    "note": "The source PR prepares a package for Palomar review.",
+    "links": []
   }
 ]

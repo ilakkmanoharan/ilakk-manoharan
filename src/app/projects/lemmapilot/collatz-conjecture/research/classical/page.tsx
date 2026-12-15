@@ -212,8 +212,9 @@ export default function ClassicalCollatzPage() {
               </div>
             ))}
           </Section>
-          <Section id="mathlib" title="Mathlib submissions and candidates">
-            <Prose>Each submission lists the part of the research it formalizes and the underlying publication. A staged branch has a checked patch ready for contributor review.</Prose>
+          <Section id="mathlib" title="Mathlib submissions">
+            <Prose>Mathlib closed these submissions without merging them. The Lean build results, exact declarations, and paper links remain available in the entries below.</Prose>
+            <References links={[{ label: "Mathlib maintainer’s closure explanation", url: "https://github.com/leanprover-community/mathlib4/pull/47400#issuecomment-7734870849" }]} />
             <div className="space-y-2.5">
               {data.mathlib.filter((entry) => entry.track !== "fractal").map((entry) => <MathlibRecord key={entry.id} entry={entry} />)}
             </div>

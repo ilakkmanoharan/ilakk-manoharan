@@ -1,6 +1,6 @@
 {
   "title": "Fractal-inspired Collatz cycle-entry conjectures",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "numberingSource": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
   "author": {
     "name": "Ilakkuvaselvi Manoharan",
@@ -20,7 +20,7 @@
     "withMapSpecificReduction": 29,
     "withoutSeparateMapSpecificReduction": 30,
     "completeUniversalLeanProofs": 0,
-    "listedLeanDeclarations": 135
+    "listedLeanDeclarations": 139
   },
   "notes": [
     "Rules 1–29 preserve the original catalogue numbering. Rules 30–59 are the published follow-up atlas entries.",
@@ -58,7 +58,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Generic forward implication for a well-founded relation, without any map-specific descent premise."
         }
       ]
@@ -107,7 +107,7 @@
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "General integer residue-word equivalence under nonzero modulus and coprime difference scaling."
         }
       ]
@@ -2068,6 +2068,51 @@
       "commit": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
       "status": "Lean checked",
       "lean": "theorem catalogue_basin (n : ℕ) (hn : 0 < n) (hupper : n < 8 ^ 18 - 15) :\n    ∃ k : ℕ, Fractal59.iterate Fractal59.rule30.step k n ∈ Fractal59.rule30.cycle"
+    },
+    "pow_mul_eq_pow_mul_add_weighted_sum_of_mul_succ_eq": {
+      "declaration": "pow_mul_eq_pow_mul_add_weighted_sum_of_mul_succ_eq",
+      "scope": "Weighted expansion of a cleared affine recurrence.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "https://github.com/ilakkmanoharan/mathlib4/blob/2b80752a347ca9b989681c4f9f0d8054ec82ac6c/Mathlib/Algebra/Ring/GeomSum.lean",
+      "pr": "https://github.com/leanprover-community/mathlib4/pull/47394",
+      "version": "Lean 4.37.0-rc2",
+      "commit": "2b80752a347ca9b989681c4f9f0d8054ec82ac6c",
+      "status": "Lean checked",
+      "lean": "lemma pow_mul_eq_pow_mul_add_weighted_sum_of_mul_succ_eq\n    {R : Type*} [CommSemiring R] (a d : R) (u c : ℕ → R) (n : ℕ)\n    (h : ∀ i < n, d * u (i + 1) = a * u i + c i) :\n    d ^ n * u n = a ^ n * u 0 + ∑ i ∈ range n, a ^ (n - 1 - i) * d ^ i * c i"
+    },
+    "Int.midpoint_preserved_of_bounded_corrections": {
+      "declaration": "Int.midpoint_preserved_of_bounded_corrections",
+      "scope": "The three updated states and their corrections each preserve the midpoint identity.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "https://github.com/ilakkmanoharan/mathlib4/blob/dbb99becca71a10683bd1075b517797eca1c0ab9/Mathlib/Algebra/Order/Group/Unbundled/Int.lean",
+      "pr": "https://github.com/leanprover-community/mathlib4/pull/47395",
+      "version": "Lean 4.37.0-rc2",
+      "commit": "dbb99becca71a10683bd1075b517797eca1c0ab9",
+      "status": "Lean checked",
+      "lean": "theorem midpoint_preserved_of_bounded_corrections\n    {P Q lo hi a b c a' b' c' da db dc : ℤ}\n    (hwidth : 2 * (hi - lo) < Q)\n    (hmid : a + c = 2 * b)\n    (ha : Q * a' = P * a + da)\n    (hb : Q * b' = P * b + db)\n    (hc : Q * c' = P * c + dc)\n    (hda : lo ≤ da ∧ da ≤ hi)\n    (hdb : lo ≤ db ∧ db ≤ hi)\n    (hdc : lo ≤ dc ∧ dc ≤ hi) :\n    a' + c' = 2 * b' ∧ da + dc = 2 * db"
+    },
+    "HilbertOctant.exists_iterate_mem_cycle_of_lt": {
+      "declaration": "HilbertOctant.exists_iterate_mem_cycle_of_lt",
+      "scope": "Exact strong-induction proof for the strict initial interval.",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "https://github.com/ilakkmanoharan/mathlib4/blob/b71ed9ea14e774ee285e04c5d7862104b9a6c192/Archive/HilbertOctant.lean",
+      "pr": "https://github.com/leanprover-community/mathlib4/pull/47398",
+      "version": "Lean 4.37.0-rc2",
+      "commit": "b71ed9ea14e774ee285e04c5d7862104b9a6c192",
+      "status": "Lean checked",
+      "lean": "theorem exists_iterate_mem_cycle_of_lt (n : ℕ) (hn : 0 < n)\n    (hupper : n < 8 ^ 18 - 15) : ∃ t : ℕ, step^[t] n ∈ ([1, 3, 8] : List ℕ)"
     }
   },
   "entries": [
@@ -2186,7 +2231,7 @@
             {
               "number": 47373,
               "url": "https://github.com/leanprover-community/mathlib4/pull/47373",
-              "status": "Open PR",
+              "status": "Closed without merge",
               "scope": "Exact trace and least period, plus separate finite-block results."
             }
           ]
@@ -2211,7 +2256,7 @@
             {
               "number": 47373,
               "url": "https://github.com/leanprover-community/mathlib4/pull/47373",
-              "status": "Open PR",
+              "status": "Closed without merge",
               "scope": "Exact conditional four-step descent and seed-4 exception."
             }
           ]
@@ -2401,19 +2446,19 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         },
         {
           "number": 47373,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47373",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Exact ternary seven-cycle, least period, and conditional four-step descent with its exception at 4. Universal entry remains open."
         }
       ],
@@ -2537,13 +2582,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -2669,13 +2714,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -2806,13 +2851,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -2949,13 +2994,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -3088,13 +3133,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -3229,13 +3274,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -3378,13 +3423,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -3509,7 +3554,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -3640,13 +3685,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -3801,7 +3846,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -3920,7 +3965,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -4036,7 +4081,8 @@
             "hilbert_seven_offset_tracks_residue",
             "hilbert_seven_floor_equivalence",
             "hilbert_seven_restricted_floor",
-            "hilbert_seven_original_seed_lower_bound"
+            "hilbert_seven_original_seed_lower_bound",
+            "pow_mul_eq_pow_mul_add_weighted_sum_of_mul_succ_eq"
           ],
           "papers": [
             {
@@ -4059,7 +4105,7 @@
             {
               "number": 47394,
               "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
-              "status": "Open PR",
+              "status": "Closed without merge",
               "scope": "Weighted finite-sum formula for cleared affine recurrences with varying corrections, with a Lean-checked fixed-seven Hilbert curve specialization."
             }
           ]
@@ -4101,7 +4147,8 @@
             "hilbert_seven_midpoint_step",
             "hilbert_seven_three_shift_coefficient",
             "hilbert_seven_affine_digit_relation",
-            "hilbert_seven_affine_slope"
+            "hilbert_seven_affine_slope",
+            "Int.midpoint_preserved_of_bounded_corrections"
           ],
           "papers": [
             {
@@ -4114,7 +4161,7 @@
             {
               "number": 47395,
               "url": "https://github.com/leanprover-community/mathlib4/pull/47395",
-              "status": "Open PR",
+              "status": "Closed without merge",
               "scope": "Midpoint preservation under bounded integer corrections, with the fixed-seven Hilbert midpoint step checked as a specialization."
             }
           ]
@@ -4201,19 +4248,19 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47394,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Weighted finite-sum formula for cleared affine recurrences with varying corrections, with a Lean-checked fixed-seven Hilbert curve specialization."
         },
         {
           "number": 47395,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47395",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Midpoint preservation under bounded integer corrections, with the fixed-seven Hilbert midpoint step checked as a specialization."
         }
       ],
@@ -4337,13 +4384,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -4476,7 +4523,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -4609,7 +4656,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -4742,7 +4789,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -4883,7 +4930,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -5038,7 +5085,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -5175,7 +5222,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -5321,13 +5368,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -5471,7 +5518,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -5616,7 +5663,7 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         }
       ],
@@ -5736,13 +5783,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -5872,13 +5919,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -5996,13 +6043,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -6150,13 +6197,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -6310,13 +6357,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -6475,13 +6522,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -6589,7 +6636,8 @@
           "scope": "Lean 4.33.1 verifies that every seed 0 < n < 8¹⁸ − 15 enters 1 → 3 → 8 → 1 under the exact published rule 30. The proof uses initial 8-adic orders at most 17 and strict descent at block returns.",
           "status": "Lean checked · Strict interval",
           "proofIds": [
-            "HilbertOctant.catalogue_basin"
+            "HilbertOctant.catalogue_basin",
+            "HilbertOctant.exists_iterate_mem_cycle_of_lt"
           ],
           "papers": [
             {
@@ -6607,7 +6655,7 @@
             {
               "number": 47398,
               "url": "https://github.com/leanprover-community/mathlib4/pull/47398",
-              "status": "Open PR",
+              "status": "Closed without merge",
               "scope": "Mathlib Archive port of the strict initial basin for 0 < n < 8¹⁸ − 15, checked in Codespaces with Lean 4.37.0-rc2."
             }
           ]
@@ -6655,13 +6703,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47398,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47398",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Mathlib Archive port of the strict initial basin for 0 < n < 8¹⁸ − 15, checked in Codespaces with Lean 4.37.0-rc2."
         }
       ],
@@ -6780,13 +6828,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -6932,13 +6980,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7060,13 +7108,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7180,13 +7228,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7301,13 +7349,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7425,13 +7473,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7558,13 +7606,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7678,13 +7726,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7798,13 +7846,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -7918,13 +7966,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8038,13 +8086,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8158,13 +8206,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8277,13 +8325,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8396,13 +8444,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8515,13 +8563,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8634,13 +8682,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8753,13 +8801,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8872,13 +8920,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -8991,13 +9039,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -9110,13 +9158,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -9229,13 +9277,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -9370,13 +9418,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -9508,13 +9556,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -9662,13 +9710,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -9825,13 +9873,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -9962,13 +10010,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -10096,13 +10144,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -10215,13 +10263,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],
@@ -10351,13 +10399,13 @@
         {
           "number": 47363,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
         },
         {
           "number": 47372,
           "url": "https://github.com/leanprover-community/mathlib4/pull/47372",
-          "status": "Open PR",
+          "status": "Closed without merge",
           "scope": "Finite-prefix congruence lemma applicable to this map because its multipliers are units."
         }
       ],

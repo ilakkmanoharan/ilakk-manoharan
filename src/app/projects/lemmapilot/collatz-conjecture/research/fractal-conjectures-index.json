@@ -4095,7 +4095,14 @@
               "relationship": "paper"
             }
           ],
-          "mathlib": []
+          "mathlib": [
+            {
+              "number": 47395,
+              "url": "https://github.com/leanprover-community/mathlib4/pull/47395",
+              "status": "Open PR",
+              "scope": "Midpoint preservation under bounded integer corrections, with the fixed-seven Hilbert midpoint step checked as a specialization."
+            }
+          ]
         }
       ],
       "proofIds": [
@@ -4187,6 +4194,12 @@
           "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
           "status": "Open PR",
           "scope": "Weighted finite-sum formula for cleared affine recurrences with varying corrections, with a Lean-checked fixed-seven Hilbert curve specialization."
+        },
+        {
+          "number": 47395,
+          "url": "https://github.com/leanprover-community/mathlib4/pull/47395",
+          "status": "Open PR",
+          "scope": "Midpoint preservation under bounded integer corrections, with the fixed-seven Hilbert midpoint step checked as a specialization."
         }
       ],
       "computationalEvidence": {

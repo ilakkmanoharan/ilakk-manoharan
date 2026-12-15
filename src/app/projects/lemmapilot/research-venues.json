@@ -12,6 +12,18 @@
     ],
     "entries": [
       {
+        "number": 37,
+        "title": "Archive 104 checker intake decisions and modular follow-up proofs",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/37",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Public 104-PR checker intake audit",
+            "href": "/lemmapilot/checker-intake-2026-12-15.md"
+          }
+        ]
+      },
+      {
         "number": 36,
         "title": "Archive 104 Left to Solve PRs and 13 companion fork PRs",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/36",
@@ -1124,7 +1136,7 @@
         "number": 6528,
         "title": "Specify boundary agreement for CNF restriction",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6528",
-        "status": "Roadmap amendment open for code-owner review. Roadmap CI passed.",
+        "status": "Roadmap amendment open for code-owner review. Roadmap CI and the separate native Lean proof build passed.",
         "links": [
           {
             "label": "Pinned Lean proof of the list-based version",
@@ -1156,7 +1168,7 @@
         "number": 6541,
         "title": "Specify a large prime divisor of an odd prime-power divisor sum",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541",
-        "status": "Roadmap amendment open for review.",
+        "status": "Roadmap amendment open for review. Hosted CI requires workflow approval. The separate one-file proof checked in Codespaces.",
         "links": [
           {
             "label": "Merged OEIS A374464 parent reduction #188764",
@@ -1172,7 +1184,7 @@
         "number": 6543,
         "title": "Specify a finite escape bound for circle multiplication",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6543",
-        "status": "Roadmap amendment open for review.",
+        "status": "Roadmap amendment open for review. Hosted CI requires workflow approval. The separate one-file proof checked in Codespaces.",
         "links": [
           {
             "label": "Left to Solve Lonely Runner research #251064",

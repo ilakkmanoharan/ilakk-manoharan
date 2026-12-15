@@ -26,7 +26,7 @@ export default function FractalConjecturesPage() {
         <div className="space-y-3">
           <Prose>Universal cycle entry remains open for all {atlasCoverage.open} maps. The catalogue distinguishes shared conditional reductions, map-specific results, and bounded computation.</Prose>
           <References links={[
-            { label: "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures", url: "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-conjectures" },
+            { label: "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures", url: "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures" },
             { label: "Collatz and the Shape of a Loop", url: "/books/collatz-and-the-shape-of-a-loop.html" },
           ]} />
         </div>

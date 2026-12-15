@@ -768,6 +768,26 @@
     "href": "https://github.com/ilakkmanoharan/open-math-agents/pulls?q=is%3Apr+author%3Ailakkmanoharan",
     "entries": [
       {
+        "number": 13,
+        "title": "Hilbert octant research: formalize the full strict initial basin",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+        "status": "Open · Lean 4.33.1 checked the strict basin below 8¹⁸ − 15",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13/commits/ae8392bab1925d263d6b64cdedd569e4f4f83ff7"
+          },
+          {
+            "label": "Left to Solve catalogue proposal #273327",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/273327"
+          },
+          {
+            "label": "Mathlib Archive adaptation #47398",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47398"
+          }
+        ]
+      },
+      {
         "number": 12,
         "title": "Collatz research: certify arbitrarily long residue representative plateaus",
         "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12",

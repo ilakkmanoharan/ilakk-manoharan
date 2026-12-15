@@ -22,8 +22,8 @@ export const researchVenueGroups: ResearchVenue[] = researchVenues;
 export function ResearchVenueIndex() {
   return (
     <section id="research-venues" className="mt-12 scroll-mt-24" aria-labelledby="research-venues-heading">
-      <h2 id="research-venues-heading" className="font-heading text-2xl font-semibold">Pull requests by venue</h2>
-      <nav aria-label="Pull request venues" className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+      <h2 id="research-venues-heading" className="font-heading text-2xl font-semibold">Research submissions by venue</h2>
+      <nav aria-label="Research venues" className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
         {researchVenueGroups.map(({ id, name }) => (
           <a key={id} className="underline underline-offset-4" href={`#${id}`}>{name}</a>
         ))}

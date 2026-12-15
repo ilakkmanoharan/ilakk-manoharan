@@ -655,7 +655,7 @@
     "id": "tau-ceti",
     "name": "Tau Ceti",
     "href": "https://github.com/TauCetiProject/TauCeti",
-    "note": "New formalizations require a specific roadmap target. No submissions are on record.",
+    "note": "New formalizations require a specific roadmap target. The closest reviewed milestones already have implementations, so there is no LemmaPilot submission on record.",
     "links": [
       {
         "label": "Tau Ceti contribution rules",
@@ -673,6 +673,45 @@
       {
         "label": "Contributor approval request #44",
         "href": "https://github.com/merely-true/merely-true/issues/44"
+      }
+    ],
+    "entries": []
+  },
+  {
+    "id": "cslib",
+    "name": "CSLib",
+    "href": "https://github.com/leanprover/cslib",
+    "note": "The CNF boundary-agreement proposal is open for scope and interface review.",
+    "links": [
+      {
+        "label": "Boundary agreement under CNF restriction · #1351",
+        "href": "https://github.com/leanprover/cslib/issues/1351"
+      }
+    ],
+    "entries": []
+  },
+  {
+    "id": "cslib-frontier",
+    "name": "CSLib Frontier",
+    "href": "https://github.com/cslib-community/cslib-frontier",
+    "note": "The selector-cache lower bound proposal is open for scope and interface review.",
+    "links": [
+      {
+        "label": "Exponential selector-cache size under CNF variable renaming · #17405",
+        "href": "https://github.com/cslib-community/cslib-frontier/issues/17405"
+      }
+    ],
+    "entries": []
+  },
+  {
+    "id": "open-collatz",
+    "name": "Open Collatz",
+    "href": "https://github.com/bruscaj/open-collatz",
+    "note": "The finite odd-count criterion is open for independent review.",
+    "links": [
+      {
+        "label": "Finite odd-count criterion for strict Collatz descent · #152",
+        "href": "https://github.com/bruscaj/open-collatz/issues/152"
       }
     ],
     "entries": []

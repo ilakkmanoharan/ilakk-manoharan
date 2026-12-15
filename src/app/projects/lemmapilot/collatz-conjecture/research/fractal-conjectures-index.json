@@ -6525,14 +6525,19 @@
         {
           "id": "hilbert-octant-initial-basin",
           "title": "Hilbert octant bounded basin",
-          "scope": "The block-return proof establishes cycle entry for every seed 1 ≤ n < 8¹⁸ − 15. It handles initial 8-adic orders at most 17. The first block at the boundary seed grows, and a separate exact computation reaches the cycle from that seed after 55 steps.",
-          "status": "Paper proof on the stated interval",
+          "scope": "The block-return proof establishes cycle entry for every seed 1 ≤ n < 8¹⁸ − 15 and covers initial 8-adic orders at most 17. Lean 4.33.1 verifies that the first block at n = 8¹⁸ − 15 grows and that this boundary seed first enters the cycle at iterate 55. Together these results give cycle entry for every seed 1 ≤ n ≤ 8¹⁸ − 15.",
+          "status": "Paper proof below the boundary · Lean-checked boundary",
           "proofIds": [],
           "papers": [
             {
               "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
               "url": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
               "relationship": "paper"
+            },
+            {
+              "title": "Hilbert octant boundary research PR #9",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+              "relationship": "research PR"
             }
           ],
           "mathlib": []
@@ -6548,6 +6553,11 @@
           "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
           "url": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
           "relationship": "paper"
+        },
+        {
+          "title": "Hilbert octant boundary research PR #9",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+          "relationship": "research PR"
         }
       ],
       "mathematicalStatus": "Open",

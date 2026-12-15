@@ -49,7 +49,9 @@ export default function CollatzConjecturePage() {
             <a className="underline underline-offset-4" href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a>
           </p>
           <nav aria-label="Paper and verification files" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
-            <Link className="font-semibold underline decoration-emerald-600/60 underline-offset-4" href="/projects/lemmapilot/collatz-conjecture/reductions">Reductions, hypotheses, and proofs</Link>
+            <Link className="font-semibold underline decoration-emerald-600/60 underline-offset-4" href="/projects/lemmapilot/collatz-conjecture/research/classical">Classical reductions and Lean proofs</Link>
+            <Link className="font-semibold underline decoration-emerald-600/60 underline-offset-4" href="/projects/lemmapilot/collatz-conjecture/research/fractal">Fractal-inspired conjectures</Link>
+            <Link className="underline underline-offset-4" href="/projects/lemmapilot/collatz-conjecture/reductions">Full research dossier</Link>
             <a className="underline underline-offset-4" href={paper}>SciLayer article</a>
             <a className="underline underline-offset-4" href={pdf}>Paper (PDF)</a>
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>

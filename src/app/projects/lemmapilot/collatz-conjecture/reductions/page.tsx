@@ -215,6 +215,10 @@ export default function CollatzReductionsPage() {
           <strong>Ilakkuvaselvi Manoharan</strong> · Independent Researcher, Naperville, Illinois, USA ·{" "}
           <a className={textLink} href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a>
         </p>
+        <nav aria-label="Modular research tracks" className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <Link className={textLink} href={`${project}/research/classical`}>Classical reductions, hypotheses, and proofs</Link>
+          <Link className={textLink} href={`${project}/research/fractal`}>Individual fractal conjectures</Link>
+        </nav>
         <nav aria-label="Read the consolidated paper" className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm">
           <a href={`${assets}/paper.html`} className="rounded-lg bg-emerald-800 px-4 py-2.5 font-semibold text-white shadow-sm transition-colors hover:bg-emerald-900 dark:bg-emerald-300 dark:text-emerald-950 dark:hover:bg-emerald-200">Read the consolidated paper</a>
           <a className={textLink} href={`${assets}/collatz-research-dossier.pdf`}>PDF</a>

@@ -4040,7 +4040,14 @@
               "relationship": "Lean evidence"
             }
           ],
-          "mathlib": []
+          "mathlib": [
+            {
+              "number": 47394,
+              "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
+              "status": "Open PR",
+              "scope": "Weighted finite-sum formula for cleared affine recurrences with varying corrections, with a Lean-checked fixed-seven Hilbert curve specialization."
+            }
+          ]
         },
         {
           "id": "hilbert-cycle-period",
@@ -4174,6 +4181,12 @@
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
           "status": "Open PR",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
+        },
+        {
+          "number": 47394,
+          "url": "https://github.com/leanprover-community/mathlib4/pull/47394",
+          "status": "Open PR",
+          "scope": "Weighted finite-sum formula for cleared affine recurrences with varying corrections, with a Lean-checked fixed-seven Hilbert curve specialization."
         }
       ],
       "computationalEvidence": {

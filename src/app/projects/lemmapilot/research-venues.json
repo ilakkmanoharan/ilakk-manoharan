@@ -1108,7 +1108,7 @@
     "id": "tau-ceti",
     "name": "Tau Ceti",
     "href": "https://github.com/TauCetiProject/TauCeti",
-    "note": "Roadmap proposals are reviewed by Tau Ceti. A roadmap PR records a proposed formalization target. The Atlas displays the roadmap and implementation as Tau Ceti publishes them.",
+    "note": "The Atlas can show a new roadmap after its scheduled refresh. Milestones added to an existing roadmap appear after the amendment merges and the site refreshes.",
     "links": [
       {
         "label": "Tau Ceti contribution rules",
@@ -1124,7 +1124,7 @@
         "number": 6528,
         "title": "Specify boundary agreement for CNF restriction",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6528",
-        "status": "Roadmap proposal open for review",
+        "status": "Roadmap amendment open for code-owner review. Roadmap CI passed.",
         "links": [
           {
             "label": "Pinned Lean proof of the list-based version",
@@ -1140,7 +1140,7 @@
         "number": 6534,
         "title": "Add finite Collatz parity itineraries and descent certificates roadmap",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534",
-        "status": "Roadmap proposal open for review. The six prototype statements elaborate on the pinned toolchain.",
+        "status": "New roadmap proposal open for review. Hosted CI requires workflow approval. The six prototype statements elaborate on the pinned toolchain.",
         "links": [
           {
             "label": "Left to Solve affine parity source #288015",
@@ -1149,6 +1149,38 @@
           {
             "label": "Left to Solve finite window source #289230",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+          }
+        ]
+      },
+      {
+        "number": 6541,
+        "title": "Specify a large prime divisor of an odd prime-power divisor sum",
+        "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541",
+        "status": "Roadmap amendment open for review.",
+        "links": [
+          {
+            "label": "Merged OEIS A374464 parent reduction #188764",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/188764"
+          },
+          {
+            "label": "Independent exact H3 submission #298592",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/298592"
+          }
+        ]
+      },
+      {
+        "number": 6543,
+        "title": "Specify a finite escape bound for circle multiplication",
+        "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6543",
+        "status": "Roadmap amendment open for review.",
+        "links": [
+          {
+            "label": "Left to Solve Lonely Runner research #251064",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251064"
+          },
+          {
+            "label": "Pinned Lean proof of the finite escape theorem",
+            "href": "https://github.com/ilakkmanoharan/mathlib4/blob/3eae74e6a928c86b0ca67833afb8512439025c4e/Mathlib/Analysis/Normed/Group/AddCircle.lean#L256-L268"
           }
         ]
       }
@@ -1214,7 +1246,7 @@
     "id": "open-collatz",
     "name": "Open Collatz",
     "href": "https://github.com/bruscaj/open-collatz",
-    "note": "The finite odd-count descent criterion and coded-seed stopping-time theorem are open for independent review.",
+    "note": "These finite Collatz results are open for independent review.",
     "links": [
       {
         "label": "Finite odd-count criterion for strict Collatz descent · #152",
@@ -1223,6 +1255,14 @@
       {
         "label": "Exact ordinary stopping time for a coded Collatz seed · #153",
         "href": "https://github.com/bruscaj/open-collatz/issues/153"
+      },
+      {
+        "label": "Exact prefix recovery from a repeated residue factor · #154",
+        "href": "https://github.com/bruscaj/open-collatz/issues/154"
+      },
+      {
+        "label": "No nonconstant progression survives every four-block depth · #155",
+        "href": "https://github.com/bruscaj/open-collatz/issues/155"
       }
     ],
     "entries": []

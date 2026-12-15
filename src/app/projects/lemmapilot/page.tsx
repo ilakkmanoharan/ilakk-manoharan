@@ -247,6 +247,11 @@ export default async function LemmaPilotPage() {
           <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib archive</Link>
         </nav>
         <h3 id="left-to-solve-by-problem" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">{leftToSolvePrCount} Left to Solve PRs by problem</h3>
+        <p className="mt-2 text-sm text-muted-foreground">
+          The December 15 intake audit links each PR to its exact checker filing or records the prerequisite still open.
+          {" "}<a className="underline underline-offset-4" href="/lemmapilot/checker-intake-2026-12-15.md">Read the audit</a>
+          {" · "}<a className="underline underline-offset-4" href="/lemmapilot/checker-intake-2026-12-15.json">Download the JSON ledger</a>
+        </p>
         <LeftToSolveArchive />
         <ResearchVenueIndex />
       </section>

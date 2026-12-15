@@ -1,0 +1,2456 @@
+{
+  "date": "2026-12-15",
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416",
+    "github": "ilakkmanoharan"
+  },
+  "upstreamObservedAt": "10c746d41a1391f23030797def0626ff70f5ef77",
+  "counts": {
+    "Open": 84,
+    "Merged": 14,
+    "Open draft": 3,
+    "Closed without merge": 3
+  },
+  "records": [
+    {
+      "number": 291923,
+      "title": "Problem proposal: Four-block escape for the shortcut Collatz map",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291923",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "collatz-four-block-escape",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "749b6d673c050a0b300e26577ea0dbbb10b3b878",
+      "evidence": [
+        {
+          "path": "content/proposals/collatz-four-block-escape.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/749b6d673c050a0b300e26577ea0dbbb10b3b878/content/proposals/collatz-four-block-escape.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 291916,
+      "title": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2: harmonic prefix deficit",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291916",
+      "category": "Registered reduction",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2",
+      "disposition": "Reuse the existing one-file parent reduction. Its finite logarithmic H1 child is not yet registered.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/289164"
+      ],
+      "historicalEvidenceHead": "d834bd91466186dbcba356970fed704cec94df44",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d834bd91466186dbcba356970fed704cec94df44/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R1.H2.R2.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 291799,
+      "title": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1: three modulo-16 signatures",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291799",
+      "category": "Registered reduction",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T10:28:47Z",
+      "targetOrProposal": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1",
+      "disposition": "Merged. The three narrower modulo-16 exclusions are open mathematical obligations.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "723fd6b4ede6e5711855cbea697a8b7ffcf71b73",
+      "evidence": [
+        {
+          "path": "reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/723fd6b4ede6e5711855cbea697a8b7ffcf71b73/reductions/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 291789,
+      "title": "Shorter exact Syracuse affine-word source injection proof",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291789",
+      "category": "Registered proof revision",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T10:19:32Z",
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R3.H2.R1.H3.R4.H2.R1.H2.R1.H2",
+      "disposition": "Merged shorter proof. Keep the same checker record.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+      ],
+      "historicalEvidenceHead": "3dc88059cb959c7998ef93d61eaf019b36081ddf",
+      "evidence": [
+        {
+          "path": "proofs/CollatzConjecture.collatz_conjecture.R3.H2.R1.H3.R4.H2.R1.H2.R1.H2.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/3dc88059cb959c7998ef93d61eaf019b36081ddf/proofs/CollatzConjecture.collatz_conjecture.R3.H2.R1.H3.R4.H2.R1.H2.R1.H2.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 291754,
+      "title": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2: finite survivor exhaustion",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291754",
+      "category": "Registered reduction",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2",
+      "disposition": "Reuse the existing one-file parent reduction. Both child exhaustion bounds remain open.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/289150"
+      ],
+      "historicalEvidenceHead": "c9a3cd244a0e9ef862669f790d0bae822648e17a",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c9a3cd244a0e9ef862669f790d0bae822648e17a/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R1.H1.R2.H2.R2.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 291503,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2: fixed odd-count …",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/291503",
+      "category": "Registered reduction",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2",
+      "disposition": "Reuse the existing one-file parent reduction. Both odd-count witnesses remain open.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+      ],
+      "historicalEvidenceHead": "37e6a9e1d6b86d6e42634df25a5e2e877c2c0fea",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/37e6a9e1d6b86d6e42634df25a5e2e877c2c0fea/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R2.H2.R2.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 289820,
+      "title": "[infra] Prepare the strong BSD statement repair for the checker pin",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289820",
+      "category": "Project infrastructure or policy",
+      "status": "Open draft",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Existing checker-pin draft. The external Formal Conjectures repair merged, and adoption by the Left to Solve checker still needs confirmation.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+      ],
+      "historicalEvidenceHead": "e1c191124bb79e745b23158cf79f722c4afc985f",
+      "evidence": [
+        {
+          "path": "tools/check-strong-bsd-pin.sh",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/e1c191124bb79e745b23158cf79f722c4afc985f/tools/check-strong-bsd-pin.sh"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 289230,
+      "title": "Collatz research: Finite odd-count descent and a stopping deadline",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289230",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Mapped to an existing exact reduction. The checked finite shortcut criterion does not solve either registered universal ordinary-step witness.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/291503"
+      ],
+      "historicalEvidenceHead": "7efdc657db82ff459b9a235f313c16913b88c6ac",
+      "evidence": [
+        {
+          "path": "research/collatz-odd-window/Formal/AXIOMS-OddWindowArithmetic.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/Formal/AXIOMS-OddWindowArithmetic.txt"
+        },
+        {
+          "path": "research/collatz-odd-window/Formal/OddWindowArithmetic.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/Formal/OddWindowArithmetic.lean"
+        },
+        {
+          "path": "research/collatz-odd-window/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7efdc657db82ff459b9a235f313c16913b88c6ac/research/collatz-odd-window/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 289164,
+      "title": "Collatz research: Seed-dependent harmonic bound and the escape hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289164",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Mapped to the existing harmonic reduction. The finite logarithmic estimate is a paper proof; exact child filing waits for parent registration.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/291916"
+      ],
+      "historicalEvidenceHead": "2610231e9efa04e1b909b3efe8c5d828427df394",
+      "evidence": [
+        {
+          "path": "research/collatz-harmonic-descent/Formal/AXIOMS-HarmonicCriterion.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/Formal/AXIOMS-HarmonicCriterion.txt"
+        },
+        {
+          "path": "research/collatz-harmonic-descent/Formal/HarmonicCriterion.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/Formal/HarmonicCriterion.lean"
+        },
+        {
+          "path": "research/collatz-harmonic-descent/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2610231e9efa04e1b909b3efe8c5d828427df394/research/collatz-harmonic-descent/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 289150,
+      "title": "Collatz research: Survivor exhaustion and Dirichlet energy",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Mapped to the existing survivor-exhaustion reduction. Both uniform horizons remain open.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      ],
+      "historicalEvidenceHead": "c0229fcdbe9d8360077fe521359a8c162ce264df",
+      "evidence": [
+        {
+          "path": "research/collatz-survivor-dirichlet-energy/Formal/AXIOMS-SurvivorExhaustion.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/Formal/AXIOMS-SurvivorExhaustion.txt"
+        },
+        {
+          "path": "research/collatz-survivor-dirichlet-energy/Formal/SurvivorExhaustion.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/Formal/SurvivorExhaustion.lean"
+        },
+        {
+          "path": "research/collatz-survivor-dirichlet-energy/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 288015,
+      "title": "Collatz research: finite parity-witness bounds for residue 27",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/288015",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Mapped to the existing exact residue-27 reduction. The bound holds at finite truncations.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+      ],
+      "historicalEvidenceHead": "b7983166c314fff20b22af2a330c5ac7be3a6d98",
+      "evidence": [
+        {
+          "path": "research/collatz-frontier-prefix-bounds/AXIOMS-PREFIX.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-PREFIX.txt"
+        },
+        {
+          "path": "research/collatz-frontier-prefix-bounds/AXIOMS-SMALL.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/AXIOMS-SMALL.txt"
+        },
+        {
+          "path": "research/collatz-frontier-prefix-bounds/CollatzFrontierDelay.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/CollatzFrontierDelay.lean"
+        },
+        {
+          "path": "research/collatz-frontier-prefix-bounds/CollatzTailDensity.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/CollatzTailDensity.lean"
+        },
+        {
+          "path": "research/collatz-frontier-prefix-bounds/PrefixBounds.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/PrefixBounds.lean"
+        },
+        {
+          "path": "research/collatz-frontier-prefix-bounds/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/README.md"
+        },
+        {
+          "path": "research/collatz-frontier-prefix-bounds/Residue27PrefixBounds.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/Residue27PrefixBounds.lean"
+        },
+        {
+          "path": "research/collatz-frontier-prefix-bounds/SmallOrbit.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7983166c314fff20b22af2a330c5ac7be3a6d98/research/collatz-frontier-prefix-bounds/SmallOrbit.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 278119,
+      "title": "Collatz research: Cofinal amplification bounds and the boundedness hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278119",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Research note. The checked finite counting lemmas assume a cofinal ratio property. No exact registered child is discharged.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "cff282a91b6a81fa84d9a5214eb47380a481dc50",
+      "evidence": [
+        {
+          "path": "research/collatz-cofinal-amplification/Formal/AXIOMS.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cff282a91b6a81fa84d9a5214eb47380a481dc50/research/collatz-cofinal-amplification/Formal/AXIOMS.txt"
+        },
+        {
+          "path": "research/collatz-cofinal-amplification/Formal/SurplusCounting.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cff282a91b6a81fa84d9a5214eb47380a481dc50/research/collatz-cofinal-amplification/Formal/SurplusCounting.lean"
+        },
+        {
+          "path": "research/collatz-cofinal-amplification/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cff282a91b6a81fa84d9a5214eb47380a481dc50/research/collatz-cofinal-amplification/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 278116,
+      "title": "Verify maximal Collatz halving blocks and state the mixed-block descent hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278116",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Mapped to the existing maximal-block and residue-27 reductions. Finite identities verify parts of the route.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/242565",
+        "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+      ],
+      "historicalEvidenceHead": "df26e7a60c1291058c6614265e0d2875f155fd88",
+      "evidence": [
+        {
+          "path": "research/collatz-maximal-halving-blocks/Formal/AXIOMS.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/df26e7a60c1291058c6614265e0d2875f155fd88/research/collatz-maximal-halving-blocks/Formal/AXIOMS.txt"
+        },
+        {
+          "path": "research/collatz-maximal-halving-blocks/Formal/CollatzHalvingBlocks.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/df26e7a60c1291058c6614265e0d2875f155fd88/research/collatz-maximal-halving-blocks/Formal/CollatzHalvingBlocks.lean"
+        },
+        {
+          "path": "research/collatz-maximal-halving-blocks/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/df26e7a60c1291058c6614265e0d2875f155fd88/research/collatz-maximal-halving-blocks/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 278106,
+      "title": "Collatz research: fixed-horizon obstruction for bounded log corrections",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278106",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Research note. The checked ranked-descent implication assumes existence of a decreasing rank. No exact registered child is discharged.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "1463adbc54cd37a39439412615693e148c88ef78",
+      "evidence": [
+        {
+          "path": "research/collatz-log-potential-fixed-horizon/Formal/AXIOMS.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1463adbc54cd37a39439412615693e148c88ef78/research/collatz-log-potential-fixed-horizon/Formal/AXIOMS.txt"
+        },
+        {
+          "path": "research/collatz-log-potential-fixed-horizon/Formal/FixedHorizon.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1463adbc54cd37a39439412615693e148c88ef78/research/collatz-log-potential-fixed-horizon/Formal/FixedHorizon.lean"
+        },
+        {
+          "path": "research/collatz-log-potential-fixed-horizon/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1463adbc54cd37a39439412615693e148c88ef78/research/collatz-log-potential-fixed-horizon/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 278104,
+      "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278104",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Research note. The checked transport equivalence depends on mass and tail assumptions; universal absorption remains open.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "44519d3176bb51fc407086895a168689b6dac1d9",
+      "evidence": [
+        {
+          "path": "research/collatz-stopped-transport/Formal/AXIOMS.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/AXIOMS.txt"
+        },
+        {
+          "path": "research/collatz-stopped-transport/Formal/StoppedTransport.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/Formal/StoppedTransport.lean"
+        },
+        {
+          "path": "research/collatz-stopped-transport/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44519d3176bb51fc407086895a168689b6dac1d9/research/collatz-stopped-transport/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 278103,
+      "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/278103",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Research note. The checked affine cutoff is conditional on a contraction inequality whose universal existence is open.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "01e6f8d9a02e30d702a71c0bf9127be83173c4e4",
+      "evidence": [
+        {
+          "path": "research/collatz-accelerated-survivor-cutoff/Formal/AXIOMS.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/Formal/AXIOMS.txt"
+        },
+        {
+          "path": "research/collatz-accelerated-survivor-cutoff/Formal/CollatzAffineSurvivors.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/Formal/CollatzAffineSurvivors.lean"
+        },
+        {
+          "path": "research/collatz-accelerated-survivor-cutoff/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/README.md"
+        },
+        {
+          "path": "research/collatz-accelerated-survivor-cutoff/manuscript.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/01e6f8d9a02e30d702a71c0bf9127be83173c4e4/research/collatz-accelerated-survivor-cutoff/manuscript.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 277443,
+      "title": "Collatz residue-27 research: five fixed-window parity classes",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/277443",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Mapped to the existing residue-27 reduction. The five finite classes are already included.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+      ],
+      "historicalEvidenceHead": "c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb",
+      "evidence": [
+        {
+          "path": "research/collatz-residue27-credit/CollatzTailDensity.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb/research/collatz-residue27-credit/CollatzTailDensity.lean"
+        },
+        {
+          "path": "research/collatz-residue27-credit/Residue27.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c5673f7efb86b5d94a40c3abaf8cd6323d58d5bb/research/collatz-residue27-credit/Residue27.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 277424,
+      "title": "Prove arithmetic progression rigidity for four expanding Collatz blocks",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/277424",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Supports the existing four-block escape proposal. The universal escape statement remains open.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/291923"
+      ],
+      "historicalEvidenceHead": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
+      "evidence": [
+        {
+          "path": "research/collatz-four-block-rigidity/FourBlockRigidity.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7/research/collatz-four-block-rigidity/FourBlockRigidity.lean"
+        },
+        {
+          "path": "research/collatz-four-block-rigidity/four-block-rigidity.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7/research/collatz-four-block-rigidity/four-block-rigidity.md"
+        }
+      ],
+      "checkerReceiptUrls": [],
+      "relatedVenueUrls": [
+        "https://github.com/bruscaj/open-collatz/issues/155"
+      ]
+    },
+    {
+      "number": 277414,
+      "title": "Collatz research: finite correction bound for distinct odd states",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/277414",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Research note. The checked finite correction bounds do not yield the exact universal negative-prefix witness.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/289164",
+        "https://github.com/lefttosolve2/open-math-agents/pull/291916"
+      ],
+      "historicalEvidenceHead": "5bd217299386dfa2a9a77ef1346bf69bdc02f686",
+      "evidence": [
+        {
+          "path": "research/collatz-finite-wave-correction/FiniteCorrection.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5bd217299386dfa2a9a77ef1346bf69bdc02f686/research/collatz-finite-wave-correction/FiniteCorrection.lean"
+        },
+        {
+          "path": "research/collatz-finite-wave-correction/axioms.txt",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5bd217299386dfa2a9a77ef1346bf69bdc02f686/research/collatz-finite-wave-correction/axioms.txt"
+        },
+        {
+          "path": "research/collatz-finite-wave-correction/finite-correction.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5bd217299386dfa2a9a77ef1346bf69bdc02f686/research/collatz-finite-wave-correction/finite-correction.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 275604,
+      "title": "[infra] Document how to triage zero-job Actions startup failures",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/275604",
+      "category": "Project infrastructure or policy",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Existing checker infrastructure record.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "9c067f15871f4693990180689e46d05c35d64127",
+      "evidence": [
+        {
+          "path": "VERIFY.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/9c067f15871f4693990180689e46d05c35d64127/VERIFY.md"
+        }
+      ],
+      "checkerReceiptUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/actions/runs/49013490499",
+        "https://github.com/lefttosolve2/open-math-agents/actions/runs/49016969756"
+      ]
+    },
+    {
+      "number": 274551,
+      "title": "Reduction: WeierstrassCurve.Affine.Rat.strongBSD",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/274551",
+      "category": "Registered reduction",
+      "status": "Open draft",
+      "mergedAt": null,
+      "targetOrProposal": "WeierstrassCurve.Affine.Rat.strongBSD",
+      "disposition": "Keep the existing draft. The registered target must pass the clean-statement check after the checker pin repair.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/289820"
+      ],
+      "historicalEvidenceHead": "a6d0a4820c64bce820430065135fa1ad0c6fe886",
+      "evidence": [
+        {
+          "path": "reductions/WeierstrassCurve.Affine.Rat.strongBSD.R1.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a6d0a4820c64bce820430065135fa1ad0c6fe886/reductions/WeierstrassCurve.Affine.Rat.strongBSD.R1.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273950,
+      "title": "Research: 3-torsion in Sha for the conductor-32 BSD example",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273950",
+      "category": "Supporting research",
+      "status": "Closed without merge",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Closed duplicate research draft. Use the existing source record.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/273896"
+      ],
+      "historicalEvidenceHead": "96308b529fe9ec192055a6d2d54960901526856d",
+      "evidence": [
+        {
+          "path": "research/bsd-level32-sha-three/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/96308b529fe9ec192055a6d2d54960901526856d/research/bsd-level32-sha-three/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273896,
+      "title": "Research: 3-torsion in Sha for the conductor-32 BSD example",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273896",
+      "category": "Supporting research",
+      "status": "Open draft",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "The checked division-polynomial statement is narrower than the Sha 3-torsion assertion. The bridge remains open.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+      ],
+      "historicalEvidenceHead": "41a21758ab48ea2d4417004034fc13ce6bdd7ff3",
+      "evidence": [
+        {
+          "path": "research/bsd-level32-sha-three/AXIOMS.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/AXIOMS.md"
+        },
+        {
+          "path": "research/bsd-level32-sha-three/Level32ShaCocycleReduction.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ShaCocycleReduction.lean"
+        },
+        {
+          "path": "research/bsd-level32-sha-three/Level32ShaFormalReduction.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ShaFormalReduction.lean"
+        },
+        {
+          "path": "research/bsd-level32-sha-three/Level32ThreeDivision.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/Level32ThreeDivision.lean"
+        },
+        {
+          "path": "research/bsd-level32-sha-three/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/README.md"
+        },
+        {
+          "path": "research/bsd-level32-sha-three/RESEARCH.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/41a21758ab48ea2d4417004034fc13ce6bdd7ff3/research/bsd-level32-sha-three/RESEARCH.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273404,
+      "title": "Problem proposal: Koch Turns at Two Scales Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273404",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "koch-turns-at-two-scales-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "758248110d970c1384f40b919d27a30614fc64fa",
+      "evidence": [
+        {
+          "path": "content/proposals/koch-turns-at-two-scales-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/758248110d970c1384f40b919d27a30614fc64fa/content/proposals/koch-turns-at-two-scales-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273403,
+      "title": "Problem proposal: Sierpiński Tetrahedron Omitted Corners Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273403",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "sierpinski-tetrahedron-omitted-corners-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "24740956a2b63801d76ad118f4405e5f994600e5",
+      "evidence": [
+        {
+          "path": "content/proposals/sierpinski-tetrahedron-omitted-corners-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/24740956a2b63801d76ad118f4405e5f994600e5/content/proposals/sierpinski-tetrahedron-omitted-corners-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273400,
+      "title": "Problem proposal: Rauzy Substitution Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273400",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "rauzy-substitution-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "3b7db3bce247d4679c85293d7c89789a571721c1",
+      "evidence": [
+        {
+          "path": "content/proposals/rauzy-substitution-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/3b7db3bce247d4679c85293d7c89789a571721c1/content/proposals/rauzy-substitution-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273399,
+      "title": "Problem proposal: Vicsek Cross Adjacency Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273399",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "vicsek-cross-adjacency-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "b7afb23309747f96b9edfb9f81d4863f38ad30ca",
+      "evidence": [
+        {
+          "path": "content/proposals/vicsek-cross-adjacency-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b7afb23309747f96b9edfb9f81d4863f38ad30ca/content/proposals/vicsek-cross-adjacency-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273398,
+      "title": "Problem proposal: Paperfolding Dragon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273398",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "paperfolding-dragon-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "47781416ebeb1771f4ccbaf28161b1831c34827e",
+      "evidence": [
+        {
+          "path": "content/proposals/paperfolding-dragon-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/47781416ebeb1771f4ccbaf28161b1831c34827e/content/proposals/paperfolding-dragon-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273396,
+      "title": "Problem proposal: Pascal Cells Modulo 3 Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273396",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "pascal-cells-modulo-3-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "b592c024b48e6d592a993a57867f35c070358b4b",
+      "evidence": [
+        {
+          "path": "content/proposals/pascal-cells-modulo-3-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b592c024b48e6d592a993a57867f35c070358b4b/content/proposals/pascal-cells-modulo-3-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273395,
+      "title": "Problem proposal: Fibonacci-Word Curve Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273395",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "fibonacci-word-curve-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "3e3777b2f69996ffec8a5cac683157c2c813a45a",
+      "evidence": [
+        {
+          "path": "content/proposals/fibonacci-word-curve-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/3e3777b2f69996ffec8a5cac683157c2c813a45a/content/proposals/fibonacci-word-curve-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273394,
+      "title": "Problem proposal: Bedford–McMullen Carpet Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273394",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "bedford-mcmullen-carpet-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "48058741120e3a4e17dfaab669870a697ab7078e",
+      "evidence": [
+        {
+          "path": "content/proposals/bedford-mcmullen-carpet-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/48058741120e3a4e17dfaab669870a697ab7078e/content/proposals/bedford-mcmullen-carpet-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273390,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 8",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273390",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-8",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "0bdd63d48e76d28cd1d28ea159d2d6ed6134d3b4",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-8.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0bdd63d48e76d28cd1d28ea159d2d6ed6134d3b4/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-8.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273389,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 10",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273389",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-10",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "22a4afe23f7de297fcd746e9e1db0ffcf3003ac0",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-10.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/22a4afe23f7de297fcd746e9e1db0ffcf3003ac0/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-10.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273387,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 9",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273387",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-9",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "13383c73d85bb085b18bee02de915e15bb7e58d0",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-9.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/13383c73d85bb085b18bee02de915e15bb7e58d0/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-9.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273383,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 6",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273383",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-6",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "acc3528f1b78496a16704a67faca1b18e20e7156",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-6.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/acc3528f1b78496a16704a67faca1b18e20e7156/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-6.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273382,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 7",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273382",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-7",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "ed7eee1d20d83b4048463aff9d50b9aac1e8007a",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ed7eee1d20d83b4048463aff9d50b9aac1e8007a/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-7.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273380,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 5",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273380",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-5",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "8c0243d4d28265f3532d0ccd607cd5b196f2916b",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-5.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8c0243d4d28265f3532d0ccd607cd5b196f2916b/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-5.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273376,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 3",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273376",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-3",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "7900567cf1faaa89091e7c5d3a6e090999a31509",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-3.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7900567cf1faaa89091e7c5d3a6e090999a31509/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-3.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273375,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 4",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273375",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-4",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "241309ff1c65c094348645788ef99b467af7957e",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-4.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/241309ff1c65c094348645788ef99b467af7957e/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-4.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273373,
+      "title": "Problem proposal: Thue–Morse Cycle-Entry Conjecture at Binary Depth 2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273373",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thue-morse-cycle-entry-conjecture-at-binary-depth-2",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "b3941aeb1f0ad7b35f14540362910b74c56c3758",
+      "evidence": [
+        {
+          "path": "content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-2.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b3941aeb1f0ad7b35f14540362910b74c56c3758/content/proposals/thue-morse-cycle-entry-conjecture-at-binary-depth-2.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273369,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 10",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273369",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-10",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "ae31e03b00e7a7595c7693a1db5eb3f14798343c",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-10.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae31e03b00e7a7595c7693a1db5eb3f14798343c/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-10.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273368,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 8",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273368",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-8",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "dfb575984a5f094d530d2797b0504fed87a54c0b",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-8.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/dfb575984a5f094d530d2797b0504fed87a54c0b/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-8.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273367,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 9",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273367",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-9",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "b72248d7a0e2941fa187eda8569bd4666c1619d2",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-9.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/b72248d7a0e2941fa187eda8569bd4666c1619d2/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-9.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273360,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 5",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273360",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-5",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "bd8add4fb5961af6221f1699dc50944ece259317",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-5.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/bd8add4fb5961af6221f1699dc50944ece259317/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-5.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273359,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 7",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273359",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-7",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "686453edeb97d06a3d482c1d92c360f06439f850",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-7.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/686453edeb97d06a3d482c1d92c360f06439f850/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-7.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273358,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 6",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273358",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-6",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "481b0a37ef09746118709a5b92526f7581f930d5",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-6.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/481b0a37ef09746118709a5b92526f7581f930d5/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-6.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273350,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 4",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273350",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-4",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "445e6e137a30b1efa881b36d5ce363e7c153bff3",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-4.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/445e6e137a30b1efa881b36d5ce363e7c153bff3/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-4.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273347,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 3",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273347",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-3",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "3ec6b509f4df2369ccfacfd5e97aa1e6b88f335b",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-3.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/3ec6b509f4df2369ccfacfd5e97aa1e6b88f335b/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-3.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273343,
+      "title": "Problem proposal: Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273343",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-deleted-cell-cycle-entry-conjecture-in-dimension-2",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "8d80c6267e2700f59d77899dec7b50a1dd5db635",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-2.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8d80c6267e2700f59d77899dec7b50a1dd5db635/content/proposals/ternary-deleted-cell-cycle-entry-conjecture-in-dimension-2.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273338,
+      "title": "Problem proposal: Binary Sierpiński Triangle Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273338",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "binary-sierpinski-triangle-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "00c9065f36c83bcb78fe37f4a3dba45535a30def",
+      "evidence": [
+        {
+          "path": "content/proposals/binary-sierpinski-triangle-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/00c9065f36c83bcb78fe37f4a3dba45535a30def/content/proposals/binary-sierpinski-triangle-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273334,
+      "title": "Problem proposal: Ternary Cantor Endpoints Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273334",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-cantor-endpoints-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "047c6e30d92f48b9a9d97c94ac313459a14c1d91",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-cantor-endpoints-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/047c6e30d92f48b9a9d97c94ac313459a14c1d91/content/proposals/ternary-cantor-endpoints-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273332,
+      "title": "Problem proposal: Vicsek Corners and Center Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273332",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "vicsek-corners-and-center-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "d90cb9e981a26c168c48a5ec183d8832fd6f283b",
+      "evidence": [
+        {
+          "path": "content/proposals/vicsek-corners-and-center-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d90cb9e981a26c168c48a5ec183d8832fd6f283b/content/proposals/vicsek-corners-and-center-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 273327,
+      "title": "Problem proposal: Hilbert Octant Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/273327",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "hilbert-octant-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "e979e860c8651ae372e1ef7a35a2c33cabda5caf",
+      "evidence": [
+        {
+          "path": "content/proposals/hilbert-octant-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/e979e860c8651ae372e1ef7a35a2c33cabda5caf/content/proposals/hilbert-octant-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 257417,
+      "title": "[infra] Add 50 PRs to the ilakkmanoharan profile",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/257417",
+      "category": "Project infrastructure or policy",
+      "status": "Closed without merge",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Closed profile housekeeping record.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "75e3de30d80552a65cb0e3f40096ff05ef27d383",
+      "evidence": [
+        {
+          "path": "docs/profile-submission-reconciliation.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/75e3de30d80552a65cb0e3f40096ff05ef27d383/docs/profile-submission-reconciliation.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 251173,
+      "title": "Classical Collatz research: matching parity factors recover exact prefix residues",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251173",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Checked finite residue converse and conditional tail-density theorem. The universal density premise remains open.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "09b6343b52fe3870cc05109c9b4bf48b3610b124",
+      "evidence": [
+        {
+          "path": "research/collatz-repeat-residue/CollatzRepeatResidue.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/CollatzRepeatResidue.lean"
+        },
+        {
+          "path": "research/collatz-repeat-residue/CollatzTailDensity.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/CollatzTailDensity.lean"
+        },
+        {
+          "path": "research/collatz-repeat-residue/CollatzTailDensityCutoff.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/CollatzTailDensityCutoff.lean"
+        },
+        {
+          "path": "research/collatz-repeat-residue/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/09b6343b52fe3870cc05109c9b4bf48b3610b124/research/collatz-repeat-residue/README.md"
+        }
+      ],
+      "checkerReceiptUrls": [],
+      "relatedVenueUrls": [
+        "https://github.com/bruscaj/open-collatz/issues/154"
+      ]
+    },
+    {
+      "number": 251078,
+      "title": "Ternary seven-cycle research: verified least period and Lean axiom audit",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251078",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "The exact checked least-period result is distinct from universal cycle entry. The latter has an existing open proposal.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      ],
+      "historicalEvidenceHead": "4e15fb470ba9bdfe1077a6d66c31285f8a19b18c",
+      "evidence": [
+        {
+          "path": "research/ternary-seven-cycle-least-period/CollatzMaps.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4e15fb470ba9bdfe1077a6d66c31285f8a19b18c/research/ternary-seven-cycle-least-period/CollatzMaps.lean"
+        },
+        {
+          "path": "research/ternary-seven-cycle-least-period/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4e15fb470ba9bdfe1077a6d66c31285f8a19b18c/research/ternary-seven-cycle-least-period/README.md"
+        },
+        {
+          "path": "research/ternary-seven-cycle-least-period/TernarySevenCycle.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4e15fb470ba9bdfe1077a6d66c31285f8a19b18c/research/ternary-seven-cycle-least-period/TernarySevenCycle.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 251065,
+      "title": "Ternary seven-cycle research: cycle evidence and expanding block complexity",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251065",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Checked finite ternary itinerary results. The open universal claim is tracked through its proposal.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      ],
+      "historicalEvidenceHead": "11444f53a728d8404756e9c68ba7ab81bee5ed69",
+      "evidence": [
+        {
+          "path": "research/ternary-cycle-research-evidence/AXIOMS.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/AXIOMS.md"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/README.md"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/TernarySignedErrors.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/TernarySignedErrors.lean"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/README.md"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/TernaryExactStopping.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryExactStopping.lean"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/TernaryExpandingBlocks.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryExpandingBlocks.lean"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/TernaryFractionalWindows.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryFractionalWindows.lean"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/TernaryPairedCeiling.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/TernaryPairedCeiling.lean"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/exact-stopping.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/exact-stopping.md"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/fractional-windows.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/fractional-windows.md"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/paired-ceiling.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/paired-ceiling.md"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/pr8/ternary-expanding-audit.cpp",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/pr8/ternary-expanding-audit.cpp"
+        },
+        {
+          "path": "research/ternary-cycle-research-evidence/signed-errors.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/11444f53a728d8404756e9c68ba7ab81bee5ed69/research/ternary-cycle-research-evidence/signed-errors.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 251064,
+      "title": "Lonely Runner research: interval survival and proof-piece evidence",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251064",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Checked restricted interval-survival and bounded extra-speed cases. The exact registered hypothesis permits arbitrary extra speeds.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/240663",
+        "https://github.com/lefttosolve2/open-math-agents/pull/286413"
+      ],
+      "historicalEvidenceHead": "60295fdd7698a849bc1a5d9b163f722ea3416402",
+      "evidence": [
+        {
+          "path": "research/lonely-runner-interval-evidence/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/60295fdd7698a849bc1a5d9b163f722ea3416402/research/lonely-runner-interval-evidence/README.md"
+        }
+      ],
+      "checkerReceiptUrls": [],
+      "relatedVenueUrls": [
+        "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6543"
+      ]
+    },
+    {
+      "number": 251063,
+      "title": "Hilbert cycle research: exact residue lifts and survivor exclusions",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251063",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Checked finite survivor exclusions for the Hilbert map. Its open cycle-entry proposal is already filed.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/242558"
+      ],
+      "historicalEvidenceHead": "1bac561f9da03761317a5b59944d1b64a48c7d9f",
+      "evidence": [
+        {
+          "path": "research/hilbert-cycle-residue-evidence/AXIOMS.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bac561f9da03761317a5b59944d1b64a48c7d9f/research/hilbert-cycle-residue-evidence/AXIOMS.md"
+        },
+        {
+          "path": "research/hilbert-cycle-residue-evidence/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bac561f9da03761317a5b59944d1b64a48c7d9f/research/hilbert-cycle-residue-evidence/README.md"
+        },
+        {
+          "path": "research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1bac561f9da03761317a5b59944d1b64a48c7d9f/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 251062,
+      "title": "SAT proof-complexity research: checked cache bounds and verifier adapters",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251062",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Checked SAT proof pieces and conditional verifier transport. These do not prove the registered P versus NP statement.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "fe76609a4f24221acd694e59ce677cae8dd90a9f",
+      "evidence": [
+        {
+          "path": "research/sat-cache-research-evidence/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fe76609a4f24221acd694e59ce677cae8dd90a9f/research/sat-cache-research-evidence/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 251061,
+      "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251061",
+      "category": "Supporting research",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T10:32:27Z",
+      "targetOrProposal": null,
+      "disposition": "Merged as research documentation and Lean evidence. The finite phase-gap result does not settle universal cycle entry.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      ],
+      "historicalEvidenceHead": "0cf23fbb3c643a0d82860a1676dfacd5c072502d",
+      "evidence": [
+        {
+          "path": "research/ternary-phase-gaps/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0cf23fbb3c643a0d82860a1676dfacd5c072502d/research/ternary-phase-gaps/README.md"
+        },
+        {
+          "path": "research/ternary-phase-gaps/TernaryPhaseGaps.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0cf23fbb3c643a0d82860a1676dfacd5c072502d/research/ternary-phase-gaps/TernaryPhaseGaps.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 251056,
+      "title": "Classical Collatz research: finite residue exclusions for aperiodic words",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251056",
+      "category": "Supporting research",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T10:32:56Z",
+      "targetOrProposal": null,
+      "disposition": "Merged as research documentation and Lean evidence. Universal escape of least admissible seeds remains open.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "44b980b0005e5fd7ce5f5db84b29d7edb62cfda4",
+      "evidence": [
+        {
+          "path": "research/collatz-aperiodic-residue/CollatzAperiodicResidue.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44b980b0005e5fd7ce5f5db84b29d7edb62cfda4/research/collatz-aperiodic-residue/CollatzAperiodicResidue.lean"
+        },
+        {
+          "path": "research/collatz-aperiodic-residue/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/44b980b0005e5fd7ce5f5db84b29d7edb62cfda4/research/collatz-aperiodic-residue/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 251049,
+      "title": "Classical Collatz research: exact residue constraints for repeating parity blocks",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/251049",
+      "category": "Supporting research",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Checked finite affine divisibility identities. Universal nontrivial-cycle exclusion remains open.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "359c041e306b2a1e8511432be5cef899f8064cfe",
+      "evidence": [
+        {
+          "path": "research/collatz-repeating-parity/CollatzPeriodicParity.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/359c041e306b2a1e8511432be5cef899f8064cfe/research/collatz-repeating-parity/CollatzPeriodicParity.lean"
+        },
+        {
+          "path": "research/collatz-repeating-parity/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/359c041e306b2a1e8511432be5cef899f8064cfe/research/collatz-repeating-parity/README.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 250974,
+      "title": "Ternary seven-cycle research: returns to the 4/3 termination class",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/250974",
+      "category": "Supporting research",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T10:26:32Z",
+      "targetOrProposal": null,
+      "disposition": "Merged as research documentation and Lean evidence. Fixed-seed termination and an average-gap bound remain open.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/241198"
+      ],
+      "historicalEvidenceHead": "a34479601e6e13102e648f1d2d59a0f6fd9bdb53",
+      "evidence": [
+        {
+          "path": "research/ternary-exit-phase/README.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a34479601e6e13102e648f1d2d59a0f6fd9bdb53/research/ternary-exit-phase/README.md"
+        },
+        {
+          "path": "research/ternary-exit-phase/TernaryExitPhase.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/a34479601e6e13102e648f1d2d59a0f6fd9bdb53/research/ternary-exit-phase/TernaryExitPhase.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248456,
+      "title": "BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248456",
+      "category": "Registered proof revision",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T14:10:38Z",
+      "targetOrProposal": "BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2",
+      "disposition": "Merged as the exact single-file mod-5 proof revision.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/264578"
+      ],
+      "historicalEvidenceHead": "8edfceeac200993334a4a7ea57acfb12813a4fe8",
+      "evidence": [
+        {
+          "path": "proofs/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8edfceeac200993334a4a7ea57acfb12813a4fe8/proofs/BealConjecture.beal_conjecture.R1.H2.R1.H1.R1.H2.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248283,
+      "title": "Problem proposal: 23-of-47 Cantor Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248283",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "23-of-47-cantor-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889",
+      "evidence": [
+        {
+          "path": "content/proposals/23-of-47-cantor-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/0ea6b53ac70df5e5f0b6339ebe37b589bb7a6889/content/proposals/23-of-47-cantor-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248275,
+      "title": "Problem proposal: 19-of-39 Cantor Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248275",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "19-of-39-cantor-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "1e9aeeadeaf3b978de66e4190a436e6789dfa5e3",
+      "evidence": [
+        {
+          "path": "content/proposals/19-of-39-cantor-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1e9aeeadeaf3b978de66e4190a436e6789dfa5e3/content/proposals/19-of-39-cantor-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248273,
+      "title": "Problem proposal: 17-of-35 Cantor Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248273",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "17-of-35-cantor-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "7f68abae5bd92c66f65c0fb6fd306298cedf37f7",
+      "evidence": [
+        {
+          "path": "content/proposals/17-of-35-cantor-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7f68abae5bd92c66f65c0fb6fd306298cedf37f7/content/proposals/17-of-35-cantor-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248223,
+      "title": "Problem proposal: Revised Sierpiński Arrowhead Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248223",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "revised-sierpinski-arrowhead-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "5ac138ce68580f5a2af37a09448a1edb13fa2f6a",
+      "evidence": [
+        {
+          "path": "content/proposals/revised-sierpinski-arrowhead-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5ac138ce68580f5a2af37a09448a1edb13fa2f6a/content/proposals/revised-sierpinski-arrowhead-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248192,
+      "title": "Problem proposal: Revised Peano Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248192",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "revised-peano-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "37a2f4f189442ebd2c59e4594530fc2786594bf2",
+      "evidence": [
+        {
+          "path": "content/proposals/revised-peano-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/37a2f4f189442ebd2c59e4594530fc2786594bf2/content/proposals/revised-peano-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248191,
+      "title": "Problem proposal: Quadratic Koch Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248191",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "quadratic-koch-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a",
+      "evidence": [
+        {
+          "path": "content/proposals/quadratic-koch-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/2a33e1a1cc2ddc4ec8637d226d36f484a8b3bd3a/content/proposals/quadratic-koch-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248158,
+      "title": "Propose signed credit for Lean-verified mathematical building blocks",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248158",
+      "category": "Project infrastructure or policy",
+      "status": "Closed without merge",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Closed policy record.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "1e0756fd5cd2b4beb2c714ad3b01ae0913346ee7",
+      "evidence": [
+        {
+          "path": "docs/proposals/signed-credit-for-lean-building-blocks.md",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/1e0756fd5cd2b4beb2c714ad3b01ae0913346ee7/docs/proposals/signed-credit-for-lean-building-blocks.md"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 248096,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/248096",
+      "category": "Registered reduction",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T14:36:48Z",
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3",
+      "disposition": "Merged as a single-file reduction. The two exact child statements need proofs beyond the verified residue classes.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/277443",
+        "https://github.com/lefttosolve2/open-math-agents/pull/278116",
+        "https://github.com/lefttosolve2/open-math-agents/pull/288015"
+      ],
+      "historicalEvidenceHead": "62a104a1aa13c5df3da83b12465259dd2a5e8efe",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/62a104a1aa13c5df3da83b12465259dd2a5e8efe/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 245894,
+      "title": "Erdos590.erdos_590.variants.two",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/245894",
+      "category": "Registered proof revision",
+      "status": "Merged",
+      "mergedAt": "2026-12-10T20:27:35Z",
+      "targetOrProposal": "Erdos590.erdos_590.variants.two",
+      "disposition": "Merged exact proof revision.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "43fdf1b6e545f1640976074121090141b1dcbf7d",
+      "evidence": [
+        {
+          "path": "proofs/Erdos590.erdos_590.variants.two.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/43fdf1b6e545f1640976074121090141b1dcbf7d/proofs/Erdos590.erdos_590.variants.two.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 244462,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/244462",
+      "category": "Registered reduction",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T13:57:25Z",
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2",
+      "disposition": "Merged as a single-file reduction. Finite exclusions do not resolve the remaining universal child statements.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "d3cb14e9508980c7e4f4875c5a985567768668e3",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/d3cb14e9508980c7e4f4875c5a985567768668e3/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 244188,
+      "title": "CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/244188",
+      "category": "Registered reduction",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T14:04:03Z",
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2",
+      "disposition": "Merged as a single-file reduction. No complete proof of an exact remaining child was identified in this archive.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "9419bfa19f98e172bc2a8110d6ddbe37996ecc81",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/9419bfa19f98e172bc2a8110d6ddbe37996ecc81/reductions/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242580,
+      "title": "Problem proposal: Four-by-four Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242580",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "four-by-four-cantor-product-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "26b25773330ef9150b017def001b3ed2e7383775",
+      "evidence": [
+        {
+          "path": "content/proposals/four-by-four-cantor-product-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/26b25773330ef9150b017def001b3ed2e7383775/content/proposals/four-by-four-cantor-product-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242578,
+      "title": "Problem proposal: Three-by-five Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242578",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "three-by-five-cantor-product-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "62f6d305c22f4252d066fbe6bb5148a3e7d26aa4",
+      "evidence": [
+        {
+          "path": "content/proposals/three-by-five-cantor-product-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/62f6d305c22f4252d066fbe6bb5148a3e7d26aa4/content/proposals/three-by-five-cantor-product-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242573,
+      "title": "Problem proposal: Thirteen-of-fifteen Cantor set Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242573",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "thirteen-of-fifteen-cantor-set-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "7714867f7e74e4b79a8f3e013a65a19bfc64fca0",
+      "evidence": [
+        {
+          "path": "content/proposals/thirteen-of-fifteen-cantor-set-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/7714867f7e74e4b79a8f3e013a65a19bfc64fca0/content/proposals/thirteen-of-fifteen-cantor-set-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242572,
+      "title": "Problem proposal: Eleven-of-thirteen Cantor set Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242572",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "eleven-of-thirteen-cantor-set-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "4811f89b0cd0652951265be1339e5deefaf81b99",
+      "evidence": [
+        {
+          "path": "content/proposals/eleven-of-thirteen-cantor-set-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/4811f89b0cd0652951265be1339e5deefaf81b99/content/proposals/eleven-of-thirteen-cantor-set-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242571,
+      "title": "Problem proposal: Four-by-five Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242571",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "four-by-five-cantor-product-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "af8ebbe87fbd59507ce29ac25b64c650b2c8325a",
+      "evidence": [
+        {
+          "path": "content/proposals/four-by-five-cantor-product-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/af8ebbe87fbd59507ce29ac25b64c650b2c8325a/content/proposals/four-by-five-cantor-product-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242570,
+      "title": "Problem proposal: Three-by-four Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242570",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "three-by-four-cantor-product-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "e75fe28e3c2d0eebb4b9d9349b479213d85da643",
+      "evidence": [
+        {
+          "path": "content/proposals/three-by-four-cantor-product-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/e75fe28e3c2d0eebb4b9d9349b479213d85da643/content/proposals/three-by-four-cantor-product-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242568,
+      "title": "Problem proposal: Two-by-five Cantor product Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242568",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "two-by-five-cantor-product-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "39c00d913dcb2eb993621566b2056f51680472b4",
+      "evidence": [
+        {
+          "path": "content/proposals/two-by-five-cantor-product-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/39c00d913dcb2eb993621566b2056f51680472b4/content/proposals/two-by-five-cantor-product-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242565,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242565",
+      "category": "Registered reduction",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T14:15:24Z",
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1",
+      "disposition": "Merged as a single-file reduction. The checked block identity does not settle the remaining universal children.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/278116"
+      ],
+      "historicalEvidenceHead": "79fc0c49975c8829758c8ea97e8ae4a6a3086521",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/79fc0c49975c8829758c8ea97e8ae4a6a3086521/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242564,
+      "title": "Problem proposal: Minkowski sausage Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242564",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "minkowski-sausage-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "6101ba563140c7355010fa7969f291b490c2984a",
+      "evidence": [
+        {
+          "path": "content/proposals/minkowski-sausage-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/6101ba563140c7355010fa7969f291b490c2984a/content/proposals/minkowski-sausage-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242562,
+      "title": "Problem proposal: Sierpiński hexagon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242562",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "sierpinski-hexagon-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "545b8862aadd7aa7a4a0c094c034266a20ac9092",
+      "evidence": [
+        {
+          "path": "content/proposals/sierpinski-hexagon-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/545b8862aadd7aa7a4a0c094c034266a20ac9092/content/proposals/sierpinski-hexagon-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242559,
+      "title": "Problem proposal: Sierpiński pentagon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242559",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "sierpinski-pentagon-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "88bd314aaa0d30627a416307165dc0ca743f851a",
+      "evidence": [
+        {
+          "path": "content/proposals/sierpinski-pentagon-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/88bd314aaa0d30627a416307165dc0ca743f851a/content/proposals/sierpinski-pentagon-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242558,
+      "title": "Problem proposal: Hilbert curve Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242558",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "hilbert-curve-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "bdf9ed41796c18442d0bbe9c45797310f140ff0d",
+      "evidence": [
+        {
+          "path": "content/proposals/hilbert-curve-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/bdf9ed41796c18442d0bbe9c45797310f140ff0d/content/proposals/hilbert-curve-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 242554,
+      "title": "Problem proposal: Terdragon Cycle-Entry Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/242554",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "terdragon-cycle-entry-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "c043b546e81338607be9fed58e4c880831fecc0c",
+      "evidence": [
+        {
+          "path": "content/proposals/terdragon-cycle-entry-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c043b546e81338607be9fed58e4c880831fecc0c/content/proposals/terdragon-cycle-entry-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241985,
+      "title": "Problem proposal: Menger Sponge Six-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241985",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "menger-sponge-six-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "66d6a3ae8d195f822415c685e8d5f3627cf8bd57",
+      "evidence": [
+        {
+          "path": "content/proposals/menger-sponge-six-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/66d6a3ae8d195f822415c685e8d5f3627cf8bd57/content/proposals/menger-sponge-six-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241984,
+      "title": "Problem proposal: Gosper Seven-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241984",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "gosper-seven-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "26e570e2da46c201e5a68cb3209387a6a5226807",
+      "evidence": [
+        {
+          "path": "content/proposals/gosper-seven-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/26e570e2da46c201e5a68cb3209387a6a5226807/content/proposals/gosper-seven-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241983,
+      "title": "Problem proposal: Pentaflake Five-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241983",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "pentaflake-five-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "e06517ffffe77aad945f536d4faea8c8ab87211e",
+      "evidence": [
+        {
+          "path": "content/proposals/pentaflake-five-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/e06517ffffe77aad945f536d4faea8c8ab87211e/content/proposals/pentaflake-five-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241606,
+      "title": "Problem proposal: Three-of-Four Cantor Product Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241606",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "three-of-four-cantor-product-collatz-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5",
+      "evidence": [
+        {
+          "path": "content/proposals/three-of-four-cantor-product-collatz-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8607a44b174d1fc4f2e6763dd8a42d7e2c0a24e5/content/proposals/three-of-four-cantor-product-collatz-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241604,
+      "title": "Problem proposal: Sierpinski Carpet Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241604",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "sierpinski-carpet-collatz-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "5394b5f6175c299eda0c20a7738caaa38a4d6e05",
+      "evidence": [
+        {
+          "path": "content/proposals/sierpinski-carpet-collatz-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5394b5f6175c299eda0c20a7738caaa38a4d6e05/content/proposals/sierpinski-carpet-collatz-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241603,
+      "title": "Problem proposal: Hexaflake Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241603",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "hexaflake-collatz-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "ee28c64416a3fd8e50fc95678203745d2146daf6",
+      "evidence": [
+        {
+          "path": "content/proposals/hexaflake-collatz-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/ee28c64416a3fd8e50fc95678203745d2146daf6/content/proposals/hexaflake-collatz-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241601,
+      "title": "Problem proposal: Vicsek Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241601",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "vicsek-collatz-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "349ef539c3f6fcfb2ed30bca4183df8b2d84540f",
+      "evidence": [
+        {
+          "path": "content/proposals/vicsek-collatz-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/349ef539c3f6fcfb2ed30bca4183df8b2d84540f/content/proposals/vicsek-collatz-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241600,
+      "title": "Problem proposal: Cantor Dust Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241600",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "cantor-dust-collatz-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1",
+      "evidence": [
+        {
+          "path": "content/proposals/cantor-dust-collatz-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fd2cbbc5c3781dcfc37181b4f97c3f0f3ff946d1/content/proposals/cantor-dust-collatz-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241599,
+      "title": "Problem proposal: Koch Curve Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241599",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "koch-curve-collatz-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "92aa46fff8c907fc0f1b4e298edb47dd178a651f",
+      "evidence": [
+        {
+          "path": "content/proposals/koch-curve-collatz-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/92aa46fff8c907fc0f1b4e298edb47dd178a651f/content/proposals/koch-curve-collatz-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241598,
+      "title": "Problem proposal: Sierpinski Triangle Collatz Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241598",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "sierpinski-triangle-collatz-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "8fd2749410fb7ad69fcd92ab19996d4d44ae34e4",
+      "evidence": [
+        {
+          "path": "content/proposals/sierpinski-triangle-collatz-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/8fd2749410fb7ad69fcd92ab19996d4d44ae34e4/content/proposals/sierpinski-triangle-collatz-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 241198,
+      "title": "Problem proposal: Ternary Seven-Cycle Conjecture",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/241198",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": "ternary-seven-cycle-conjecture",
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "98b950670fd665b63730a738f447d4f018a2ce31",
+      "evidence": [
+        {
+          "path": "content/proposals/ternary-seven-cycle-conjecture.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/98b950670fd665b63730a738f447d4f018a2ce31/content/proposals/ternary-seven-cycle-conjecture.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 235868,
+      "title": "Physics proposal: Symmetric retrocausal quantum capacity of two qubit erasure channels",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/235868",
+      "category": "Open problem proposal",
+      "status": "Open",
+      "mergedAt": null,
+      "targetOrProposal": null,
+      "disposition": "Reuse the open catalogue proposal. Its universal statement still awaits registration on this route.",
+      "relatedPrUrls": [],
+      "historicalEvidenceHead": "fcaac863610b44c833701f677a85ca161648a345",
+      "evidence": [
+        {
+          "path": "content/physics/problems/retrocausal-erasure-capacity.json",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/fcaac863610b44c833701f677a85ca161648a345/content/physics/problems/retrocausal-erasure-capacity.json"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 231185,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/231185",
+      "category": "Registered proof",
+      "status": "Merged",
+      "mergedAt": "2026-12-09T03:55:15Z",
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1",
+      "disposition": "Merged exact finite proof. Keep the existing checker record.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/225197"
+      ],
+      "historicalEvidenceHead": "020fa2c18d2103b5caa3149ccf7afb2f088aa41a",
+      "evidence": [
+        {
+          "path": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/020fa2c18d2103b5caa3149ccf7afb2f088aa41a/proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H1.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 225197,
+      "title": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/225197",
+      "category": "Registered reduction",
+      "status": "Merged",
+      "mergedAt": "2026-12-08T06:11:53Z",
+      "targetOrProposal": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1",
+      "disposition": "Merged reduction. Its finite child is already proved; the remaining unbounded child has separate existing reductions.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/231185",
+        "https://github.com/lefttosolve2/open-math-agents/pull/242565",
+        "https://github.com/lefttosolve2/open-math-agents/pull/244462",
+        "https://github.com/lefttosolve2/open-math-agents/pull/248096"
+      ],
+      "historicalEvidenceHead": "5e1f082a6df9a6f6fba769bdeeb84257db231c97",
+      "evidence": [
+        {
+          "path": "reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/5e1f082a6df9a6f6fba769bdeeb84257db231c97/reductions/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.lean"
+        }
+      ],
+      "checkerReceiptUrls": []
+    },
+    {
+      "number": 188764,
+      "title": "oeis-a374464.R1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/188764",
+      "category": "Registered reduction and proof",
+      "status": "Merged",
+      "mergedAt": "2026-12-15T14:36:49Z",
+      "targetOrProposal": "oeis-a374464.R1",
+      "disposition": "Merged as the standalone parent reduction. Exact H1 and H3 already have open competing proof filings. The H1 alternative beats the current pending H1 candidate by the official metric and can be reconsidered once there is an accepted baseline. H2 remains an open mathematical obligation.",
+      "relatedPrUrls": [
+        "https://github.com/lefttosolve2/open-math-agents/pull/299519",
+        "https://github.com/lefttosolve2/open-math-agents/pull/298592"
+      ],
+      "historicalEvidenceHead": "cecfd8aa15d904941e99cd7dcb1bdc690d7f096c",
+      "evidence": [
+        {
+          "path": "proofs/oeis-a374464.R1.H1.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cecfd8aa15d904941e99cd7dcb1bdc690d7f096c/proofs/oeis-a374464.R1.H1.lean"
+        },
+        {
+          "path": "reductions/oeis-a374464.R1.lean",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/cecfd8aa15d904941e99cd7dcb1bdc690d7f096c/reductions/oeis-a374464.R1.lean"
+        }
+      ],
+      "checkerReceiptUrls": [],
+      "relatedVenueUrls": [
+        "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541"
+      ]
+    }
+  ],
+  "verifiedRegisteredChildren": [
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H1",
+      "parentPr": 291799,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H1.lean",
+      "statement": null,
+      "url": "https://lefttosolve.com/p/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H1"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H2",
+      "parentPr": 291799,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H2.lean",
+      "statement": null,
+      "url": "https://lefttosolve.com/p/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H2"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H3",
+      "parentPr": 291799,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H3.lean",
+      "statement": null,
+      "url": "https://lefttosolve.com/p/BealConjecture.beal_conjecture.R1.H2.R2.H1.R1.H2.R1.H1.R1.H3"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H1",
+      "parentPr": 244188,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H1.lean",
+      "statement": "∀ n : ℕ, n % 4608 ∈ ([31, 91, 103, 127, 283, 415, 511, 559, 583, 667, 679, 703,\n      751, 763, 799, 859, 871, 1051, 1135, 1183, 1255, 1279, 1327, 1351,\n      1447, 1471, 1519, 1531, 1567, 1627, 1639, 1663, 1819, 1951, 2047, 2095,\n      2119, 2203, 2215, 2239, 2287, 2299, 2335, 2395, 2407, 2587, 2671, 2719,\n      2791, 2815, 2863, 2887, 2983, 3007, 3055, 3067, 3103, 3163, 3175, 3199,\n      3355, 3487, 3583, 3631, 3655, 3739, 3751, 3775, 3823, 3835, 3871, 3931,\n      3943, 4123, 4207, 4255, 4327, 4351, 4399, 4423, 4519, 4543, 4591, 4603] : List ℕ) →\n    (∃ B : ℕ, ∀ t : ℕ, (collatzStep^[t]) n ≤ B) ∨\n    (∃ m i j : ℕ, 0 < m ∧ m < n ∧ m % 3 ≠ 0 ∧ (collatzStep^[i]) n = (collatzStep^[j]) m)",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H1"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H2",
+      "parentPr": 244188,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H2.lean",
+      "statement": "∀ n : ℕ, n % 4608 ∈ ([167, 239, 347, 671, 743, 815, 959, 1535, 1607, 1787, 1823, 1895,\n      2075, 2471, 2543, 2651, 2687, 2975, 3119, 3227, 3263, 3695, 3839, 3911,\n      4091, 4127, 4199, 4379] : List ℕ) →\n    (∃ B : ℕ, ∀ t : ℕ, (collatzStep^[t]) n ≤ B) ∨\n    (∃ m i j : ℕ, 0 < m ∧ m < n ∧ m % 3 ≠ 0 ∧ (collatzStep^[i]) n = (collatzStep^[j]) m)",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H1.R2.H2.R2.H2"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.H1",
+      "parentPr": 242565,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.H1.lean",
+      "statement": "∀ n : ℕ, 32768 ≤ n →\n    n % 1024 ∈ ([27, 31, 47, 63, 71, 91, 103, 111, 127, 155, 159, 167, 191, 207, 223, 231,\n      239, 251, 255, 283, 303, 319, 327, 359, 383, 411, 415, 447, 463, 479, 487, 495,\n      511, 539, 543, 559, 603, 615, 623, 639, 667, 671, 679, 703, 719, 743, 751, 763,\n      767, 795, 799, 831, 839, 859, 871, 879, 895, 927, 935, 959, 991, 1007, 1019, 1023] : List ℕ) →\n    n % 4096 ∉ ([231, 383, 463, 615, 879, 935, 1019, 1087, 1231, 1435, 1647, 1703, 1787, 1823, 1855, 2031, 2203, 2239, 2351, 2587, 2591, 2907, 2975, 3119, 3143, 3295, 3559, 3675, 3911, 4063] : List ℕ) →\n    n % 3 ≠ 2 →\n    let x := (3 * n + 1) / 2\n    let y := (3 * x + 1) / 4\n    x % 4 = 1 →\n    ∃ m : ℕ, 27 * m + 3 ≤ 44 *\n      ((Finset.range m).filter (fun i => collatzStep^[i] y % 2 = 0)).card\n\n-- A maximal block with k odd shortcuts contributes 17 - 10*k.",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.H1"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.H2",
+      "parentPr": 242565,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.H2.lean",
+      "statement": "∀ n : ℕ, 32768 ≤ n →\n    n % 1024 ∈ ([27, 31, 47, 63, 71, 91, 103, 111, 127, 155, 159, 167, 191, 207, 223, 231,\n      239, 251, 255, 283, 303, 319, 327, 359, 383, 411, 415, 447, 463, 479, 487, 495,\n      511, 539, 543, 559, 603, 615, 623, 639, 667, 671, 679, 703, 719, 743, 751, 763,\n      767, 795, 799, 831, 839, 859, 871, 879, 895, 927, 935, 959, 991, 1007, 1019, 1023] : List ℕ) →\n    n % 4096 ∉ ([231, 383, 463, 615, 879, 935, 1019, 1087, 1231, 1435, 1647, 1703, 1787, 1823, 1855, 2031, 2203, 2239, 2351, 2587, 2591, 2907, 2975, 3119, 3143, 3295, 3559, 3675, 3911, 4063] : List ℕ) →\n    n % 3 ≠ 2 →\n    let x := (3 * n + 1) / 2\n    x % 4 = 3 →\n    ∀ k u : ℕ, 2 ≤ k → x + 1 = 2 ^ k * u → u % 2 = 1 →\n    ∃ m : ℕ, 27 * m + 10 * k ≤ 44 *\n      ((Finset.range m).filter (fun i => collatzStep^[i] ((3 ^ k * u - 1) / 2) % 2 = 0)).card + 7",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R1.H2"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.H1",
+      "parentPr": 244462,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.H1.lean",
+      "statement": "∀ n : ℕ, n % 4608 ∈ ([31, 91, 103, 127, 283, 415, 511, 559, 583, 667, 679, 703,\n      751, 763, 799, 859, 871, 1051, 1135, 1183, 1255, 1279, 1327, 1351,\n      1447, 1471, 1519, 1531, 1567, 1627, 1639, 1663, 1819, 1951, 2047, 2095,\n      2119, 2203, 2215, 2239, 2287, 2299, 2335, 2395, 2407, 2587, 2671, 2719,\n      2791, 2815, 2863, 2887, 2983, 3007, 3055, 3067, 3103, 3163, 3175, 3199,\n      3355, 3487, 3583, 3631, 3655, 3739, 3751, 3775, 3823, 3835, 3871, 3931,\n      3943, 4123, 4207, 4255, 4327, 4351, 4399, 4423, 4519, 4543, 4591, 4603] : List ℕ) →\n    let T := fun x : ℕ => if x % 2 = 0 then x / 2 else (3*x+1)/2\n    ∃ t : ℕ, (∑ j ∈ Finset.range t, (if (T^[j]) n % 2 = 0 then -17 else 10 : ℤ)) < 0",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.H1"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.H2",
+      "parentPr": 244462,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.H2.lean",
+      "statement": "∀ n : ℕ, n % 4608 ∈ ([167, 239, 347, 671, 743, 815, 959, 1535, 1607, 1787, 1823, 1895,\n      2075, 2471, 2543, 2651, 2687, 2975, 3119, 3227, 3263, 3695, 3839, 3911,\n      4091, 4127, 4199, 4379] : List ℕ) →\n    let T := fun x : ℕ => if x % 2 = 0 then x / 2 else (3*x+1)/2\n    ∃ t : ℕ, (∑ j ∈ Finset.range t, (if (T^[j]) n % 2 = 0 then -17 else 10 : ℤ)) < 0",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R2.H2"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1",
+      "parentPr": 248096,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1.lean",
+      "statement": "∀ n : ℕ, 32768 ≤ n → n % 4096 ≠ 27 →\n    n % 1024 ∈ ([27, 31, 47, 63, 71, 91, 103, 111, 127, 155, 159, 167, 191, 207, 223, 231,\n      239, 251, 255, 283, 303, 319, 327, 359, 383, 411, 415, 447, 463, 479, 487, 495,\n      511, 539, 543, 559, 603, 615, 623, 639, 667, 671, 679, 703, 719, 743, 751, 763,\n      767, 795, 799, 831, 839, 859, 871, 879, 895, 927, 935, 959, 991, 1007, 1019, 1023] : List ℕ) →\n    n % 4096 ∉ ([231, 383, 463, 615, 879, 935, 1019, 1087, 1231, 1435, 1647, 1703, 1787, 1823,\n      1855, 2031, 2203, 2239, 2351, 2587, 2591, 2907, 2975, 3119, 3143, 3295, 3559, 3675,\n      3911, 4063] : List ℕ) →\n    n % 3 ≠ 2 →\n    ∃ m : ℕ, 27 * m + 10 ≤ 44 * ((Finset.range m).filter\n      (fun i => collatzStep^[i] ((3 * n + 1) / 2) % 2 = 0)).card",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H1"
+    },
+    {
+      "id": "CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H2",
+      "parentPr": 248096,
+      "registered": true,
+      "solved": false,
+      "blocked": false,
+      "proofFile": "proofs/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H2.lean",
+      "statement": "∀ q k u e v : ℕ, 8 ≤ q → q % 3 ≠ 2 →\n    q % 16 ∉ ([4, 5, 9, 11, 13] : List ℕ) →\n    138 + 19683 * q = 2 ^ k * u → u % 2 = 1 →\n    3 ^ k * u = 2 ^ e * v + 1 → v % 2 = 1 →\n    17 * e < 39 + 10 * k →\n    ∃ m : ℕ, 27 * m + 39 + 10 * k ≤\n      44 * ((Finset.range m).filter (fun i => collatzStep^[i] v % 2 = 0)).card + 17 * e",
+      "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2.R1.H3.R2.H2.R1.H2.R3.H2"
+    }
+  ],
+  "activeFormalConjecturesPin": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "formalConjecturesPinSource": "https://github.com/lefttosolve2/open-math-agents/blob/10c746d41a1391f23030797def0626ff70f5ef77/data/catalog.json",
+  "pendingCheckerStatus": [
+    {
+      "pr": 291503,
+      "head": "37e6a9e1d6b86d6e42634df25a5e2e877c2c0fea",
+      "checkerVerdict": null,
+      "githubActionsRunsByHead": 0
+    },
+    {
+      "pr": 291754,
+      "head": "c9a3cd244a0e9ef862669f790d0bae822648e17a",
+      "checkerVerdict": null,
+      "githubActionsRunsByHead": 1,
+      "startupFailure": {
+        "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49216224761",
+        "jobCount": 0
+      }
+    },
+    {
+      "pr": 291916,
+      "head": "d834bd91466186dbcba356970fed704cec94df44",
+      "checkerVerdict": null,
+      "githubActionsRunsByHead": 0
+    }
+  ],
+  "oeisH1ShorterCandidate": {
+    "prospectiveProofPath": "proofs/oeis-a374464.R1.H1.lean",
+    "candidateSourceGitBlob": "52362834d20edd0e3244627624565d4deb205581",
+    "candidateSourceSha256": "5029d02d91a8b01f48432e57626985873c5e4910438c19b4e9974bf47388ce03",
+    "candidateChars": 15137,
+    "competingOpenPr": "https://github.com/lefttosolve2/open-math-agents/pull/299519",
+    "competingHead": "1d6fceaeaa9043f5d1988758aff14e25174f6888",
+    "competingGitBlob": "840375076e89b3c9bbcc368bceb9ec7837648e37",
+    "competingSourceSha256": "84d92397515590a7ca34fd150269425c93d0d76f2ad5026f24fb27f32c31abea",
+    "competingChars": 18876,
+    "differenceChars": 3739,
+    "metricEnvironment": "GitHub Codespaces",
+    "metricVersion": "https://github.com/lefttosolve2/open-math-agents/blob/10c746d41a1391f23030797def0626ff70f5ef77/tools/prooflen.py",
+    "metricBlob": "451106b8092cbb732def3f27fff540e24bce4942",
+    "acceptedBaseline": false
+  }
+}

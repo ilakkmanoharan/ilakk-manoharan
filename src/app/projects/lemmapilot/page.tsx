@@ -53,8 +53,7 @@ export default async function LemmaPilotPage() {
         </p>
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
           <a className="font-semibold underline underline-offset-4" href="#product-demo">Product demo</a>
-          <a className="underline underline-offset-4" href="#left-to-solve-prs">Left to Solve PRs</a>
-          <a className="underline underline-offset-4" href="#research-venues">Other PR venues</a>
+          <a className="underline underline-offset-4" href="#pr-index">Research pull requests</a>
           <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib</Link>
           <a className="underline underline-offset-4" href="/lemmapilot/master-list.html">Research master list</a>
           <Link className="underline underline-offset-4" href={base + "/papers"}>Papers</Link>
@@ -232,13 +231,25 @@ export default async function LemmaPilotPage() {
             Left to Solve #257417 · Contributor profile reconciliation (closed)
           </a>
         </p>
-        <h3 id="pr-index" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">{leftToSolvePrCount} Left to Solve PRs by problem</h3>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The archive covers conjecture proposals, reductions, proofs, supporting research, and project records. Each entry links to the original PR and the associated papers where available.
-        </p>
-        <LeftToSolveArchive />
       </section>
-      <ResearchVenueIndex />
+      <section id="pr-index" className="mt-12 scroll-mt-24" aria-labelledby="pr-index-heading">
+        <h2 id="pr-index-heading" className="font-heading text-2xl font-semibold">Ilakkuvaselvi Manoharan’s research pull requests</h2>
+        <p className="mt-2 text-sm text-muted-foreground">
+          The index links to the original pull requests and records their GitHub status as of December 15, 2026. Open an entry for the latest status, checker verdict, and available proof evidence.
+        </p>
+        <nav aria-label="Pull request index" className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          <a className="underline underline-offset-4" href="#left-to-solve-by-problem">Left to Solve</a>
+          <a className="underline underline-offset-4" href="#lemmapilot-repository">LemmaPilot</a>
+          <a className="underline underline-offset-4" href="#left-to-solve-research-fork">Research fork</a>
+          <a className="underline underline-offset-4" href="#mathlib">Mathlib</a>
+          <a className="underline underline-offset-4" href="#tau-ceti">Tau Ceti</a>
+          <a className="underline underline-offset-4" href="#research-venues">All venues</a>
+          <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib archive</Link>
+        </nav>
+        <h3 id="left-to-solve-by-problem" className="mt-6 scroll-mt-24 font-heading text-xl font-semibold">{leftToSolvePrCount} Left to Solve PRs by problem</h3>
+        <LeftToSolveArchive />
+        <ResearchVenueIndex />
+      </section>
       <section id="papers" className="mt-12 scroll-mt-24" aria-labelledby="papers-heading">
         <h2 id="papers-heading" className="font-heading text-2xl font-semibold">Research papers</h2>
         <Link className="mt-2 inline-block underline underline-offset-4" href={base + "/papers"}>Browse papers by venue</Link>

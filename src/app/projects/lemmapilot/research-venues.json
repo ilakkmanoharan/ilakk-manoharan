@@ -1,5 +1,458 @@
 [
   {
+    "id": "lemmapilot-repository",
+    "name": "LemmaPilot repository",
+    "href": "https://github.com/ilakkmanoharan/LemmaPilot/pulls?q=is%3Apr+author%3Ailakkmanoharan",
+    "note": "The LemmaPilot repository and its mirrored backup require GitHub access.",
+    "links": [
+      {
+        "label": "LemmaPilot backup",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot-backup"
+      }
+    ],
+    "entries": [
+      {
+        "number": 36,
+        "title": "Archive 104 Left to Solve PRs and 13 companion fork PRs",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/36",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 35,
+        "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/35",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 34,
+        "title": "Archive the 100-PR Left to Solve research manuscript",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/34",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 33,
+        "title": "Track Left to Solve and Mathlib contributions from published research",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/33",
+        "status": "Open draft",
+        "links": []
+      },
+      {
+        "number": 32,
+        "title": "Lean foundations for residue-affine descent and survivor stabilization",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/32",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 31,
+        "title": "Archive seven tensor geometry and arithmetic dynamics preprints",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/31",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 30,
+        "title": "Exact descent after three expansions in the ternary seven-cycle map",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/30",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 29,
+        "title": "Recover exact seed classes from repeated residue factors",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/29",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 28,
+        "title": "Collatz research: Finite odd-count descent and a stopping deadline",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/28",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 27,
+        "title": "Collatz research: Seed-dependent harmonic bound and the escape hypothesis",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/27",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 26,
+        "title": "Collatz research: Survivor exhaustion and Dirichlet energy",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 25,
+        "title": "Collatz research: finite parity-witness bounds for residue 27",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/25",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 24,
+        "title": "Collatz research: Cofinal amplification bounds and the boundedness hypothesis",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/24",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 23,
+        "title": "Verify maximal Collatz halving blocks and state the mixed-block descent hypothesis",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/23",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 22,
+        "title": "Collatz research: fixed-horizon obstruction for bounded log corrections",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/22",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 21,
+        "title": "Check odd-to-odd Collatz affine cutoffs and state the persistent survivor hypothesis",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/21",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 20,
+        "title": "Collatz research: Full-support stopped transport and the absorption hypothesis",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/20",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 19,
+        "title": "Collatz residue-27 research: five fixed-window parity classes",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/19",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 18,
+        "title": "Prove arithmetic progression rigidity for four expanding Collatz blocks",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/18",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 17,
+        "title": "Collatz research: finite correction bound for distinct odd states",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/17",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 16,
+        "title": "Archive Left to Solve submissions with individual companion records",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/16",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 15,
+        "title": "Classical Collatz: matching parity factors recover exact prefix residues",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/15",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 14,
+        "title": "Hilbert map: affine rigidity and the obstruction to equally spaced copies",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/14",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 13,
+        "title": "Ternary seven-cycle research: five-step contraction gaps in every residue class",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/13",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 12,
+        "title": "Classical Collatz research: finite residue exclusions for aperiodic words",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/12",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 11,
+        "title": "Record the verified ternary seven-cycle least-period theorem",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/11",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 10,
+        "title": "Ternary seven-cycle research: returns to the 4/3 termination class",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/10",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 9,
+        "title": "Classical Collatz repeating parity blocks and least positive starts",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/9",
+        "status": "Open draft",
+        "links": []
+      },
+      {
+        "number": 8,
+        "title": "Bound block complexity of all-expanding ternary itineraries",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/8",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 7,
+        "title": "Hilbert map: excluding short-repeat strings by exact residue lifts",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/7",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 6,
+        "title": "Document signed credit for Lean-verified mathematical building blocks",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/6",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 5,
+        "title": "Add Lean and Rust evidence for the Ternary Seven-Cycle",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/5",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 4,
+        "title": "Lean-checked proof-piece fits for Lonely Runner",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/4",
+        "status": "Open",
+        "links": []
+      },
+      {
+        "number": 3,
+        "title": "Simulate recursive GPU splitting for 3-SAT",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/3",
+        "status": "Open draft",
+        "links": []
+      },
+      {
+        "number": 2,
+        "title": "Lean checks for adaptive SAT splitting and renaming caches",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/2",
+        "status": "Open draft",
+        "links": []
+      },
+      {
+        "number": 1,
+        "title": "Prove interval survival for a family where every fastest pair fails",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/1",
+        "status": "Open",
+        "links": []
+      }
+    ]
+  },
+  {
+    "id": "left-to-solve-research-fork",
+    "name": "Left to Solve research fork",
+    "href": "https://github.com/ilakkmanoharan/open-math-agents/pulls?q=is%3Apr+author%3Ailakkmanoharan",
+    "entries": [
+      {
+        "number": 14,
+        "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
+        "status": "Open · supporting research in the public fork",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14/commits/5d524b7bebf29077cbabb9810515fa02963eab81"
+          },
+          {
+            "label": "LemmaPilot research PR #35 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/35"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "title": "Hilbert octant research: formalize the full strict initial basin",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+        "status": "Open · Lean 4.33.1 checked the strict basin below 8¹⁸ − 15",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13/commits/ae8392bab1925d263d6b64cdedd569e4f4f83ff7"
+          },
+          {
+            "label": "Left to Solve catalogue proposal #273327",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/273327"
+          },
+          {
+            "label": "Mathlib Archive adaptation #47398",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47398"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "title": "Collatz research: certify arbitrarily long residue representative plateaus",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12/commits/ce41a6b448098b12c9b78aa57112ae7b7c67f5a5"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "title": "Record identity-return progressions for residue-affine maps",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/11",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/11/commits/044e7af936a1439b39136b4ae7d17e1914754cbb"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Hilbert curve research: expand the fixed-seven recurrence with varying corrections",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/10/commits/f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "Hilbert octant research: prove initial basin through its boundary",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/9/commits/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Lean foundations for residue-affine descent and survivor stabilization",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8/commits/29474376dda155ded3d9245fa5822212b6aa12b6"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Recover exact seed classes from repeated residue factors",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7/commits/a47cece6a9dbeb56246a1bb09023f5aa5865212c"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Exact descent after three expansions in the ternary seven-cycle map",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6/commits/fad0eccc952f774cc26771a02fefdf80b4068ceb"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Collatz research: Lean-verified orbit-intersection sieve modulo 4608",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/5",
+        "status": "Open draft",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/5/commits/6090887bb610625a82901e3498ab79ace88a5f53"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Lean-checked proof of the proposed bounded-replay step R2.H3.R2.H3.",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/4",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/4/commits/fb5b97f0c384d97b7a7c476f8422d89d7a355daa"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Lean-verified bound on distinguishable R2.H3 prefixes",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/3",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/3/commits/c674f3cf50e845244198acd8cb18ed7232480637"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Lean-verified witness recovery for fixed-order SAT",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/2",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/2/commits/f3ae4384d1eca60be96570aa0ba1673dbee13c80"
+          }
+        ]
+      },
+      {
+        "number": 1,
+        "title": "Lean checks for adaptive SAT splitting and renaming caches",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
+        "status": "Open draft",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/1/commits/7e7973d1284319474540e00270fd04441a29820f"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "mathlib",
     "name": "Mathlib",
     "href": "https://github.com/leanprover-community/mathlib4",
@@ -655,14 +1108,35 @@
     "id": "tau-ceti",
     "name": "Tau Ceti",
     "href": "https://github.com/TauCetiProject/TauCeti",
-    "note": "New formalizations require a specific roadmap target. The closest reviewed milestones already have implementations, so there is no LemmaPilot submission on record.",
+    "note": "Roadmap proposals are reviewed by Tau Ceti. A roadmap PR records a proposed formalization target. The Atlas displays the roadmap and implementation as Tau Ceti publishes them.",
     "links": [
       {
         "label": "Tau Ceti contribution rules",
         "href": "https://github.com/TauCetiProject/TauCeti/blob/main/AGENTS.md"
+      },
+      {
+        "label": "Tau Ceti Atlas",
+        "href": "https://taucetiproject.org/atlas/"
       }
     ],
-    "entries": []
+    "entries": [
+      {
+        "number": 6528,
+        "title": "Specify boundary agreement for CNF restriction",
+        "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6528",
+        "status": "Roadmap proposal open for review",
+        "links": [
+          {
+            "label": "Pinned Lean proof of the list-based version",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/SatBoundary.lean#L48"
+          },
+          {
+            "label": "Left to Solve SAT research #251062",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "merely-true",
@@ -757,193 +1231,6 @@
           {
             "label": "Left to Solve research #251062",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "left-to-solve-research-fork",
-    "name": "Left to Solve research fork",
-    "href": "https://github.com/ilakkmanoharan/open-math-agents/pulls?q=is%3Apr+author%3Ailakkmanoharan",
-    "entries": [
-      {
-        "number": 14,
-        "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
-        "status": "Open · supporting research in the public fork",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14/commits/5d524b7bebf29077cbabb9810515fa02963eab81"
-          },
-          {
-            "label": "LemmaPilot research PR #35 (private)",
-            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/35"
-          }
-        ]
-      },
-      {
-        "number": 13,
-        "title": "Hilbert octant research: formalize the full strict initial basin",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
-        "status": "Open · Lean 4.33.1 checked the strict basin below 8¹⁸ − 15",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13/commits/ae8392bab1925d263d6b64cdedd569e4f4f83ff7"
-          },
-          {
-            "label": "Left to Solve catalogue proposal #273327",
-            "href": "https://github.com/lefttosolve2/open-math-agents/pull/273327"
-          },
-          {
-            "label": "Mathlib Archive adaptation #47398",
-            "href": "https://github.com/leanprover-community/mathlib4/pull/47398"
-          }
-        ]
-      },
-      {
-        "number": 12,
-        "title": "Collatz research: certify arbitrarily long residue representative plateaus",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12/commits/ce41a6b448098b12c9b78aa57112ae7b7c67f5a5"
-          }
-        ]
-      },
-      {
-        "number": 11,
-        "title": "Record identity-return progressions for residue-affine maps",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/11",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/11/commits/044e7af936a1439b39136b4ae7d17e1914754cbb"
-          }
-        ]
-      },
-      {
-        "number": 10,
-        "title": "Hilbert curve research: expand the fixed-seven recurrence with varying corrections",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/10/commits/f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2"
-          }
-        ]
-      },
-      {
-        "number": 9,
-        "title": "Hilbert octant research: prove initial basin through its boundary",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/9/commits/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b"
-          }
-        ]
-      },
-      {
-        "number": 8,
-        "title": "Lean foundations for residue-affine descent and survivor stabilization",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8/commits/29474376dda155ded3d9245fa5822212b6aa12b6"
-          }
-        ]
-      },
-      {
-        "number": 7,
-        "title": "Recover exact seed classes from repeated residue factors",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7/commits/a47cece6a9dbeb56246a1bb09023f5aa5865212c"
-          }
-        ]
-      },
-      {
-        "number": 6,
-        "title": "Exact descent after three expansions in the ternary seven-cycle map",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6/commits/fad0eccc952f774cc26771a02fefdf80b4068ceb"
-          }
-        ]
-      },
-      {
-        "number": 5,
-        "title": "Collatz research: Lean-verified orbit-intersection sieve modulo 4608",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/5",
-        "status": "Open draft",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/5/commits/6090887bb610625a82901e3498ab79ace88a5f53"
-          }
-        ]
-      },
-      {
-        "number": 4,
-        "title": "Lean-checked proof of the proposed bounded-replay step R2.H3.R2.H3.",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/4",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/4/commits/fb5b97f0c384d97b7a7c476f8422d89d7a355daa"
-          }
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Lean-verified bound on distinguishable R2.H3 prefixes",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/3",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/3/commits/c674f3cf50e845244198acd8cb18ed7232480637"
-          }
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Lean-verified witness recovery for fixed-order SAT",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/2",
-        "status": "Open",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/2/commits/f3ae4384d1eca60be96570aa0ba1673dbee13c80"
-          }
-        ]
-      },
-      {
-        "number": 1,
-        "title": "Lean checks for adaptive SAT splitting and renaming caches",
-        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
-        "status": "Open draft",
-        "links": [
-          {
-            "label": "Pinned submission",
-            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/1/commits/7e7973d1284319474540e00270fd04441a29820f"
           }
         ]
       }

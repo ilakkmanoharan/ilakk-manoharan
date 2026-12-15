@@ -17,11 +17,12 @@ export function LeftToSolveArchive() {
             ))}
           </p>
           <ul className="mt-3 divide-y divide-border">
-            {entries.map(({ number, title, description, reference, relatedPapers }) => (
+            {entries.map(({ number, title, status, description, reference, relatedPapers }) => (
               <li key={number} id={`left-to-solve-pr-${number}`} className="scroll-mt-24 py-3">
                 <a className="font-medium underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${number}`}>
                   #{number} · {title}
                 </a>
+                {status && <p className="mt-1 text-sm font-medium">{status}</p>}
                 <p className="mt-1 text-sm text-muted-foreground">{description}</p>
                 {reference.href && !relatedPapers.some(({ href }) => href === reference.href) && (
                   <a className="mt-1 inline-block text-sm underline underline-offset-4" href={reference.href}>{reference.label}</a>

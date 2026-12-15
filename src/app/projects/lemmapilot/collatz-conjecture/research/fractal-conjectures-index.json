@@ -4028,6 +4028,16 @@
               "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
               "url": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity",
               "relationship": "paper"
+            },
+            {
+              "title": "Left to Solve Hilbert curve research PR #251063",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/251063",
+              "relationship": "research PR"
+            },
+            {
+              "title": "Fixed-seven weighted recurrence research PR #10",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
+              "relationship": "Lean evidence"
             }
           ],
           "mathlib": []
@@ -4145,6 +4155,16 @@
           "title": "Affine Rigidity and Survivor Exclusions for the Hilbert Collatz-Type Map",
           "url": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity",
           "relationship": "related"
+        },
+        {
+          "title": "Left to Solve Hilbert curve research PR #251063",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/251063",
+          "relationship": "research PR"
+        },
+        {
+          "title": "Fixed-seven weighted recurrence research PR #10",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
+          "relationship": "Lean evidence"
         }
       ],
       "mathematicalStatus": "Open",

@@ -1,0 +1,877 @@
+[
+  {
+    "id": "mathlib",
+    "name": "Mathlib",
+    "href": "https://github.com/leanprover-community/mathlib4",
+    "note": "The submitted Lean and style checks passed for all 25 PRs. Mathlib closed all 25 without merging on December 15, 2026.",
+    "entries": [
+      {
+        "number": 47363,
+        "title": "feat(Logic/Function/Iterate): add orbit entry from well-founded descent",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47363",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47363/commits/fe2f3b5619629a2e2bc0b6b066fcd4fe1b905804"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49405876300"
+          },
+          {
+            "label": "Arithmetic Geometry of Collatz Dynamics",
+            "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+          },
+          {
+            "label": "Foundations fork #8",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+          }
+        ]
+      },
+      {
+        "number": 47365,
+        "title": "feat(Algebra/Ring/GeomSum): express affine recurrences by geometric sums",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47365",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47365/commits/a8cafc69b1ff294dc83b140695ab9c38fea02f7b"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49412827250"
+          },
+          {
+            "label": "Left to Solve #251049",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251049"
+          },
+          {
+            "label": "Repeating-Parity Collatz paper",
+            "href": "https://sci-layer.vercel.app/articles/collatz-repeat-parity"
+          }
+        ]
+      },
+      {
+        "number": 47366,
+        "title": "feat(Dynamics/PeriodicPts): prove periodicity from infinitely many finite-set visits",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47366",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47366/commits/1217dc92e9e7b71012a9a07e1a9c10102fa5dcd5"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49412836520"
+          },
+          {
+            "label": "Left to Solve #278119",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/278119"
+          },
+          {
+            "label": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+            "href": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates"
+          }
+        ]
+      },
+      {
+        "number": 47367,
+        "title": "feat(Archive): formalize a finite Collatz parity certificate",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47367",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47367/commits/ac7258e0764101a02d0e6cb1fae5acbe416df5fd"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49413971838"
+          },
+          {
+            "label": "Merged finite proof",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/231185"
+          },
+          {
+            "label": "Registered reduction",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/225197"
+          },
+          {
+            "label": "The Collatz Research Record, finite 240-step certificate",
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-record"
+          },
+          {
+            "label": "Collatz Geometry, Parity, and Descent",
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
+          }
+        ]
+      },
+      {
+        "number": 47368,
+        "title": "feat(Archive): reduce a Collatz parity window to a shifted tail hypothesis",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47368",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47368/commits/6bbe372b07432179c60029d7671dec6b0b9f45df"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49413992348"
+          },
+          {
+            "label": "Left to Solve #225197",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/225197"
+          },
+          {
+            "label": "The Collatz Research Record, 32,768 split and shifted-tail hypothesis",
+            "href": "https://sci-layer.vercel.app/articles/collatz-research-record"
+          },
+          {
+            "label": "Collatz Geometry, Parity, and Descent",
+            "href": "https://sci-layer.vercel.app/articles/collatz-geometry-parity-and-descent"
+          },
+          {
+            "label": "Exact reductions for ordinary Collatz orbits, related refinements of the shifted tail",
+            "href": "https://sci-layer.vercel.app/articles/ordinary-collatz-exact-reductions"
+          }
+        ]
+      },
+      {
+        "number": 47369,
+        "title": "feat(Archive): formalize the Collatz halving-block endpoint",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47369",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47369/commits/34eacfece8897366050ac423dd5803bf3e474de5"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49415830932"
+          },
+          {
+            "label": "Left to Solve #278116",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/278116"
+          },
+          {
+            "label": "Descent, Halving Blocks, and Valuation-Word Cutoffs for Collatz",
+            "href": "https://sci-layer.vercel.app/articles/collatz-descent-valuation-word-cutoffs"
+          }
+        ]
+      },
+      {
+        "number": 47370,
+        "title": "feat(Dynamics/BirkhoffSum): sum variable iterate step lengths",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47370",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47370/commits/9d84104eaaaf287f171512852799acd668552067"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49415837420"
+          },
+          {
+            "label": "Left to Solve #289230",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+          },
+          {
+            "label": "Analytic Collatz Reductions and Finite Descent Certificates",
+            "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+          }
+        ]
+      },
+      {
+        "number": 47371,
+        "title": "feat(Dynamics/HittingTime): characterize invariance under delaying the start",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47371",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47371/commits/f588388f1d03eb371cd68cc64d937679c8a8818a"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49415843142"
+          },
+          {
+            "label": "Orbit Growth, Cycle Certificates, and Descent Criteria for Collatz Maps",
+            "href": "https://sci-layer.vercel.app/articles/collatz-orbit-growth-and-cycle-certificates"
+          }
+        ]
+      },
+      {
+        "number": 47372,
+        "title": "feat(Dynamics): recover initial congruence from orbit residues",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47372",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47372/commits/2714a908b34805f0b3e9acee325564d5e12fafc4"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49415853479"
+          },
+          {
+            "label": "Earlier binary result, Left to Solve #251173",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251173"
+          },
+          {
+            "label": "Generalized original source",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7"
+          },
+          {
+            "label": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+            "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+          },
+          {
+            "label": "Recovering Collatz Prefix Residues from Repeated Parity Factors",
+            "href": "https://sci-layer.vercel.app/articles/collatz-parity-factor-residues"
+          }
+        ]
+      },
+      {
+        "number": 47373,
+        "title": "feat(Archive): formalize a ternary Collatz cycle and a sharp descent block",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47373",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47373/commits/fbe3d9f70d7969d16584da0ae11c0609982ee6af"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49415859356"
+          },
+          {
+            "label": "Least-period proof, Left to Solve #251078",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251078"
+          },
+          {
+            "label": "Sharp ternary block proof",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6"
+          },
+          {
+            "label": "Ternary mixed-block paper",
+            "href": "https://sci-layer.vercel.app/articles/ternary-mixed-block-descent"
+          },
+          {
+            "label": "A Lean Formalization of the Ternary Seven-Cycle’s Least Period",
+            "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+          }
+        ]
+      },
+      {
+        "number": 47375,
+        "title": "feat(SimpleGraph/Trails): count incident edge parity along walks",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47375",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47375/commits/34bacc68e765524e2e16fd140031d755e31ae4d3"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49440665882"
+          },
+          {
+            "label": "Paper",
+            "href": "https://sci-layer.vercel.app/articles/high-girth-tseitin-cache"
+          },
+          {
+            "label": "SAT proof-complexity research #251062",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+          }
+        ]
+      },
+      {
+        "number": 47376,
+        "title": "feat(SimpleGraph/Girth): bound common neighbors without four-cycles",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47376",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47376/commits/35a55e3129b6db785292d930751b4de312b6407d"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49440667332"
+          },
+          {
+            "label": "Paper",
+            "href": "https://sci-layer.vercel.app/articles/high-girth-tseitin-cache"
+          },
+          {
+            "label": "SAT proof-complexity research #251062",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+          }
+        ]
+      },
+      {
+        "number": 47377,
+        "title": "feat(Data/Tree/Basic): bound the number of leaves by height",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47377",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47377/commits/c72814b4dac52ff137bf4e9a63a37ea5aa54390b"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49440667798"
+          },
+          {
+            "label": "Paper",
+            "href": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np"
+          },
+          {
+            "label": "SAT proof-complexity research #251062",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+          }
+        ]
+      },
+      {
+        "number": 47378,
+        "title": "feat(Order/Bounds/Basic): characterize least elements of directed intersections",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47378",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47378/commits/e919bfb4f0d17d50125e7c7b7d8c8ab404ff2f0d"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49446249380"
+          },
+          {
+            "label": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
+            "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+          },
+          {
+            "label": "The Arithmetic Geometry of Collatz Dynamics",
+            "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+          },
+          {
+            "label": "Source foundations PR",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8"
+          }
+        ]
+      },
+      {
+        "number": 47379,
+        "title": "feat(Archive/Collatz): certify the residue-27 shortcut parity window",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47379",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47379/commits/c9d68e1a979501700b38b1fddf3c7b6077b9dc7f"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49446259775"
+          },
+          {
+            "label": "Finite Wave Damping and Parity Certificates for Collatz, Theorem 2",
+            "href": "https://sci-layer.vercel.app/articles/collatz-finite-wave-damping"
+          },
+          {
+            "label": "Finite Parity Witness Counts",
+            "href": "https://sci-layer.vercel.app/articles/collatz-parity-witness-counts"
+          },
+          {
+            "label": "Original Left to Solve PR #277443",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/277443"
+          }
+        ]
+      },
+      {
+        "number": 47380,
+        "title": "feat(Archive/Collatz): prove four-block progression rigidity",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47380",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47380/commits/b00e50905f5b57f3b437332832c651ac1b2d7ea2"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49446272108"
+          },
+          {
+            "label": "Four-Block Progression Rigidity for Collatz",
+            "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+          },
+          {
+            "label": "The 15-block minimum",
+            "href": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
+          },
+          {
+            "label": "Original Left to Solve PR #277424",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/277424"
+          },
+          {
+            "label": "Open escape proposal",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/291923"
+          }
+        ]
+      },
+      {
+        "number": 47381,
+        "title": "feat(Algebra/Order/Ring/GeomSum): bound a geometric sum by its endpoints",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47381",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47381/commits/6b8840731b8a7dca26b368b49e193dbcc4060616"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49446288003"
+          },
+          {
+            "label": "Finite Wave Damping and Parity Certificates for Collatz",
+            "href": "https://sci-layer.vercel.app/articles/collatz-finite-wave-damping"
+          },
+          {
+            "label": "Source Left to Solve PR #277414",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/277414"
+          }
+        ]
+      },
+      {
+        "number": 47393,
+        "title": "feat(Dynamics/PeriodicPts): prove injectivity at nonperiodic orbit points",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47393",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47393/commits/aad4c7d6781bab8cc2bb3621fef3ffa6d39f1b90"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49522359881"
+          },
+          {
+            "label": "shorter Syracuse source-injection proof",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/291789"
+          },
+          {
+            "label": "accepted proof",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/265230"
+          },
+          {
+            "label": "Research preprint and earlier attribution",
+            "href": "https://sci-layer.vercel.app/articles/syracuse-inverse-word-source-injection"
+          }
+        ]
+      },
+      {
+        "number": 47394,
+        "title": "feat(Algebra/Ring/GeomSum): expand affine recurrences with varying corrections",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47394",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47394/commits/2b80752a347ca9b989681c4f9f0d8054ec82ac6c"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49522978205"
+          },
+          {
+            "label": "Published source",
+            "href": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity"
+          },
+          {
+            "label": "Original research #251063",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+          },
+          {
+            "label": "Lean specialization and proof explanation",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/10"
+          }
+        ]
+      },
+      {
+        "number": 47395,
+        "title": "feat(Algebra/Order): preserve midpoints under bounded corrections",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47395",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47395/commits/dbb99becca71a10683bd1075b517797eca1c0ab9"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49523191695"
+          },
+          {
+            "label": "Published arithmetic",
+            "href": "https://sci-layer.vercel.app/articles/hilbert-affine-rigidity"
+          },
+          {
+            "label": "Pinned Lean evidence",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/91fb95b061ebf385d38da18c8a995c7cffe616c1/research/hilbert-cycle-residue-evidence/hilbert-density-arithmetic.lean#L346-L355"
+          },
+          {
+            "label": "Left to Solve research PR #251063",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251063"
+          }
+        ]
+      },
+      {
+        "number": 47396,
+        "title": "feat(SimpleGraph/Clique): extract infinite independent subsets",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47396",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47396/commits/e35c37500f49ac912b91fdf1c218f528bee21150"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49524100083"
+          },
+          {
+            "label": "Merged Left to Solve #245894",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/245894"
+          }
+        ]
+      },
+      {
+        "number": 47397,
+        "title": "feat(Order/Nat): bound the final value of a finite descent trace",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47397",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47397/commits/94b84b299da3d6c95a3f03ae471dcec062b9a9a6"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49526213702"
+          },
+          {
+            "label": "Left to Solve #278106",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/278106"
+          }
+        ]
+      },
+      {
+        "number": 47398,
+        "title": "feat(Archive): formalize the Hilbert octant initial basin",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47398",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47398/commits/b71ed9ea14e774ee285e04c5d7862104b9a6c192"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49531262802"
+          },
+          {
+            "label": "Research fork #13",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13"
+          },
+          {
+            "label": "Catalogue proposal #273327",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/273327"
+          }
+        ]
+      },
+      {
+        "number": 47399,
+        "title": "feat(Archive/Collatz): formalize finite residue plateaus",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47399",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47399/commits/974b45c749f5bc4875c16d0b47515fd8dbb4d3a8"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49531460777"
+          },
+          {
+            "label": "Summary bot failed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49531460495/job/152496557742"
+          },
+          {
+            "label": "Research fork #12",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12"
+          }
+        ]
+      },
+      {
+        "number": 47400,
+        "title": "feat(Analysis/Normed/Group/AddCircle): bound escape under multiplication",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47400",
+        "status": "Closed without merge",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/leanprover-community/mathlib4/pull/47400/commits/3eae74e6a928c86b0ca67833afb8512439025c4e"
+          },
+          {
+            "label": "Build and style passed",
+            "href": "https://github.com/leanprover-community/mathlib4/actions/runs/49532414966"
+          },
+          {
+            "label": "Left to Solve #251064",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251064"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tau-ceti",
+    "name": "Tau Ceti",
+    "href": "https://github.com/TauCetiProject/TauCeti",
+    "note": "New formalizations require a specific roadmap target. No submissions are on record.",
+    "links": [
+      {
+        "label": "Tau Ceti contribution rules",
+        "href": "https://github.com/TauCetiProject/TauCeti/blob/main/AGENTS.md"
+      }
+    ],
+    "entries": []
+  },
+  {
+    "id": "merely-true",
+    "name": "merely-true",
+    "href": "https://github.com/merely-true/merely-true",
+    "note": "Contributor approval requested for the finite Collatz odd-count criteria.",
+    "links": [
+      {
+        "label": "Contributor approval request #44",
+        "href": "https://github.com/merely-true/merely-true/issues/44"
+      }
+    ],
+    "entries": []
+  },
+  {
+    "id": "formal-conjectures",
+    "name": "Formal Conjectures",
+    "href": "https://github.com/google-deepmind/formal-conjectures",
+    "entries": [
+      {
+        "number": 10342,
+        "title": "fix(Millennium/BSD): make the Mordell–Weil instance explicit",
+        "href": "https://github.com/google-deepmind/formal-conjectures/pull/10342",
+        "status": "Merged",
+        "links": [
+          {
+            "label": "Original patch and dependency audit by @pdxred",
+            "href": "https://github.com/google-deepmind/formal-conjectures/issues/8549#issuecomment-7242381754"
+          },
+          {
+            "label": "Left to Solve checker-pin draft #289820",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/289820"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "formal-papers-2026",
+    "name": "Formal Papers 2026",
+    "href": "https://github.com/google-deepmind/formal-papers-2026",
+    "entries": [
+      {
+        "number": 53,
+        "title": "Formalize Residual Compression in SAT Search and the P versus NP Problem",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/53",
+        "status": "Open",
+        "links": [
+          {
+            "label": "SciLayer preprint",
+            "href": "https://sci-layer.vercel.app/articles/residual-compression-p-versus-np"
+          },
+          {
+            "label": "Left to Solve research #251062",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "left-to-solve-research-fork",
+    "name": "Left to Solve research fork",
+    "href": "https://github.com/ilakkmanoharan/open-math-agents/pulls?q=is%3Apr+author%3Ailakkmanoharan",
+    "entries": [
+      {
+        "number": 12,
+        "title": "Collatz research: certify arbitrarily long residue representative plateaus",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12/commits/ce41a6b448098b12c9b78aa57112ae7b7c67f5a5"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "title": "Record identity-return progressions for residue-affine maps",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/11",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/11/commits/044e7af936a1439b39136b4ae7d17e1914754cbb"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "Hilbert curve research: expand the fixed-seven recurrence with varying corrections",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/10/commits/f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "Hilbert octant research: prove initial basin through its boundary",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/9/commits/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "Lean foundations for residue-affine descent and survivor stabilization",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/8/commits/29474376dda155ded3d9245fa5822212b6aa12b6"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Recover exact seed classes from repeated residue factors",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/7/commits/a47cece6a9dbeb56246a1bb09023f5aa5865212c"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Exact descent after three expansions in the ternary seven-cycle map",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/6/commits/fad0eccc952f774cc26771a02fefdf80b4068ceb"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Collatz research: Lean-verified orbit-intersection sieve modulo 4608",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/5",
+        "status": "Open draft",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/5/commits/6090887bb610625a82901e3498ab79ace88a5f53"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Lean-checked proof of the proposed bounded-replay step R2.H3.R2.H3.",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/4",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/4/commits/fb5b97f0c384d97b7a7c476f8422d89d7a355daa"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Lean-verified bound on distinguishable R2.H3 prefixes",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/3",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/3/commits/c674f3cf50e845244198acd8cb18ed7232480637"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Lean-verified witness recovery for fixed-order SAT",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/2",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/2/commits/f3ae4384d1eca60be96570aa0ba1673dbee13c80"
+          }
+        ]
+      },
+      {
+        "number": 1,
+        "title": "Lean checks for adaptive SAT splitting and renaming caches",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
+        "status": "Open draft",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/1/commits/7e7973d1284319474540e00270fd04441a29820f"
+          }
+        ]
+      }
+    ]
+  }
+]

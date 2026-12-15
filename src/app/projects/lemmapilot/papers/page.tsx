@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import papers from "../papers.json";
 import prGroups from "../left-to-solve-pr-index.json";
+import { ResearchVenueIndex, researchVenueGroups } from "../research-venue-index";
 
 export const metadata: Metadata = {
   title: "Research Papers | LemmaPilot",
@@ -41,7 +42,11 @@ const papersWithPullRequests = papers.map((paper) => {
     return [];
   });
 
-  return { ...paper, prs };
+  const venuePrs = researchVenueGroups.flatMap(({ name, entries }) =>
+    entries.filter(({ links }) => links.some(({ href }) => urls.has(href)))
+      .map((request) => ({ ...request, venue: name })),
+  );
+  return { ...paper, prs, venuePrs };
 });
 
 const linkedNumbers = new Set(papersWithPullRequests.flatMap(({ prs }) => prs.map(({ number }) => number)));
@@ -62,6 +67,8 @@ export default function PapersPage() {
         <Link className="underline underline-offset-4" href="/projects/lemmapilot/beal-conjecture#beal-research">Beal</Link>
       </nav>
       <nav aria-label="Publication venues" className="mt-5 flex flex-wrap gap-4 text-sm">
+        <a className="underline underline-offset-4" href="#research-venues">Other PR venues</a>
+        <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib</Link>
         {unassigned.length > 0 && <a className="underline underline-offset-4" href="#standalone-prs">Standalone PRs</a>}
         {venues.map(({ name, key }) => <a key={key} className="underline underline-offset-4" href={`#${key}`}>{name}</a>)}
       </nav>
@@ -95,6 +102,19 @@ export default function PapersPage() {
                       </ul>
                     </details>
                   )}
+                  {paper.venuePrs.length > 0 && (
+                    <details className="mt-4 border-t pt-3 text-sm">
+                      <summary className="cursor-pointer font-medium">Other venue PRs ({paper.venuePrs.length})</summary>
+                      <ul className="mt-2 space-y-2">
+                        {paper.venuePrs.map(({ venue, number, title, href, status }) => (
+                          <li key={href}>
+                            <a className="underline underline-offset-4" href={href}>{venue} #{number} · {title}</a>
+                            <span className="text-muted-foreground"> · {status}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
                 </li>
               ))}
             </ul>
@@ -114,6 +134,7 @@ export default function PapersPage() {
           </ul>
         </section>
       )}
+      <ResearchVenueIndex />
     </main>
   );
 }

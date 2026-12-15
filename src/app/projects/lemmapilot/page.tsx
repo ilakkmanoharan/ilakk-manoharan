@@ -5,7 +5,8 @@ import { interests } from "./interests";
 import pnpCatalogue from "./p-versus-np/verified-results.json";
 import papers from "./papers.json";
 import leftToSolvePrs from "./left-to-solve-prs.json";
-import leftToSolvePrIndex from "./left-to-solve-pr-index.json";
+import { LeftToSolveArchive, leftToSolvePrCount } from "./left-to-solve-archive";
+import { ResearchVenueIndex } from "./research-venue-index";
 import { otherSubmissions } from "./submissions";
 import { getProgress, trackedProblem } from "./progress";
 
@@ -13,8 +14,6 @@ export const metadata: Metadata = {
   title: "LemmaPilot | Mathematical research in Lean",
   description: "Ilakkuvaselvi Manoharan’s proofs, partial results, and problem reviews, with worked examples and video explanations.",
 };
-
-const leftToSolvePrCount = leftToSolvePrIndex.reduce((count, { entries }) => count + entries.length, 0);
 
 const sections = [
   { title: "Proofs and partial results", phase: "research" },
@@ -54,7 +53,9 @@ export default async function LemmaPilotPage() {
         </p>
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
           <a className="font-semibold underline underline-offset-4" href="#product-demo">Product demo</a>
-          <a className="underline underline-offset-4" href="#left-to-solve-prs">Pull requests</a>
+          <a className="underline underline-offset-4" href="#left-to-solve-prs">Left to Solve PRs</a>
+          <a className="underline underline-offset-4" href="#research-venues">Other PR venues</a>
+          <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib</Link>
           <a className="underline underline-offset-4" href="/lemmapilot/master-list.html">Research master list</a>
           <Link className="underline underline-offset-4" href={base + "/papers"}>Papers</Link>
           <a className="underline underline-offset-4" href="#submissions">Submissions</a>
@@ -235,43 +236,9 @@ export default async function LemmaPilotPage() {
         <p className="mt-2 text-sm text-muted-foreground">
           The archive covers conjecture proposals, reductions, proofs, supporting research, and project records. Each entry links to the original PR and the associated papers where available.
         </p>
-        {leftToSolvePrIndex.map(({ title, entries }, index) => (
-          <details key={title} className="mt-3 rounded-xl border p-4" open={index === 0 ? true : undefined}>
-            <summary className="cursor-pointer font-semibold">{title}</summary>
-            <p className="mt-2 text-sm text-muted-foreground">
-              {entries.map(({ number }, entryIndex) => (
-                <span key={number}>
-                  {entryIndex > 0 && ", "}
-                  <a className="underline underline-offset-4" href={`#left-to-solve-pr-${number}`}>#{number}</a>
-                </span>
-              ))}
-            </p>
-            <ul className="mt-3 divide-y divide-border">
-              {entries.map(({ number, title, description, reference, relatedPapers }) => (
-                <li key={number} id={`left-to-solve-pr-${number}`} className="scroll-mt-24 py-3">
-                  <a className="font-medium underline underline-offset-4" href={`https://github.com/lefttosolve2/open-math-agents/pull/${number}`}>
-                    #{number} · {title}
-                  </a>
-                  <p className="mt-1 text-sm text-muted-foreground">{description}</p>
-                  {reference.href && !relatedPapers.some(({ href }) => href === reference.href) && (
-                    <a className="mt-1 inline-block text-sm underline underline-offset-4" href={reference.href}>{reference.label}</a>
-                  )}
-                  {relatedPapers.length > 0 && (
-                    <ul className="mt-1 space-y-1 text-sm">
-                      {relatedPapers.map(({ href, title, relationship }) => (
-                        <li key={href}>
-                          <a className="underline underline-offset-4" href={href}>{title}</a>
-                          {relationship === "related" && <span className="text-muted-foreground"> · Related research</span>}
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </details>
-        ))}
+        <LeftToSolveArchive />
       </section>
+      <ResearchVenueIndex />
       <section id="papers" className="mt-12 scroll-mt-24" aria-labelledby="papers-heading">
         <h2 id="papers-heading" className="font-heading text-2xl font-semibold">Research papers</h2>
         <Link className="mt-2 inline-block underline underline-offset-4" href={base + "/papers"}>Browse papers by venue</Link>

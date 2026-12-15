@@ -992,6 +992,70 @@
         ]
       },
       {
+        "number": 289230,
+        "title": "Collatz research: Finite odd-count descent and a stopping deadline",
+        "description": "Lean verifies the finite odd-count descent test, its ordinary stopping deadline, and the reduction under a universal odd-window hypothesis. The converse is proved on paper.",
+        "reference": {
+          "label": "Preprint",
+          "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions",
+            "title": "Analytic Collatz Reductions and Finite Descent Certificates",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 289164,
+        "title": "Collatz research: Seed-dependent harmonic bound and the escape hypothesis",
+        "description": "Lean verifies the finite descent-certificate reduction. The paper gives the seed-dependent harmonic bound and states the open forced-deficit hypothesis.",
+        "reference": {
+          "label": "Preprint",
+          "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions",
+            "title": "Analytic Collatz Reductions and Finite Descent Certificates",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 289150,
+        "title": "Collatz research: Survivor exhaustion and Dirichlet energy",
+        "description": "Lean verifies equivalence to finite survivor exhaustion. The paper establishes the Dirichlet energy limit and the equivalent open energy criterion.",
+        "reference": {
+          "label": "Preprint",
+          "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions",
+            "title": "Analytic Collatz Reductions and Finite Descent Certificates",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
+        "number": 288015,
+        "title": "Collatz research: finite parity-witness bounds for residue 27",
+        "description": "Lean checks the affine parity bijection, finite cofactor bound, and positive shortcut seeds below 500. The paper proves sharper counts and leaves the universal witness hypothesis open.",
+        "reference": {
+          "label": "Preprint",
+          "href": "https://sci-layer.vercel.app/articles/collatz-parity-witness-counts"
+        },
+        "relatedPapers": [
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-parity-witness-counts",
+            "title": "Finite Parity-Witness Counts and a Pointwise Restriction for Collatz",
+            "relationship": "paper"
+          }
+        ]
+      },
+      {
         "number": 277443,
         "title": "Fixed-window parity witnesses for Collatz residue 27",
         "description": "Lean classifies the five cofactor classes with positive parity credit by shortcut 16 and proves short residual witnesses for the classes 9 and 11 modulo 16.",
@@ -1982,6 +2046,16 @@
   {
     "title": "Birch and Swinnerton-Dyer conjecture",
     "entries": [
+      {
+        "number": 289820,
+        "title": "[infra] Prepare the strong BSD statement repair for the checker pin",
+        "description": "Stages the merged Formal Conjectures instance repair for the Left to Solve checker pin. The four-statement audit and adoption at the checker pin are pending.",
+        "reference": {
+          "label": "Merged Formal Conjectures repair",
+          "href": "https://github.com/google-deepmind/formal-conjectures/pull/10342"
+        },
+        "relatedPapers": []
+      },
       {
         "number": 274551,
         "title": "Strong BSD over ℚ: a four-hypothesis reduction",

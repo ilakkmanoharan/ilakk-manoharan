@@ -666,6 +666,14 @@
       {
         "label": "alphaXiv",
         "href": "https://www.alphaxiv.org/abs/2612.fifty-nine-fractal-cycle-entry-conjectures"
+      },
+      {
+        "label": "Hilbert octant strict basin research PR #13",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/13"
+      },
+      {
+        "label": "Hilbert octant Mathlib Archive PR #47398",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47398"
       }
     ]
   },
@@ -748,6 +756,10 @@
       {
         "label": "Lean-checked residue plateau research PR #12",
         "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12"
+      },
+      {
+        "label": "Mathlib Archive PR #47399",
+        "href": "https://github.com/leanprover-community/mathlib4/pull/47399"
       }
     ]
   },

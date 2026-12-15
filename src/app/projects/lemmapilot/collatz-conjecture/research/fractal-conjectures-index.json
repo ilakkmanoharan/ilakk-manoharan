@@ -2053,6 +2053,21 @@
       "status": "Lean checked",
       "pr": "https://github.com/leanprover-community/mathlib4/pull/47372",
       "lean": "theorem Int.modEq_pow_iff_iterate_modEq {f : ℤ → ℤ} {m : ℤ} (hm : m ≠ 0) (step : ∀ ⦃x y : ℤ⦄, x ≡ y [ZMOD m] → ∃ a : ℤ, IsCoprime m a ∧ m * (f y - f x) = a * (y - x)) (n : ℕ) {x y : ℤ} : x ≡ y [ZMOD m ^ n] ↔ ∀ k < n, f^[k] x ≡ f^[k] y [ZMOD m]"
+    },
+    "HilbertOctant.catalogue_basin": {
+      "declaration": "HilbertOctant.catalogue_basin",
+      "scope": "All positive seeds below 8¹⁸ − 15 enter the designated cycle of the exact published Fractal59.rule30 step function.",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "source": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/HilbertOctantCatalogueAudit.lean",
+      "report": "https://github.com/ilakkmanoharan/open-math-agents/blob/ae8392bab1925d263d6b64cdedd569e4f4f83ff7/research/hilbert-octant-strict-basin/AXIOMS.txt",
+      "pr": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+      "version": "Lean 4.33.1",
+      "commit": "ae8392bab1925d263d6b64cdedd569e4f4f83ff7",
+      "status": "Lean checked",
+      "lean": "theorem catalogue_basin (n : ℕ) (hn : 0 < n) (hupper : n < 8 ^ 18 - 15) :\n    ∃ k : ℕ, Fractal59.iterate Fractal59.rule30.step k n ∈ Fractal59.rule30.cycle"
     }
   },
   "entries": [
@@ -6570,16 +6585,40 @@
       "reductions": [
         {
           "id": "hilbert-octant-initial-basin",
-          "title": "Hilbert octant bounded basin",
-          "scope": "The block-return proof establishes cycle entry for every seed 1 ≤ n < 8¹⁸ − 15 and covers initial 8-adic orders at most 17. Lean 4.33.1 verifies that the first block at n = 8¹⁸ − 15 grows and that this boundary seed first enters the cycle at iterate 55. Together these results give cycle entry for every seed 1 ≤ n ≤ 8¹⁸ − 15.",
-          "status": "Paper proof below the boundary · Lean-checked boundary",
-          "proofIds": [],
+          "title": "Hilbert octant strict initial basin",
+          "scope": "Lean 4.33.1 verifies that every seed 0 < n < 8¹⁸ − 15 enters 1 → 3 → 8 → 1 under the exact published rule 30. The proof uses initial 8-adic orders at most 17 and strict descent at block returns.",
+          "status": "Lean checked · Strict interval",
+          "proofIds": [
+            "HilbertOctant.catalogue_basin"
+          ],
           "papers": [
             {
               "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
               "url": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
               "relationship": "paper"
             },
+            {
+              "title": "Hilbert octant strict basin research PR #13",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+              "relationship": "research PR"
+            }
+          ],
+          "mathlib": [
+            {
+              "number": 47398,
+              "url": "https://github.com/leanprover-community/mathlib4/pull/47398",
+              "status": "Open PR",
+              "scope": "Mathlib Archive port of the strict initial basin for 0 < n < 8¹⁸ − 15, checked in Codespaces with Lean 4.37.0-rc2."
+            }
+          ]
+        },
+        {
+          "id": "hilbert-octant-basin-boundary",
+          "title": "Hilbert octant boundary seed",
+          "scope": "At n = 8¹⁸ − 15, Lean 4.33.1 verifies that the first block grows and that the orbit first enters the cycle at iterate 55. Together with the strict interval proof, this establishes entry for every seed 0 < n ≤ 8¹⁸ − 15. Universal entry for larger starts remains open.",
+          "status": "Lean checked · Boundary seed",
+          "proofIds": [],
+          "papers": [
             {
               "title": "Hilbert octant boundary research PR #9",
               "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
@@ -6604,6 +6643,11 @@
           "title": "Hilbert octant boundary research PR #9",
           "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
           "relationship": "research PR"
+        },
+        {
+          "title": "Hilbert octant strict basin research PR #13",
+          "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/13",
+          "relationship": "research PR"
         }
       ],
       "mathematicalStatus": "Open",
@@ -6613,6 +6657,12 @@
           "url": "https://github.com/leanprover-community/mathlib4/pull/47363",
           "status": "Open PR",
           "scope": "Shared rank-descent implication with the descent premise still open for this rule."
+        },
+        {
+          "number": 47398,
+          "url": "https://github.com/leanprover-community/mathlib4/pull/47398",
+          "status": "Open PR",
+          "scope": "Mathlib Archive port of the strict initial basin for 0 < n < 8¹⁸ − 15, checked in Codespaces with Lean 4.37.0-rc2."
         }
       ],
       "computationalEvidence": {

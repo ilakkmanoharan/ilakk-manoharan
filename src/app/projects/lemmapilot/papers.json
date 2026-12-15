@@ -723,7 +723,7 @@
   },
   {
     "title": "The Backward Collatz Fractal and the Problem of Descent",
-    "summary": "We study the geometry of the backward Collatz tree and give a growing-precision sieve for strict descent.",
+    "summary": "Develops a growing-precision sieve for strict descent in the backward Collatz tree. Lean verifies that 2^(2m) − 1 stays the least surviving representative of its residue class at every depth from 2m through 3m for m ≥ 1.",
     "links": [
       {
         "label": "SciLayer",
@@ -744,6 +744,10 @@
       {
         "label": "ResidueDescent.lean",
         "href": "https://github.com/ilakkmanoharan/SciLayer/blob/main/content/articles/backward-collatz-fractal-descent/ResidueDescent.lean"
+      },
+      {
+        "label": "Lean-checked residue plateau research PR #12",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/12"
       }
     ]
   },

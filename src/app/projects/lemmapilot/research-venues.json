@@ -1156,7 +1156,7 @@
         "number": 6534,
         "title": "Add finite Collatz parity itineraries and descent certificates roadmap",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534",
-        "status": "New roadmap proposal open for review. Hosted CI requires workflow approval. The six prototype statements elaborate on the pinned toolchain.",
+        "status": "The automated roadmap review approved the proposal. Maintainer approval and Atlas publication are pending. The six prototype statements elaborate on the pinned toolchain.",
         "links": [
           {
             "label": "Atlas publishing run · December 15",
@@ -1174,13 +1174,17 @@
       },
       {
         "number": 6541,
-        "title": "Specify a large prime divisor of an odd prime-power divisor sum",
+        "title": "Specify prime divisors of geometric sums",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541",
-        "status": "Roadmap amendment open for review. Hosted CI requires workflow approval. The separate one-file proof checked in Codespaces.",
+        "status": "Revised after automated review. Codespaces verified the generalized geometric-sum theorem and the original OEIS bound in one Lean file. Maintainer review is pending.",
         "links": [
           {
             "label": "Existing Atlas roadmap · amendment pending",
             "href": "https://taucetiproject.org/atlas/#view=roadmap&id=tauceti%3ATauCetiRoadmap%2FPrimitivePrimeDivisors"
+          },
+          {
+            "label": "Automated review requesting the generalized result",
+            "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541#issuecomment-7755900320"
           },
           {
             "label": "Merged OEIS A374464 parent reduction #188764",

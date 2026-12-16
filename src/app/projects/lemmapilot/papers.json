@@ -42,6 +42,14 @@
       {
         "label": "Prior adic survivors paper",
         "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+      },
+      {
+        "label": "Zenodo version DOI",
+        "href": "https://doi.org/10.5281/zenodo.25266004"
+      },
+      {
+        "label": "Public Zenodo record",
+        "href": "https://zenodo.org/records/25266004"
       }
     ]
   },
@@ -84,6 +92,10 @@
       {
         "label": "Source research conversation",
         "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.arithmetic-geometry-collatz-dynamics"
       }
     ]
   },
@@ -126,6 +138,10 @@
       {
         "label": "Source research conversation",
         "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.tensor-powers-polynomial-energies-descent"
       }
     ]
   },
@@ -196,6 +212,10 @@
       {
         "label": "Source research conversation",
         "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.adic-geometry-collatz-survivor-trees"
       }
     ]
   },
@@ -308,6 +328,10 @@
       {
         "label": "Source research conversation",
         "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.fractal-structure-exceptional-trajectories"
       }
     ]
   },
@@ -350,6 +374,10 @@
       {
         "label": "Source research conversation",
         "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.formal-certificate-architecture-residue-affine-descent"
       }
     ]
   },
@@ -408,6 +436,10 @@
       {
         "label": "Source research conversation",
         "href": "https://chatgpt.com/share/6b205b03-9194-83e9-a2cf-4e2dda1b088e"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.periodic-orbits-residue-affine-zeta"
       }
     ]
   },

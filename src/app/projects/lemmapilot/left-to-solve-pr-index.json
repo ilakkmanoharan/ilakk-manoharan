@@ -1721,17 +1721,22 @@
       },
       {
         "number": 273343,
-        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture in Dimension 2",
-        "description": "Rule 34 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "title": "Ternary Deleted-Cell Cycle-Entry Conjecture",
+        "description": "Open family proposal for every depth d ≥ 2. Rule 34 in the 59-map catalogue preserves the original depth-2 case.",
         "reference": {
-          "label": "",
-          "href": ""
+          "label": "SciLayer review study",
+          "href": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence"
         },
         "relatedPapers": [
           {
             "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
             "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
             "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence",
+            "title": "Review Decisions on Cycle-Entry Proposals and Lean Evidence",
+            "relationship": "related"
           }
         ],
         "status": "Open"
@@ -1874,17 +1879,22 @@
       },
       {
         "number": 273373,
-        "title": "Thue–Morse Cycle-Entry Conjecture at Binary Depth 2",
-        "description": "Rule 43 in the 59-map catalogue. Asks whether every positive start enters the map’s designated cycle.",
+        "title": "Thue–Morse Cycle-Entry Conjecture",
+        "description": "Open family proposal for every depth d ≥ 2. Rule 43 in the 59-map catalogue preserves the original depth-2 case.",
         "reference": {
-          "label": "",
-          "href": ""
+          "label": "SciLayer review study",
+          "href": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence"
         },
         "relatedPapers": [
           {
             "href": "https://sci-layer.vercel.app/articles/fifty-nine-fractal-cycle-entry-conjectures",
             "title": "Fifty-Nine Fractal-Inspired Collatz Cycle-Entry Conjectures",
             "relationship": "paper"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence",
+            "title": "Review Decisions on Cycle-Entry Proposals and Lean Evidence",
+            "relationship": "related"
           }
         ],
         "status": "Open"

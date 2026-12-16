@@ -1,5 +1,27 @@
 [
   {
+    "title": "Review Decisions on Cycle-Entry Proposals and Lean Evidence",
+    "summary": "A technical note evaluating the two cycle-entry family proposals, preserved finite evidence, and corrections to Lean selector-residual and selector-cache interfaces.",
+    "links": [
+      {
+        "label": "SciLayer technical note",
+        "href": "https://sci-layer.vercel.app/articles/review-decisions-cycle-entry-and-lean-evidence"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/review-decisions-cycle-entry-and-lean-evidence/review-decisions-cycle-entry-and-lean-evidence.pdf"
+      },
+      {
+        "label": "Ternary Deleted-Cell proposal #273343",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/273343"
+      },
+      {
+        "label": "Thue–Morse proposal #273373",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/273373"
+      }
+    ]
+  },
+  {
     "title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
     "summary": "Finite parity words for shortcut Collatz admit a bijection with residues modulo powers of two and exact affine endpoint and composition formulas. This note proves the signed descent test, the integer cutoff for contracting branches, and the finite survivor test by intersecting all contracting-prefix bounds. GitHub Codespaces checked 28 Lean declarations. Universal survivor exhaustion remains open.",
     "links": [

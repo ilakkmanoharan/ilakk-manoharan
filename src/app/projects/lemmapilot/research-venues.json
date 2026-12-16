@@ -1180,11 +1180,15 @@
         "number": 6541,
         "title": "Specify prime divisors of geometric sums",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541",
-        "status": "Revised after automated review. Codespaces verified the generalized geometric-sum theorem and the original OEIS bound in one Lean file. Maintainer review is pending.",
+        "status": "The automated re-review approved the revised geometric-sum theorem and OEIS bound. Codespaces verified both in one Lean file. Maintainer review is pending.",
         "links": [
           {
             "label": "Existing Atlas roadmap · amendment pending",
             "href": "https://taucetiproject.org/atlas/#view=roadmap&id=tauceti%3ATauCetiRoadmap%2FPrimitivePrimeDivisors"
+          },
+          {
+            "label": "Automated approval of the revised roadmap",
+            "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6541#issuecomment-7759144370"
           },
           {
             "label": "Automated review requesting the generalized result",

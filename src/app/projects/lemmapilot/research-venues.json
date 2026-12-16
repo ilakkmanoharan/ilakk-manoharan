@@ -12,6 +12,30 @@
     ],
     "entries": [
       {
+        "number": 44,
+        "title": "Archive the exact mo-302997 shorter proof and target audit",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/44",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned exact proof and verification",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/44/commits/fb5a3e355eeeeab7115194e07eb1359922ffbb1d"
+          },
+          {
+            "label": "Upstream exact checker PR #304096",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/304096"
+          },
+          {
+            "label": "UAC-034–035 parent LemmaPilot PR #39 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/39"
+          },
+          {
+            "label": "UAC-034–035 public research-fork PR #16",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          }
+        ]
+      },
+      {
         "number": 43,
         "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/43",
@@ -88,6 +112,14 @@
           {
             "label": "Left to Solve research-fork PR #16",
             "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          },
+          {
+            "label": "Upstream exact checker PR #304096",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/304096"
+          },
+          {
+            "label": "LemmaPilot exact proof PR #44 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/44"
           }
         ]
       },
@@ -423,6 +455,14 @@
           {
             "label": "LemmaPilot research PR #39 (private)",
             "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/39"
+          },
+          {
+            "label": "Upstream exact checker PR #304096",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/304096"
+          },
+          {
+            "label": "LemmaPilot exact proof PR #44 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/44"
           }
         ]
       },

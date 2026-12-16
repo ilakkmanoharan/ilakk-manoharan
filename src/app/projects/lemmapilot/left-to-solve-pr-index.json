@@ -2231,6 +2231,43 @@
     ]
   },
   {
+    "title": "Markov-chain perturbation bounds",
+    "entries": [
+      {
+        "number": 304096,
+        "title": "mo-302997: Shorter Frobenius perturbation proof",
+        "description": "The registered theorem bounds the Frobenius distance between the nth powers of two row-stochastic matrices. This replacement uses the credited mixed-power telescope and Mathlib row-stochastic bounds. The official comparison counts 1,345 characters compared with 1,481 in the merged proof. A pinned Lean 4.33.1 Codespaces replay checked the exact statement and kernel axioms with narrowed imports after the stock full-import statement build timed out.",
+        "reference": {
+          "label": "LemmaPilot exact proof PR #44 (private)",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/44"
+        },
+        "relatedPapers": [
+          {
+            "title": "Registered Left to Solve target",
+            "href": "https://lefttosolve.com/p/mo-302997",
+            "relationship": "evidence"
+          },
+          {
+            "title": "Pinned Lean submission",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/304096/commits/00323b08f966f3d47fa660d1e8818e0416166ab5",
+            "relationship": "evidence"
+          },
+          {
+            "title": "UAC-034–035 source research PR #16",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16",
+            "relationship": "evidence"
+          },
+          {
+            "title": "First merged proof and attribution",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/164795",
+            "relationship": "evidence"
+          }
+        ],
+        "status": "Open · exact Codespaces replay passed · upstream verdict pending"
+      }
+    ]
+  },
+  {
     "title": "Left to Solve project records",
     "entries": [
       {

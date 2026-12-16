@@ -12,6 +12,38 @@
     ],
     "entries": [
       {
+        "number": 43,
+        "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/43",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/43/commits/ca99e53a9969f2b61663934ffcc777e85648ce82"
+          },
+          {
+            "label": "Left to Solve research-fork PR #19",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/19"
+          }
+        ]
+      },
+      {
+        "number": 42,
+        "title": "UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/42",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/42/commits/e6b4a6cf1d0ae570941f2d6c350168725b718652"
+          },
+          {
+            "label": "Left to Solve research-fork PR #18",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/18"
+          }
+        ]
+      },
+      {
         "number": 41,
         "title": "UAC-086–088 research evidence: finite Collatz parity precision and quotient obstruction",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41",
@@ -330,6 +362,38 @@
     "name": "Left to Solve research fork",
     "href": "https://github.com/ilakkmanoharan/open-math-agents/pulls?q=is%3Apr+author%3Ailakkmanoharan",
     "entries": [
+      {
+        "number": 19,
+        "title": "UAC-079 research evidence: certify the 80-site diffusion-decay toy model",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/19",
+        "status": "Open · supporting research in the public fork",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/19/commits/caa62613a66872cf0ebf85c77b0e8d2795ba0296"
+          },
+          {
+            "label": "LemmaPilot research PR #43 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/43"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "title": "UAC-065–067 research evidence: spherical gravity and Earth–Mars ratios",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/18",
+        "status": "Open · supporting research in the public fork",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/18/commits/b63697b7b2e2332c2951e182c44680382a52bc62"
+          },
+          {
+            "label": "LemmaPilot research PR #42 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/42"
+          }
+        ]
+      },
       {
         "number": 17,
         "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",

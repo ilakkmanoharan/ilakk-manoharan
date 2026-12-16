@@ -54,6 +54,7 @@ export default async function LemmaPilotPage() {
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
           <a className="font-semibold underline underline-offset-4" href="#product-demo">Product demo</a>
           <a className="underline underline-offset-4" href="#pr-index">Research pull requests</a>
+          <a className="underline underline-offset-4" href="/lemmapilot/pr-versions.html">PR version graph</a>
           <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib</Link>
           <a className="underline underline-offset-4" href="/lemmapilot/master-list.html">Research master list</a>
           <Link className="underline underline-offset-4" href={base + "/papers"}>Papers</Link>

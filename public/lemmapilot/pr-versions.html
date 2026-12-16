@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The public LemmaLib pull request version graph for Ilakkuvaselvi Manoharan’s Lean research.">
+  <title>PR version graph · LemmaPilot</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f7f5ef;
+      --surface: #fffdf8;
+      --text: #222a27;
+      --muted: #4b5a55;
+      --link: #155650;
+      --line: #c5cfc6;
+      --rail: #568176;
+      --soft: #e8efe8;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.6 system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    a { color: var(--link); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    code { font-size: .93em; overflow-wrap: anywhere; }
+    main { width: min(100% - 2rem, 58rem); margin-inline: auto; padding-block: 2rem 4rem; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 600; line-height: 1.13; }
+    h1 { margin: 1.35rem 0 .65rem; font-size: clamp(2.6rem, 8vw, 4.75rem); letter-spacing: -.055em; }
+    h2 { margin: .15rem 0 .6rem; font-size: clamp(1.6rem, 4vw, 2.35rem); letter-spacing: -.025em; }
+    h3 { margin: 0; font-size: 1.04rem; line-height: 1.4; }
+    p { margin: .5rem 0; }
+    .intro { max-width: 42rem; color: var(--muted); font-size: 1.1rem; }
+    .back, .jump, .origin, .status, .parent, .links { font-size: .9rem; }
+    .jump { display: flex; flex-wrap: wrap; gap: .1rem 1.25rem; margin-top: 1.4rem; }
+    .archive { margin: 1.75rem 0 0; padding: 1rem 1.15rem; background: var(--soft); border: 1px solid var(--line); border-radius: .5rem; }
+    .history { margin-top: 2.4rem; padding-top: 1.45rem; border-top: 1px solid var(--line); }
+    .status { color: var(--muted); }
+    .origin { margin-top: 1.2rem; }
+    .versions { margin: .65rem 0 0 .6rem; padding-left: 1.25rem; border-left: 2px solid var(--rail); list-style: none; }
+    .versions > li { position: relative; margin-bottom: .9rem; }
+    .versions > li::before {
+      position: absolute;
+      top: 1.1rem;
+      left: -1.62rem;
+      width: .6rem;
+      height: .6rem;
+      border-radius: 50%;
+      background: var(--link);
+      box-shadow: 0 0 0 .24rem var(--background);
+      content: "";
+    }
+    .version { padding: .9rem 1.15rem; background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; }
+    .version p { margin-block: .3rem; }
+    .version .links { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; margin-top: .65rem; }
+    .parent { color: var(--muted); }
+    .version-label { color: var(--link); margin-right: .35rem; }
+    :target { scroll-margin-top: 1rem; }
+    .version:target { border-color: var(--link); }
+    @media (max-width: 30rem) {
+      main { padding-top: 1.2rem; }
+      .versions { margin-left: .35rem; padding-left: .9rem; }
+      .versions > li::before { left: -1.27rem; }
+      .version { padding-inline: .8rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="/projects/lemmapilot">← LemmaPilot</a>
+    <header>
+      <h1>PR version graph</h1>
+      <p class="intro">Explore the archived public LemmaLib pull requests. Follow the parent links or open a pinned Git tree to continue from any version.</p>
+      <nav class="jump" aria-label="Pull requests on this page">
+        <a href="#pr-1">#1 Tensor geometry roadmap</a>
+        <a href="#pr-2">#2 Collatz and Beal modules</a>
+      </nav>
+    </header>
+
+    <section class="history" id="pr-1" aria-labelledby="pr-1-title">
+      <h2 id="pr-1-title">Tensor geometry roadmap</h2>
+      <p><a href="https://github.com/ilakkmanoharan/lemmalib/pull/1">LemmaLib PR #1</a> · <a href="https://github.com/ilakkmanoharan/lemmalib/commit/e74e971dad2ea5f519b966c92aaec154c2c94e2b">Merge commit</a></p>
+      <p class="status">The pull request was merged from v4. GitHub lists zero review submissions and discussion comments for this pull request.</p>
+      <p class="origin" id="pr-1-base">PR base · <a href="https://github.com/ilakkmanoharan/lemmalib/commit/3261f49dc2c4afc9f6220ab13e81d81910091c0d"><code>3261f49dc</code></a></p>
+      <ol class="versions" role="list" aria-label="LemmaLib PR 1 version lineage">
+        <li>
+          <article class="version" id="pr-1-v1" aria-labelledby="pr-1-v1-title">
+            <h3 id="pr-1-v1-title"><span class="version-label">v1</span> Archive the roadmap and checked evidence</h3>
+            <p class="parent">Parent · <a href="#pr-1-base">PR base</a></p>
+            <p>Added nine Lean files, including the original roadmap formalizations.</p>
+            <p class="links">
+              <a href="https://github.com/ilakkmanoharan/lemmalib/commit/dcb7f14d0126197f570571f61ae61312fbf155d4">Commit <code>dcb7f14d0</code></a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/tree/dcb7f14d0126197f570571f61ae61312fbf155d4">Browse snapshot</a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/blob/dcb7f14d0126197f570571f61ae61312fbf155d4/research/tensor-geometry-roadmap/2026-12-15/README.md">Roadmap evidence</a>
+            </p>
+            <p><a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v1/research.md">Research note</a> · <a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v1/review.md">Review note</a></p>
+          </article>
+        </li>
+        <li>
+          <article class="version" id="pr-1-v2" aria-labelledby="pr-1-v2-title">
+            <h3 id="pr-1-v2-title"><span class="version-label">v2</span> Link the published ternary paper</h3>
+            <p class="parent">Parent · <a href="#pr-1-v1">v1</a></p>
+            <p>Updated the publication record with the alphaXiv link. Zero Lean file changes.</p>
+            <p class="links">
+              <a href="https://github.com/ilakkmanoharan/lemmalib/commit/23bbe90828e130578e521bae416f26c572d4aca5">Commit <code>23bbe9082</code></a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/tree/23bbe90828e130578e521bae416f26c572d4aca5">Browse snapshot</a>
+            </p>
+            <p><a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v2/research.md">Research note</a> · <a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v2/review.md">Review note</a></p>
+          </article>
+        </li>
+        <li>
+          <article class="version" id="pr-1-v3" aria-labelledby="pr-1-v3-title">
+            <h3 id="pr-1-v3-title"><span class="version-label">v3</span> Preserve the finite parity-word companion</h3>
+            <p class="parent">Parent · <a href="#pr-1-v2">v2</a></p>
+            <p>Added <code>ParityWord.lean</code> with its paper and axiom report.</p>
+            <p class="links">
+              <a href="https://github.com/ilakkmanoharan/lemmalib/commit/9e6d4f1c360e3be3635b01c398469c168e1afc17">Commit <code>9e6d4f1c3</code></a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/tree/9e6d4f1c360e3be3635b01c398469c168e1afc17">Browse snapshot</a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/blob/9e6d4f1c360e3be3635b01c398469c168e1afc17/research/tensor-geometry-roadmap/2026-12-15/finite-parity-words/AXIOMS.txt">Axiom report</a>
+            </p>
+            <p><a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v3/research.md">Research note</a> · <a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v3/review.md">Review note</a></p>
+          </article>
+        </li>
+        <li>
+          <article class="version" id="pr-1-v4" aria-labelledby="pr-1-v4-title">
+            <h3 id="pr-1-v4-title"><span class="version-label">v4</span> Archive the Formal Papers submission</h3>
+            <p class="parent">Parent · <a href="#pr-1-v3">v3</a></p>
+            <p>Added <code>MixedBlocks.lean</code> with Formal Papers verification evidence and links to the published papers.</p>
+            <p class="links">
+              <a href="https://github.com/ilakkmanoharan/lemmalib/commit/25145334b54024bf05b3291fbd820ea77eb9d024">Commit <code>25145334b</code></a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/tree/25145334b54024bf05b3291fbd820ea77eb9d024">Browse snapshot</a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/blob/25145334b54024bf05b3291fbd820ea77eb9d024/research/tensor-geometry-roadmap/2026-12-15/formal-papers/VERIFICATION.md">Lean verification</a>
+            </p>
+            <p><a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v4/research.md">Research note</a> · <a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-1/v4/review.md">Review note</a></p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section class="history" id="pr-2" aria-labelledby="pr-2-title">
+      <h2 id="pr-2-title">Collatz and Beal modules</h2>
+      <p><a href="https://github.com/ilakkmanoharan/lemmalib/pull/2">LemmaLib PR #2</a> · <a href="https://github.com/ilakkmanoharan/lemmalib/commit/a9590cfa7005170346b759c1d066db8f22b11cab">Merge commit</a></p>
+      <p class="status">The pull request was merged from v1 at <time datetime="2026-12-16T22:37:59Z">22:37:59 UTC on December 16, 2026</time>.</p>
+      <p class="origin" id="pr-2-base">PR base · <a href="https://github.com/ilakkmanoharan/lemmalib/commit/4a67367ec79a6e82581c59f3a0f2cc7c241a4e2a"><code>4a67367ec</code></a></p>
+      <ol class="versions" role="list" aria-label="LemmaLib PR 2 version lineage">
+        <li>
+          <article class="version" id="pr-2-v1" aria-labelledby="pr-2-v1-title">
+            <h3 id="pr-2-v1-title"><span class="version-label">v1</span> Modularize the checked research</h3>
+            <p class="parent">Parent · <a href="#pr-2-base">PR base</a></p>
+            <p>Added 534 Lean files and modified seven. The pinned Codespaces report records checks of 522 declaration-bearing modules and 592 named declaration checks.</p>
+            <p class="status"><a href="https://github.com/ilakkmanoharan/lemmalib/pull/2#issuecomment-7788067333">Codex review</a> (<code>chatgpt-codex-connector[bot]</code>) completed for this commit at <time datetime="2026-12-16T22:38:43.658232Z">22:38:43 UTC</time>, after merge, with zero findings.</p>
+            <p class="links">
+              <a href="https://github.com/ilakkmanoharan/lemmalib/commit/11ed31dd966487e5786705fd53d16f3bf57146d5">Commit <code>11ed31dd9</code></a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/tree/11ed31dd966487e5786705fd53d16f3bf57146d5">Browse snapshot</a>
+              <a href="https://github.com/ilakkmanoharan/lemmalib/blob/11ed31dd966487e5786705fd53d16f3bf57146d5/lean/modular-verification.md">Codespaces verification</a>
+            </p>
+            <p><a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-2/v1/research.md">Research note</a> · <a href="https://github.com/ilakkmanoharan/lemmalib/blob/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions/pr-2/v1/review.md">Review note</a></p>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <aside class="archive" aria-label="Source archive">
+      <a href="https://github.com/ilakkmanoharan/lemmalib/tree/d398647dd0c3e616b994289fd349b06ff7820ad8/research/pr-versions">Public source archive</a>
+      <p>Research notes, review history, and pinned revisions for the work of Ilakkuvaselvi Manoharan, Independent Researcher, Naperville, Illinois, USA. <a href="https://orcid.org/0009-0008-8073-5416">ORCID 0009-0008-8073-5416</a>.</p>
+    </aside>
+  </main>
+</body>
+</html>

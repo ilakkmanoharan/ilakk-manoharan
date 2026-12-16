@@ -1139,6 +1139,10 @@
         "status": "Roadmap amendment open for code-owner review. Roadmap CI and the separate native Lean proof build passed.",
         "links": [
           {
+            "label": "Existing Atlas roadmap · amendment pending",
+            "href": "https://taucetiproject.org/atlas/#view=roadmap&id=tauceti%3ATauCetiRoadmap%2FPropositionalSatisfiability"
+          },
+          {
             "label": "Pinned Lean proof of the list-based version",
             "href": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/a4b6be7d065ab797dac7c3460eab0f260081fbc7/research/pnp-resolution-replay/SatBoundary.lean#L48"
           },
@@ -1154,6 +1158,10 @@
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534",
         "status": "New roadmap proposal open for review. Hosted CI requires workflow approval. The six prototype statements elaborate on the pinned toolchain.",
         "links": [
+          {
+            "label": "Atlas publishing run · December 15",
+            "href": "https://github.com/TauCetiProject/TauCetiWebsite/actions/runs/49678140175"
+          },
           {
             "label": "Left to Solve affine parity source #288015",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/288015"
@@ -1171,6 +1179,10 @@
         "status": "Roadmap amendment open for review. Hosted CI requires workflow approval. The separate one-file proof checked in Codespaces.",
         "links": [
           {
+            "label": "Existing Atlas roadmap · amendment pending",
+            "href": "https://taucetiproject.org/atlas/#view=roadmap&id=tauceti%3ATauCetiRoadmap%2FPrimitivePrimeDivisors"
+          },
+          {
             "label": "Merged OEIS A374464 parent reduction #188764",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/188764"
           },
@@ -1186,6 +1198,10 @@
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6543",
         "status": "Roadmap amendment open for review. Hosted CI requires workflow approval. The separate one-file proof checked in Codespaces.",
         "links": [
+          {
+            "label": "Existing Atlas roadmap · amendment pending",
+            "href": "https://taucetiproject.org/atlas/#view=roadmap&id=tauceti%3ATauCetiRoadmap%2FClassicalErgodicTheory"
+          },
           {
             "label": "Left to Solve Lonely Runner research #251064",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/251064"

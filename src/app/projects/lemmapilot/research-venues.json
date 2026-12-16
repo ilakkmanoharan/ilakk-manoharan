@@ -12,6 +12,54 @@
     ],
     "entries": [
       {
+        "number": 41,
+        "title": "UAC-086–088 research evidence: finite Collatz parity precision and quotient obstruction",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41/commits/5a6bd722f6e1b40a1d93255c3483688571dd0f0b"
+          },
+          {
+            "label": "Left to Solve research PR #303804",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+          }
+        ]
+      },
+      {
+        "number": 40,
+        "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/40",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/40/commits/9a7229049d402e879aec0dc0fb81a70ac61719a0"
+          },
+          {
+            "label": "Left to Solve research-fork PR #17",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17"
+          }
+        ]
+      },
+      {
+        "number": 39,
+        "title": "UAC-034–035 research evidence: finite total-variation error bounds",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/39",
+        "status": "Open",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/39/commits/d0ca3dbfc40c154963d6a1d28b174aee51d9a588"
+          },
+          {
+            "label": "Left to Solve research-fork PR #16",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          }
+        ]
+      },
+      {
         "number": 37,
         "title": "Archive 104 checker intake decisions and modular follow-up proofs",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/37",
@@ -282,6 +330,38 @@
     "name": "Left to Solve research fork",
     "href": "https://github.com/ilakkmanoharan/open-math-agents/pulls?q=is%3Apr+author%3Ailakkmanoharan",
     "entries": [
+      {
+        "number": 17,
+        "title": "UAC-019 research evidence: exact predictive closure and strong lumpability",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17",
+        "status": "Open · supporting research in the public fork",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17/commits/5c4703f5346da770a70256fe703088d2e2264a9c"
+          },
+          {
+            "label": "LemmaPilot research PR #40 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/40"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "title": "UAC-034–035 research evidence: finite total-variation error bounds",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16",
+        "status": "Open · supporting research in the public fork",
+        "links": [
+          {
+            "label": "Pinned submission",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16/commits/1571621753c2ce597d88c33ceb16ad60d0b69835"
+          },
+          {
+            "label": "LemmaPilot research PR #39 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/39"
+          }
+        ]
+      },
       {
         "number": 14,
         "title": "Prove the odd-step quota and exact stopping times for a ternary Collatz seed family",

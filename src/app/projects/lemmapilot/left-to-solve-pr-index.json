@@ -941,6 +941,23 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 303804,
+        "title": "Collatz research: finite parity precision and the fixed-residue quotient obstruction",
+        "description": "Lean checks finite parity precision and excludes a shortcut Collatz quotient via residues modulo 2^k for every k ≥ 1. The strict-descent implication replays an earlier checked theorem. The open PR contains supporting research. Universal strict descent remains open.",
+        "reference": {
+          "label": "LemmaPilot research PR #41 (private)",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/41"
+        },
+        "relatedPapers": [
+          {
+            "title": "Pinned Lean submission",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804/commits/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+            "relationship": "evidence"
+          }
+        ],
+        "status": "Open"
+      },
+      {
         "number": 291923,
         "title": "Catalogue proposal for four-block Collatz escape",
         "description": "Asks whether every positive shortcut Collatz orbit eventually leaves four allowed aligned five-step parity blocks. Lean verifies the least 15-block survivor and a separate progression restriction. The all-depth escape statement remains open.",

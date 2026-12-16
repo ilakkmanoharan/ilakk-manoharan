@@ -2271,9 +2271,14 @@
             "title": "First merged proof and attribution",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/164795",
             "relationship": "evidence"
+          },
+          {
+            "title": "Successful upstream GitHub check",
+            "href": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49922065490/job/153863039030",
+            "relationship": "evidence"
           }
         ],
-        "status": "Open · exact Codespaces replay passed · upstream verdict pending"
+        "status": "Open · upstream GitHub check passed · merge and credit pending"
       }
     ]
   },

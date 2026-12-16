@@ -50,6 +50,10 @@
       {
         "label": "Public Zenodo record",
         "href": "https://zenodo.org/records/25266004"
+      },
+      {
+        "label": "alphaXiv AI Track",
+        "href": "https://www.alphaxiv.org/abs/2612.finite-parity-words-collatz-descent"
       }
     ]
   },

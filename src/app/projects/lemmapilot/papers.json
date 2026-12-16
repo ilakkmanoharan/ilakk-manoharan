@@ -1,5 +1,51 @@
 [
   {
+    "title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+    "summary": "Finite parity words for shortcut Collatz admit a bijection with residues modulo powers of two and exact affine endpoint and composition formulas. This note proves the signed descent test, the integer cutoff for contracting branches, and the finite survivor test by intersecting all contracting-prefix bounds. GitHub Codespaces checked 28 Lean declarations. Universal survivor exhaustion remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.pdf"
+      },
+      {
+        "label": "Complete LaTeX manuscript",
+        "href": "https://sci-layer.vercel.app/papers/finite-parity-words-collatz-descent/finite-parity-words-collatz-descent.tex"
+      },
+      {
+        "label": "Pinned Lean source",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/ParityWord.lean"
+      },
+      {
+        "label": "Kernel axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/2fe4a90855e8cc1564063cd1638a77f70adcaa50/research/tensor-geometry-finite-parity-words/AXIOMS.txt"
+      },
+      {
+        "label": "LemmaPilot proof PR #38",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/38"
+      },
+      {
+        "label": "Left to Solve owner-fork PR #15",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/15"
+      },
+      {
+        "label": "Related exact Left to Solve reduction #291754",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+      },
+      {
+        "label": "Prior arithmetic geometry paper",
+        "href": "https://sci-layer.vercel.app/articles/arithmetic-geometry-collatz-dynamics"
+      },
+      {
+        "label": "Prior adic survivors paper",
+        "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees"
+      }
+    ]
+  },
+  {
     "title": "Arithmetic Geometry of Collatz and Fifty-Nine Fractal-Inspired Dynamical Systems",
     "summary": "Affine matrices give exact slope and offset formulas for residue itineraries, and an arithmetic test decides whole-set descent. Eventual descent implies target entry under the stated positive-orbit hypotheses. The unresolved universal claims remain open.",
     "links": [

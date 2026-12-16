@@ -1009,6 +1009,11 @@
             "href": "https://sci-layer.vercel.app/articles/adic-geometry-collatz-survivor-trees",
             "title": "Adic Geometry and Least-Representative Growth in Collatz Survivor Trees",
             "relationship": "related"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent",
+            "title": "Finite Parity Words and Exact Descent Tests for Shortcut Collatz",
+            "relationship": "related"
           }
         ],
         "status": "Open"

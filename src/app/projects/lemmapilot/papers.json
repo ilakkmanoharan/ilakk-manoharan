@@ -228,6 +228,10 @@
         "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/fad0eccc952f774cc26771a02fefdf80b4068ceb/research/tensor-geometry-ternary-eeed"
       },
       {
+        "label": "Formal Papers 2026 Lean submission",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/56"
+      },
+      {
         "label": "alphaXiv AI Track",
         "href": "https://www.alphaxiv.org/abs/2612.ternary-collatz-short-block-descent"
       },

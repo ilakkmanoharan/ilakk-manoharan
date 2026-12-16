@@ -58,6 +58,10 @@
       {
         "label": "CCC catalogue listing",
         "href": "https://ccchallenge.org/#Manoharan2026-12-15"
+      },
+      {
+        "label": "Formal Papers 2026 submission",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/57"
       }
     ]
   },

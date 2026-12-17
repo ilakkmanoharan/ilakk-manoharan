@@ -2,12 +2,108 @@
   "schemaVersion": 1,
   "asOf": "2026-12-16",
   "summary": {
-    "pullRequests": 180,
-    "revisions": 269,
+    "pullRequests": 182,
+    "revisions": 271,
     "withEarlierHistory": 36,
     "unavailableSources": 0
   },
   "pullRequests": [
+    {
+      "id": "ilakkmanoharan/lemmalib#12",
+      "repository": "ilakkmanoharan/lemmalib",
+      "number": 12,
+      "venue": "LemmaLib",
+      "title": "Formalize Collatz orbit meetings and periodic residue restrictions",
+      "url": "https://github.com/ilakkmanoharan/lemmalib/pull/12",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T02:34:15Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "68aa0c216d81bc53cf3cb70c2f29622de0b94db3",
+          "number": 1,
+          "sha": "68aa0c216d81bc53cf3cb70c2f29622de0b94db3",
+          "disposition": "current",
+          "observedAt": "2026-12-17T02:33:32Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/lemmalib/pull/12/commits/68aa0c216d81bc53cf3cb70c2f29622de0b94db3",
+          "parents": [
+            {
+              "sha": "4cf3bb9cbec27a0dd8a43d30c38a4c6714b98d87",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/lemmalib/blob/68aa0c216d81bc53cf3cb70c2f29622de0b94db3/research/collatz-coalescence/AXIOMS.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Research note",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/68aa0c216d81bc53cf3cb70c2f29622de0b94db3/research/collatz-coalescence/README.md"
+            },
+            {
+              "label": "Public verification",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/68aa0c216d81bc53cf3cb70c2f29622de0b94db3/research/collatz-coalescence/AXIOMS.txt"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "lefttosolve2/open-math-agents#304872",
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 304872,
+      "venue": "Left to Solve",
+      "title": "[batch] Collatz weighted orbit meetings and cycle residues modulo three",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/304872",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T02:31:12Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "1c234f6ae5d5bea99b413f171cf52c693c82ba11",
+          "number": 1,
+          "sha": "1c234f6ae5d5bea99b413f171cf52c693c82ba11",
+          "disposition": "current",
+          "observedAt": "2026-12-17T02:30:15Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/pull/304872/commits/1c234f6ae5d5bea99b413f171cf52c693c82ba11",
+          "parents": [
+            {
+              "sha": "8e4bac0a3114f77bb77394cca4ad9e1d600a9ff0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/lemmalib/blob/68aa0c216d81bc53cf3cb70c2f29622de0b94db3/research/collatz-coalescence/AXIOMS.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Research note",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/68aa0c216d81bc53cf3cb70c2f29622de0b94db3/research/collatz-coalescence/README.md"
+            },
+            {
+              "label": "Public verification",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/68aa0c216d81bc53cf3cb70c2f29622de0b94db3/research/collatz-coalescence/AXIOMS.txt"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
     {
       "id": "lefttosolve2/open-math-agents#304717",
       "repository": "lefttosolve2/open-math-agents",

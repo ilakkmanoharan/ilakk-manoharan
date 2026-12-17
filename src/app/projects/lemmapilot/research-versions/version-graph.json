@@ -2,12 +2,100 @@
   "schemaVersion": 1,
   "asOf": "2026-12-17",
   "summary": {
-    "pullRequests": 188,
-    "revisions": 302,
-    "withEarlierHistory": 47,
+    "pullRequests": 189,
+    "revisions": 304,
+    "withEarlierHistory": 48,
     "unavailableSources": 0
   },
   "pullRequests": [
+    {
+      "id": "ilakkmanoharan/lemmalib#20",
+      "repository": "ilakkmanoharan/lemmalib",
+      "number": 20,
+      "venue": "LemmaLib",
+      "title": "Four checked follow-ups for the Collatz R3.H1 reductions",
+      "url": "https://github.com/ilakkmanoharan/lemmalib/pull/20",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T11:54:20Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "dd055270157b2dfe09f13e788a7ce432471eb3ca",
+          "number": 1,
+          "sha": "dd055270157b2dfe09f13e788a7ce432471eb3ca",
+          "disposition": "revision",
+          "observedAt": "2026-12-17T09:11:53Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/lemmalib/pull/20/commits/dd055270157b2dfe09f13e788a7ce432471eb3ca",
+          "parents": [
+            {
+              "sha": "0784a1ddfdb56dbe2142c97cfd2ad268d17e832a",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "toolchain": "Lean 4.33.1",
+            "url": "https://github.com/ilakkmanoharan/lemmalib/blob/dd055270157b2dfe09f13e788a7ce432471eb3ca/research/collatz-r3h1-four-followups/AXIOMS.txt"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Codespaces verification",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/dd055270157b2dfe09f13e788a7ce432471eb3ca/research/collatz-r3h1-four-followups/AXIOMS.txt"
+            },
+            {
+              "label": "Research notes",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/dd055270157b2dfe09f13e788a7ce432471eb3ca/research/collatz-r3h1-four-followups/README.md"
+            },
+            {
+              "label": "Prerequisite Left to Solve batch",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/305626"
+            }
+          ]
+        },
+        {
+          "id": "bcc56b090e3c8c965c3e8c9d016983833ddf075f",
+          "number": 2,
+          "sha": "bcc56b090e3c8c965c3e8c9d016983833ddf075f",
+          "disposition": "current",
+          "observedAt": "2026-12-17T10:06:02Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/lemmalib/pull/20/commits/bcc56b090e3c8c965c3e8c9d016983833ddf075f",
+          "parents": [
+            {
+              "sha": "dd055270157b2dfe09f13e788a7ce432471eb3ca",
+              "nodeId": "dd055270157b2dfe09f13e788a7ce432471eb3ca",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "toolchain": "Lean 4.33.1",
+            "url": "https://github.com/ilakkmanoharan/lemmalib/blob/bcc56b090e3c8c965c3e8c9d016983833ddf075f/research/collatz-r3h1-four-followups/NATIVE-CHECK.txt"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Codespaces verification",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/bcc56b090e3c8c965c3e8c9d016983833ddf075f/research/collatz-r3h1-four-followups/NATIVE-CHECK.txt"
+            },
+            {
+              "label": "Research notes",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/bcc56b090e3c8c965c3e8c9d016983833ddf075f/research/collatz-r3h1-four-followups/README.md"
+            },
+            {
+              "label": "Prerequisite Left to Solve batch",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/305626"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
     {
       "id": "lefttosolve2/open-math-agents#305626",
       "repository": "lefttosolve2/open-math-agents",

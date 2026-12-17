@@ -1824,6 +1824,18 @@
     "href": "https://github.com/google-deepmind/formal-papers-2026",
     "entries": [
       {
+        "number": 61,
+        "title": "Formalize arithmetic progression rigidity for four Collatz blocks",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/61",
+        "status": "Open for review",
+        "links": [
+          {
+            "label": "SciLayer preprint",
+            "href": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+          }
+        ]
+      },
+      {
         "number": 60,
         "title": "Formalize synchronized Collatz seeds and exact first hitting times",
         "href": "https://github.com/google-deepmind/formal-papers-2026/pull/60",

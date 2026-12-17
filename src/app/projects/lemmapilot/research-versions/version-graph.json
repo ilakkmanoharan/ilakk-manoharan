@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "summary": {
-    "pullRequests": 183,
-    "revisions": 272,
+    "pullRequests": 186,
+    "revisions": 275,
     "withEarlierHistory": 36,
     "unavailableSources": 0
   },
@@ -9668,6 +9668,150 @@
           },
           "reviews": [],
           "links": []
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "google-deepmind/formal-papers-2026#60",
+      "repository": "google-deepmind/formal-papers-2026",
+      "number": 60,
+      "venue": "google-deepmind/formal-papers-2026",
+      "title": "Formalize synchronized Collatz seeds and exact first hitting times",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/pull/60",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:30:22Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "e97ca36844b16b850e380454767b19c927f46ee9",
+          "number": 1,
+          "sha": "e97ca36844b16b850e380454767b19c927f46ee9",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:30:16Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/formal-papers-2026/commit/e97ca36844b16b850e380454767b19c927f46ee9",
+          "parents": [
+            {
+              "sha": "704d409a167f1834d9c4b31e8c03bba27373ed83",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/formal-papers-2026/blob/e97ca36844b16b850e380454767b19c927f46ee9/other/manoharan-collatz-synchronized-seed-quotas/formalization.yaml",
+            "toolchain": "Lean 4.36.0"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Source paper",
+              "url": "https://sci-layer.vercel.app/articles/collatz-synchronized-seed-quotas"
+            },
+            {
+              "label": "Upstream checks",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/60/checks"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "google-deepmind/formal-papers-2026#59",
+      "repository": "google-deepmind/formal-papers-2026",
+      "number": 59,
+      "venue": "google-deepmind/formal-papers-2026",
+      "title": "Formalize finite parity precision and a fixed-residue Collatz obstruction",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/pull/59",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:25:21Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "941465745b96691aa576d980ee95f8dacad50f88",
+          "number": 1,
+          "sha": "941465745b96691aa576d980ee95f8dacad50f88",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:25:15Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/formal-papers-2026/commit/941465745b96691aa576d980ee95f8dacad50f88",
+          "parents": [
+            {
+              "sha": "704d409a167f1834d9c4b31e8c03bba27373ed83",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/formal-papers-2026/blob/941465745b96691aa576d980ee95f8dacad50f88/other/manoharan-collatz-finite-parity-precision-quotient-obstruction/formalization.yaml",
+            "toolchain": "Lean 4.36.0"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Source paper",
+              "url": "https://sci-layer.vercel.app/articles/collatz-finite-parity-precision-quotient-obstruction"
+            },
+            {
+              "label": "Upstream checks",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/59/checks"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "google-deepmind/formal-papers-2026#58",
+      "repository": "google-deepmind/formal-papers-2026",
+      "number": 58,
+      "venue": "google-deepmind/formal-papers-2026",
+      "title": "Formalize A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/pull/58",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:24:28Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "8e5eca4c615e5d400a1230e622739c5a73bd5f8d",
+          "number": 1,
+          "sha": "8e5eca4c615e5d400a1230e622739c5a73bd5f8d",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:24:26Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/formal-papers-2026/commit/8e5eca4c615e5d400a1230e622739c5a73bd5f8d",
+          "parents": [
+            {
+              "sha": "704d409a167f1834d9c4b31e8c03bba27373ed83",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/formal-papers-2026/blob/8e5eca4c615e5d400a1230e622739c5a73bd5f8d/other/manoharan-ternary-seven-cycle-least-period/formalization.yaml",
+            "toolchain": "Lean 4.36.0"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Source paper",
+              "url": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+            },
+            {
+              "label": "Upstream checks",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/58/checks"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],

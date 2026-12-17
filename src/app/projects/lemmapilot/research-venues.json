@@ -16,6 +16,46 @@
     ],
     "entries": [
       {
+        "number": 62,
+        "title": "UAC-023: Stationary distribution projection",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/62",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-023 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-023.md"
+          }
+        ]
+      },
+      {
+        "number": 61,
+        "title": "UAC-022: Composition of strongly lumpable scales",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/61",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-022 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-022.md"
+          }
+        ]
+      },
+      {
+        "number": 60,
+        "title": "UAC-012: Stochastic evolution preserves normalization and positivity",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/60",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-012 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-012.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          }
+        ]
+      },
+      {
         "number": 59,
         "title": "UAC-088: Universal strict descent implies cycle entry by well-founded induction",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/59",
@@ -1709,6 +1749,22 @@
           {
             "label": "Lean proof and generated import",
             "href": "https://github.com/cslib-community/cslib-frontier/pull/17580/files"
+          }
+        ]
+      },
+      {
+        "number": 17850,
+        "title": "feat(MarkovChain): characterize existence of a unique factor chain",
+        "href": "https://github.com/cslib-community/cslib-frontier/pull/17850",
+        "status": "Open draft",
+        "links": [
+          {
+            "label": "UAC-019 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-019.md"
+          },
+          {
+            "label": "LemmaPilot PR #40 (private)",
+            "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/40"
           }
         ]
       }

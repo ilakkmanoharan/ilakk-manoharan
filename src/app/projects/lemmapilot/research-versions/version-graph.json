@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "asOf": "2026-12-17",
   "summary": {
-    "pullRequests": 187,
-    "revisions": 286,
+    "pullRequests": 188,
+    "revisions": 287,
     "withEarlierHistory": 37,
     "unavailableSources": 0
   },
@@ -10273,6 +10273,54 @@
             {
               "label": "Upstream checks",
               "url": "https://github.com/google-deepmind/formal-papers-2026/pull/61/checks"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
+    {
+      "id": "google-deepmind/formal-papers-2026#62",
+      "repository": "google-deepmind/formal-papers-2026",
+      "number": 62,
+      "venue": "google-deepmind/formal-papers-2026",
+      "title": "Formalize Syracuse inverse-word source injection and finite weight transfer",
+      "url": "https://github.com/google-deepmind/formal-papers-2026/pull/62",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T06:04:46Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "4d9616a2d0f42705ee9386e52275f5642e58c068",
+          "number": 1,
+          "sha": "4d9616a2d0f42705ee9386e52275f5642e58c068",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:04:35Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/formal-papers-2026/commit/4d9616a2d0f42705ee9386e52275f5642e58c068",
+          "parents": [
+            {
+              "sha": "704d409a167f1834d9c4b31e8c03bba27373ed83",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/formal-papers-2026/blob/4d9616a2d0f42705ee9386e52275f5642e58c068/other/manoharan-syracuse-inverse-word-source-injection/formalization.yaml",
+            "toolchain": "Lean 4.36.0"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Source paper",
+              "url": "https://sci-layer.vercel.app/articles/syracuse-inverse-word-source-injection"
+            },
+            {
+              "label": "Upstream checks",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/62/checks"
             }
           ]
         }

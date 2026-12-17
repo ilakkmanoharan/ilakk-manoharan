@@ -1824,6 +1824,42 @@
     "href": "https://github.com/google-deepmind/formal-papers-2026",
     "entries": [
       {
+        "number": 60,
+        "title": "Formalize synchronized Collatz seeds and exact first hitting times",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/60",
+        "status": "Open for review",
+        "links": [
+          {
+            "label": "SciLayer preprint",
+            "href": "https://sci-layer.vercel.app/articles/collatz-synchronized-seed-quotas"
+          }
+        ]
+      },
+      {
+        "number": 59,
+        "title": "Formalize finite parity precision and a fixed-residue Collatz obstruction",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/59",
+        "status": "Open for review",
+        "links": [
+          {
+            "label": "SciLayer preprint",
+            "href": "https://sci-layer.vercel.app/articles/collatz-finite-parity-precision-quotient-obstruction"
+          }
+        ]
+      },
+      {
+        "number": 58,
+        "title": "Formalize A Lean Formalization of the Ternary Seven-Cycle's Least Period",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/58",
+        "status": "Open for review",
+        "links": [
+          {
+            "label": "SciLayer preprint",
+            "href": "https://sci-layer.vercel.app/articles/ternary-seven-cycle-least-period"
+          }
+        ]
+      },
+      {
         "number": 53,
         "title": "Formalize Residual Compression in SAT Search and the P versus NP Problem",
         "href": "https://github.com/google-deepmind/formal-papers-2026/pull/53",

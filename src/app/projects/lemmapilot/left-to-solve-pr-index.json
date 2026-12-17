@@ -953,6 +953,11 @@
             "title": "Pinned Lean submission",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/304717/commits/57b2a900dfda8a21a20014b9f542c6d6bef63766",
             "relationship": "evidence"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-predecessor-density-bridges",
+            "title": "Finite-count bridges for Collatz predecessor density",
+            "relationship": "paper"
           }
         ],
         "status": "Open"
@@ -970,6 +975,11 @@
             "title": "Pinned Lean submission",
             "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804/commits/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
             "relationship": "evidence"
+          },
+          {
+            "href": "https://sci-layer.vercel.app/articles/collatz-finite-parity-precision-quotient-obstruction",
+            "title": "Finite parity precision and a fixed-residue quotient obstruction for shortcut Collatz",
+            "relationship": "paper"
           }
         ],
         "status": "Open"

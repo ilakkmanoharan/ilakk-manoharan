@@ -1,5 +1,111 @@
 [
   {
+    "title": "Finite-count bridges for Collatz predecessor density",
+    "summary": "We translate published lower-density results for ordinary Collatz predecessors into exact registered all-cutoff, dyadic, and odd-index finite-count hypotheses. With the fixed-target density input, the remaining nearly universal common-target hypothesis is equivalent to the original conjecture. Lean 4.33.1 checks the bridges and the equivalence with the density inputs stated as hypotheses. Universal convergence remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-predecessor-density-bridges"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-predecessor-density-bridges/collatz-predecessor-density-bridges.pdf"
+      },
+      {
+        "label": "Pinned Lean sources and reproduction script",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge"
+      },
+      {
+        "label": "Codespaces axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge/AXIOMS.txt"
+      },
+      {
+        "label": "Left to Solve research PR #304717",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/304717"
+      },
+      {
+        "label": "LemmaLib PR #10",
+        "href": "https://github.com/ilakkmanoharan/lemmalib/pull/10"
+      },
+      {
+        "label": "Mazur’s published density theorem",
+        "href": "https://www.proofatlas.ai/proofs/artifact.collatz.predecessors_positive_lower_density.v001.html"
+      },
+      {
+        "label": "Lau’s published bounded odd-start density result",
+        "href": "https://hexagonmath.org/2610.00249v2"
+      }
+    ]
+  },
+  {
+    "title": "Finite parity precision and a fixed-residue quotient obstruction for shortcut Collatz",
+    "summary": "For shortcut Collatz, starts congruent modulo 2^k share their first k parities and remain congruent modulo 2^(k-j) after j steps, for every j at most k. For each k at least 1, two positive starts with equal residues modulo 2^k give distinct next residues, ruling out a deterministic one-step map on that fixed partition. We separately give a conditional strict-descent implication for target entry and its Collatz specialization. Lean 4.33.1 checks the five declarations. Universal shortcut Collatz descent remains open.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-finite-parity-precision-quotient-obstruction"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-finite-parity-precision-quotient-obstruction/collatz-finite-parity-precision-quotient-obstruction.pdf"
+      },
+      {
+        "label": "Pinned Lean source and proof record",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz"
+      },
+      {
+        "label": "Codespaces axiom report and source hashes",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+      },
+      {
+        "label": "Left to Solve research PR #303804",
+        "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+      },
+      {
+        "label": "LemmaLib PR #11",
+        "href": "https://github.com/ilakkmanoharan/lemmalib/pull/11"
+      },
+      {
+        "label": "Prior finite parity-word paper",
+        "href": "https://sci-layer.vercel.app/articles/finite-parity-words-collatz-descent"
+      }
+    ]
+  },
+  {
+    "title": "Synchronized Collatz Seeds with Exact First Hitting Times",
+    "summary": "A ternary inverse code with six shortcut steps per symbol gives 3^d distinct Collatz seeds at depth d. A code of weight j first reaches 1 in 6d+j+5 ordinary steps. Each 1200k-step shortcut prefix has at most 600k odd inputs. Lean 4.33.1 checks the clocks, odd-input quotas, first-hit formula, same-depth injectivity, and size bounds. The exact stopping-time distribution within each depth follows by counting code words. The results apply to the generated family.",
+    "links": [
+      {
+        "label": "SciLayer preprint",
+        "href": "https://sci-layer.vercel.app/articles/collatz-synchronized-seed-quotas"
+      },
+      {
+        "label": "Paper PDF",
+        "href": "https://sci-layer.vercel.app/papers/collatz-synchronized-seed-quotas/collatz-synchronized-seed-quotas.pdf"
+      },
+      {
+        "label": "Pinned Lean source and audit script",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/tree/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota"
+      },
+      {
+        "label": "Codespaces axiom report",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/blob/5d524b7bebf29077cbabb9810515fa02963eab81/research/collatz-synchronized-quota/AXIOMS.txt"
+      },
+      {
+        "label": "Left to Solve research-fork PR #14",
+        "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/14"
+      },
+      {
+        "label": "Palomar source PR #1",
+        "href": "https://github.com/ilakkmanoharan/collatz-finite-odd-window/pull/1"
+      },
+      {
+        "label": "Open Collatz first-hit submission",
+        "href": "https://github.com/bruscaj/open-collatz/issues/153"
+      }
+    ]
+  },
+  {
     "title": "Review Decisions on Cycle-Entry Proposals and Lean Evidence",
     "summary": "A technical note evaluating the two cycle-entry family proposals, preserved finite evidence, and corrections to Lean selector-residual and selector-cache interfaces.",
     "links": [

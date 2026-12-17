@@ -3,8 +3,8 @@
   "asOf": "2026-12-17",
   "summary": {
     "pullRequests": 188,
-    "revisions": 287,
-    "withEarlierHistory": 37,
+    "revisions": 302,
+    "withEarlierHistory": 47,
     "unavailableSources": 0
   },
   "pullRequests": [
@@ -5670,14 +5670,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/7",
       "topic": "Collatz",
       "state": "open",
-      "observedAt": "2026-12-16T03:14:33+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "a47cece6a9dbeb56246a1bb09023f5aa5865212c",
           "number": 1,
           "sha": "a47cece6a9dbeb56246a1bb09023f5aa5865212c",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-14T21:50:49+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/a47cece6a9dbeb56246a1bb09023f5aa5865212c",
@@ -5693,6 +5693,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "7a35e0220cfb3cb59e2e20cf66c13208d4482570",
+          "number": 2,
+          "sha": "7a35e0220cfb3cb59e2e20cf66c13208d4482570",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/7a35e0220cfb3cb59e2e20cf66c13208d4482570",
+          "parents": [
+            {
+              "sha": "a47cece6a9dbeb56246a1bb09023f5aa5865212c",
+              "nodeId": "a47cece6a9dbeb56246a1bb09023f5aa5865212c",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985681576/job/154077069388"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -5707,14 +5738,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/8",
       "topic": "Reusable dynamics and arithmetic",
       "state": "open",
-      "observedAt": "2026-12-16T03:14:29+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "29474376dda155ded3d9245fa5822212b6aa12b6",
           "number": 1,
           "sha": "29474376dda155ded3d9245fa5822212b6aa12b6",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-14T22:00:13+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/29474376dda155ded3d9245fa5822212b6aa12b6",
@@ -5730,6 +5761,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "88e566d71fd05e6894d5a8860cd7fa9ea712cec8",
+          "number": 2,
+          "sha": "88e566d71fd05e6894d5a8860cd7fa9ea712cec8",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/88e566d71fd05e6894d5a8860cd7fa9ea712cec8",
+          "parents": [
+            {
+              "sha": "29474376dda155ded3d9245fa5822212b6aa12b6",
+              "nodeId": "29474376dda155ded3d9245fa5822212b6aa12b6",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49986186502/job/154078706566"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -5781,14 +5843,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/6",
       "topic": "Fractal and ternary dynamics",
       "state": "open",
-      "observedAt": "2026-12-16T03:05:25+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "fad0eccc952f774cc26771a02fefdf80b4068ceb",
           "number": 1,
           "sha": "fad0eccc952f774cc26771a02fefdf80b4068ceb",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-14T21:42:01+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/fad0eccc952f774cc26771a02fefdf80b4068ceb",
@@ -5804,6 +5866,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "fc05f1324dabbfcb765ea30cc2d0213396e6487b",
+          "number": 2,
+          "sha": "fc05f1324dabbfcb765ea30cc2d0213396e6487b",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/fc05f1324dabbfcb765ea30cc2d0213396e6487b",
+          "parents": [
+            {
+              "sha": "fad0eccc952f774cc26771a02fefdf80b4068ceb",
+              "nodeId": "fad0eccc952f774cc26771a02fefdf80b4068ceb",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985678253/job/154077059652"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -5966,14 +6059,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/14",
       "topic": "Fractal and ternary dynamics",
       "state": "open",
-      "observedAt": "2026-12-15T23:00:00+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "5d524b7bebf29077cbabb9810515fa02963eab81",
           "number": 1,
           "sha": "5d524b7bebf29077cbabb9810515fa02963eab81",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-15T22:59:50+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/5d524b7bebf29077cbabb9810515fa02963eab81",
@@ -5989,6 +6082,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "648fc1f092d01e396cb4641ff25856ae2d578daa",
+          "number": 2,
+          "sha": "648fc1f092d01e396cb4641ff25856ae2d578daa",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/648fc1f092d01e396cb4641ff25856ae2d578daa",
+          "parents": [
+            {
+              "sha": "5d524b7bebf29077cbabb9810515fa02963eab81",
+              "nodeId": "5d524b7bebf29077cbabb9810515fa02963eab81",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49987341270/job/154082432048"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -7763,7 +7887,7 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/12",
       "topic": "Collatz",
       "state": "open",
-      "observedAt": "2026-12-15T11:09:06+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
@@ -7791,7 +7915,7 @@
           "id": "ce41a6b448098b12c9b78aa57112ae7b7c67f5a5",
           "number": 2,
           "sha": "ce41a6b448098b12c9b78aa57112ae7b7c67f5a5",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-15T11:08:48+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/ce41a6b448098b12c9b78aa57112ae7b7c67f5a5",
@@ -7807,6 +7931,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "db76c7446613dc9e20620cfdd07fc7d71cd5d112",
+          "number": 3,
+          "sha": "db76c7446613dc9e20620cfdd07fc7d71cd5d112",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/db76c7446613dc9e20620cfdd07fc7d71cd5d112",
+          "parents": [
+            {
+              "sha": "ce41a6b448098b12c9b78aa57112ae7b7c67f5a5",
+              "nodeId": "ce41a6b448098b12c9b78aa57112ae7b7c67f5a5",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985754412/job/154077309284"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -7821,7 +7976,7 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/11",
       "topic": "Reusable dynamics and arithmetic",
       "state": "open",
-      "observedAt": "2026-12-15T10:53:43+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
@@ -7849,7 +8004,7 @@
           "id": "044e7af936a1439b39136b4ae7d17e1914754cbb",
           "number": 2,
           "sha": "044e7af936a1439b39136b4ae7d17e1914754cbb",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-15T10:53:33+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/044e7af936a1439b39136b4ae7d17e1914754cbb",
@@ -7865,6 +8020,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "bb37bf0b90ed77e502a50a944ed0ddb3929f4f94",
+          "number": 3,
+          "sha": "bb37bf0b90ed77e502a50a944ed0ddb3929f4f94",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/bb37bf0b90ed77e502a50a944ed0ddb3929f4f94",
+          "parents": [
+            {
+              "sha": "044e7af936a1439b39136b4ae7d17e1914754cbb",
+              "nodeId": "044e7af936a1439b39136b4ae7d17e1914754cbb",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49988053648/job/154084769938"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -7879,14 +8065,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/10",
       "topic": "Fractal and ternary dynamics",
       "state": "open",
-      "observedAt": "2026-12-15T10:49:23+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2",
           "number": 1,
           "sha": "f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-15T10:49:19+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2",
@@ -7902,6 +8088,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "b96b860ab83b3fa124462cc2352aa93a8ccc9d29",
+          "number": 2,
+          "sha": "b96b860ab83b3fa124462cc2352aa93a8ccc9d29",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/b96b860ab83b3fa124462cc2352aa93a8ccc9d29",
+          "parents": [
+            {
+              "sha": "f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2",
+              "nodeId": "f20c929b51b5d9357b0f3bc1e5ea688b14bbbeb2",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985694918/job/154077114079"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -7916,14 +8133,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/9",
       "topic": "Fractal and ternary dynamics",
       "state": "open",
-      "observedAt": "2026-12-15T10:36:24+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
           "number": 1,
           "sha": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-15T10:36:02+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
@@ -7939,6 +8156,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "398570ec7d3f70e1fd8c35634c81050ff2122c44",
+          "number": 2,
+          "sha": "398570ec7d3f70e1fd8c35634c81050ff2122c44",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/398570ec7d3f70e1fd8c35634c81050ff2122c44",
+          "parents": [
+            {
+              "sha": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+              "nodeId": "2ff17ccdc66f2557859faa27ddd4fbf95cf34d2b",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985959178/job/154077973361"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -8676,14 +8924,14 @@
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/277424",
       "topic": "Collatz",
       "state": "open",
-      "observedAt": "2026-12-13T00:33:02+00:00",
+      "observedAt": "2026-12-17T05:51:15Z",
       "history": "commit-history",
       "versions": [
         {
           "id": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
           "number": 1,
           "sha": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-13T00:32:52+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
@@ -8698,7 +8946,53 @@
             "status": "unrecorded"
           },
           "reviews": [],
-          "links": []
+          "links": [
+            {
+              "label": "Previous hosted workflow",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49046432903"
+            }
+          ]
+        },
+        {
+          "id": "f1d444b1eb56fe8b67bad470827eea2459e2b6e7",
+          "number": 2,
+          "sha": "f1d444b1eb56fe8b67bad470827eea2459e2b6e7",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:51:15Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/f1d444b1eb56fe8b67bad470827eea2459e2b6e7",
+          "parents": [
+            {
+              "sha": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
+              "nodeId": "8eca5a20431a137ea2ccc88fa8451e26dcafb1a7",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "0fa2f1af2be0c72e4d17bb2f5f6583c8e303fc34",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "toolchain": "leanprover/lean4:v4.33.1",
+            "url": "https://sci-layer.vercel.app/articles/collatz-four-block-progression-rigidity"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned unchanged Lean proof",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/f1d444b1eb56fe8b67bad470827eea2459e2b6e7/research/collatz-four-block-rigidity/FourBlockRigidity.lean"
+            },
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49987889009"
+            },
+            {
+              "label": "Separate checked Formal Papers port",
+              "url": "https://github.com/google-deepmind/formal-papers-2026/pull/61"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -9387,14 +9681,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/5",
       "topic": "Collatz",
       "state": "open",
-      "observedAt": "2026-12-10T01:56:58+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "6090887bb610625a82901e3498ab79ace88a5f53",
           "number": 1,
           "sha": "6090887bb610625a82901e3498ab79ace88a5f53",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-10T01:56:55+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/6090887bb610625a82901e3498ab79ace88a5f53",
@@ -9410,6 +9704,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "426894013dcffe3b4ab81d11838dbfc546b6b4eb",
+          "number": 2,
+          "sha": "426894013dcffe3b4ab81d11838dbfc546b6b4eb",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/426894013dcffe3b4ab81d11838dbfc546b6b4eb",
+          "parents": [
+            {
+              "sha": "6090887bb610625a82901e3498ab79ace88a5f53",
+              "nodeId": "6090887bb610625a82901e3498ab79ace88a5f53",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985672039/job/154083642858"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -9424,14 +9749,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/4",
       "topic": "Sat and complexity",
       "state": "open",
-      "observedAt": "2026-12-09T10:52:29+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "fb5b97f0c384d97b7a7c476f8422d89d7a355daa",
           "number": 1,
           "sha": "fb5b97f0c384d97b7a7c476f8422d89d7a355daa",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-09T10:21:51+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/fb5b97f0c384d97b7a7c476f8422d89d7a355daa",
@@ -9447,6 +9772,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "1cde7da60041e0ef3c5e0f92a7e59a3a9f0002d8",
+          "number": 2,
+          "sha": "1cde7da60041e0ef3c5e0f92a7e59a3a9f0002d8",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1cde7da60041e0ef3c5e0f92a7e59a3a9f0002d8",
+          "parents": [
+            {
+              "sha": "fb5b97f0c384d97b7a7c476f8422d89d7a355daa",
+              "nodeId": "fb5b97f0c384d97b7a7c476f8422d89d7a355daa",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985666721/job/154077019795"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -9461,7 +9817,7 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/3",
       "topic": "Sat and complexity",
       "state": "open",
-      "observedAt": "2026-12-09T10:02:19+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
@@ -9510,7 +9866,7 @@
           "id": "c674f3cf50e845244198acd8cb18ed7232480637",
           "number": 3,
           "sha": "c674f3cf50e845244198acd8cb18ed7232480637",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-09T10:02:02+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c674f3cf50e845244198acd8cb18ed7232480637",
@@ -9526,6 +9882,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "17d7f9b5bb7e09e2e83676b638a2b99f67b7203d",
+          "number": 4,
+          "sha": "17d7f9b5bb7e09e2e83676b638a2b99f67b7203d",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/17d7f9b5bb7e09e2e83676b638a2b99f67b7203d",
+          "parents": [
+            {
+              "sha": "c674f3cf50e845244198acd8cb18ed7232480637",
+              "nodeId": "c674f3cf50e845244198acd8cb18ed7232480637",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985660444/job/154076999645"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -9540,14 +9927,14 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/2",
       "topic": "Sat and complexity",
       "state": "open",
-      "observedAt": "2026-12-09T09:25:12+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
           "id": "f3ae4384d1eca60be96570aa0ba1673dbee13c80",
           "number": 1,
           "sha": "f3ae4384d1eca60be96570aa0ba1673dbee13c80",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-09T09:03:49+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/f3ae4384d1eca60be96570aa0ba1673dbee13c80",
@@ -9563,6 +9950,37 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "5874c8b0f9e26593a55cf0f6b08b66218462b494",
+          "number": 2,
+          "sha": "5874c8b0f9e26593a55cf0f6b08b66218462b494",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/5874c8b0f9e26593a55cf0f6b08b66218462b494",
+          "parents": [
+            {
+              "sha": "f3ae4384d1eca60be96570aa0ba1673dbee13c80",
+              "nodeId": "f3ae4384d1eca60be96570aa0ba1673dbee13c80",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985659713/job/154076997319"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],
@@ -9577,7 +9995,7 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/1",
       "topic": "Sat and complexity",
       "state": "open",
-      "observedAt": "2026-12-06T00:36:04+00:00",
+      "observedAt": "2026-12-17T06:21:34.692230+00:00",
       "history": "commit-history",
       "versions": [
         {
@@ -10067,7 +10485,7 @@
           "id": "7e7973d1284319474540e00270fd04441a29820f",
           "number": 24,
           "sha": "7e7973d1284319474540e00270fd04441a29820f",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-06T00:08:22+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/7e7973d1284319474540e00270fd04441a29820f",
@@ -10083,6 +10501,58 @@
           },
           "reviews": [],
           "links": []
+        },
+        {
+          "id": "15be77dfd9b2b9532d0c177c8cd1bd37c85606f3",
+          "number": 25,
+          "sha": "15be77dfd9b2b9532d0c177c8cd1bd37c85606f3",
+          "disposition": "revision",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/15be77dfd9b2b9532d0c177c8cd1bd37c85606f3",
+          "parents": [
+            {
+              "sha": "7e7973d1284319474540e00270fd04441a29820f",
+              "nodeId": "7e7973d1284319474540e00270fd04441a29820f",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": []
+        },
+        {
+          "id": "1d20fbc816a4c9be25afecdf5eb3dfda47cd86e3",
+          "number": 26,
+          "sha": "1d20fbc816a4c9be25afecdf5eb3dfda47cd86e3",
+          "disposition": "current",
+          "observedAt": "2026-12-17T06:21:34.692230+00:00",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/1d20fbc816a4c9be25afecdf5eb3dfda47cd86e3",
+          "parents": [
+            {
+              "sha": "15be77dfd9b2b9532d0c177c8cd1bd37c85606f3",
+              "nodeId": "15be77dfd9b2b9532d0c177c8cd1bd37c85606f3",
+              "relation": "git-parent"
+            },
+            {
+              "sha": "7b92b699c592c7171397725a5889507c211c2ee0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "unrecorded"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Hosted workflow · success",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49985989171/job/154078068762"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],

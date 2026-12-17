@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { collatzSubmissions } from "../submissions";
 import { experimentalMaps } from "./experimental-maps";
+import { CollatzMap } from "../research-dashboard/collatz-map";
+import researchProgress from "../research-dashboard/research-progress.json";
 
 const paper = "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum";
 const pdf = "https://sci-layer.vercel.app/papers/collatz-parity-fractals-lean-15-block-minimum/collatz-parity-fractals.pdf";
@@ -51,12 +53,15 @@ export default function CollatzConjecturePage() {
           <nav aria-label="Paper and verification files" className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
             <Link className="font-semibold underline decoration-emerald-600/60 underline-offset-4" href="/projects/lemmapilot/collatz-conjecture/research/classical">Classical reductions and Lean proofs</Link>
             <Link className="font-semibold underline decoration-emerald-600/60 underline-offset-4" href="/projects/lemmapilot/collatz-conjecture/research/fractal">Fractal-inspired conjectures</Link>
+            <a className="font-semibold underline underline-offset-4" href="#collatz-map">Collatz dependency map</a>
+            <Link className="underline underline-offset-4" href="/projects/lemmapilot/research-dashboard">Research milestones</Link>
             <Link className="underline underline-offset-4" href="/projects/lemmapilot/collatz-conjecture/reductions">Full research dossier</Link>
             <a className="underline underline-offset-4" href={paper}>SciLayer article</a>
             <a className="underline underline-offset-4" href={pdf}>Paper (PDF)</a>
             <a className="underline underline-offset-4" href={archive}>LemmaPilot verification files</a>
           </nav>
         </header>
+        <CollatzMap map={researchProgress.collatzMap} />
         <section id="collatz-book" aria-labelledby="collatz-book-heading" className="rounded-xl border border-border bg-muted/35 p-5 md:p-6">
           <h2 id="collatz-book-heading" className="font-heading text-2xl font-semibold">Collatz and the Shape of a Loop</h2>
           <p className="mt-2">The expanded edition by Ilakkuvaselvi Manoharan brings together classical Collatz, 59 fractal-inspired cycle conjectures, and the LemmaPilot proofs and axiom audits.</p>

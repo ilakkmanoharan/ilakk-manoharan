@@ -54,7 +54,8 @@ export default async function LemmaPilotPage() {
         <nav aria-label="On this page" className="mt-3 flex flex-wrap gap-x-5 gap-y-2">
           <a className="font-semibold underline underline-offset-4" href="#product-demo">Product demo</a>
           <a className="underline underline-offset-4" href="#pr-index">Research pull requests</a>
-          <a className="underline underline-offset-4" href="/lemmapilot/pr-versions.html">PR version graph</a>
+          <Link className="font-semibold underline underline-offset-4" href={base + "/research-dashboard"}>Research dashboard</Link>
+          <Link className="underline underline-offset-4" href={base + "/research-versions"}>PR version graph</Link>
           <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib</Link>
           <a className="underline underline-offset-4" href="/lemmapilot/master-list.html">Research master list</a>
           <Link className="underline underline-offset-4" href={base + "/papers"}>Papers</Link>
@@ -105,7 +106,7 @@ export default async function LemmaPilotPage() {
           {interests.map((interest) => (
             <li key={interest.slug}>
               <Link href={base + "/" + interest.slug} className="group block h-full rounded-xl border border-border p-5 hover:border-primary/50 focus-visible:outline-2">
-                <span className="text-sm font-medium text-muted-foreground">Open problem · $1 million prize</span>
+                <span className="text-sm font-medium text-muted-foreground">{interest.slug === "beal-conjecture" ? "External proof checked in Lean" : "Open problem · $1 million prize"}</span>
                 <h3 className="mt-2 font-heading text-xl font-semibold group-hover:underline">{interest.title}</h3>
                 <p className="mt-2 leading-relaxed text-muted-foreground">{interest.question}</p>
               </Link>

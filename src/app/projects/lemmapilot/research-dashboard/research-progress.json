@@ -1,0 +1,894 @@
+{
+  "asOf": "2026-12-16",
+  "author": {
+    "name": "Ilakkuvaselvi Manoharan",
+    "affiliation": "Independent Researcher, Naperville, Illinois, USA",
+    "orcid": "https://orcid.org/0009-0008-8073-5416"
+  },
+  "methodology": "Each percentage is the number of completed milestones divided by the number listed for that research track. Milestones have equal weight within a track. A finite case or a conditional implication earns credit for its stated scope. The exact target status records whether a complete proof exists and who proved it.",
+  "problems": [
+    {
+      "id": "collatz",
+      "title": "Classical Collatz conjecture",
+      "scope": "Six documented milestones from the LemmaLib Collatz research track",
+      "exactStatus": "Open",
+      "researchStatus": "Finite certificates and conditional reductions",
+      "statement": "Every positive integer eventually reaches 1 under the ordinary map that halves even inputs and sends odd inputs n to 3n + 1.",
+      "summary": "Lean checks finite parity and stopping certificates, a conditional descent criterion, and a reformulation of convergence. Universal positive-cycle exclusion and universal boundedness remain open.",
+      "milestones": [
+        {
+          "id": "finite-certificates",
+          "title": "Finite stopping and parity certificates",
+          "status": "complete",
+          "scope": "Finite Lean proof",
+          "detail": "Checked certificates cover specified inputs and residue classes. One registered proof covers eligible starts from 10,000 through 32,767 at 240 ordinary steps.",
+          "links": [
+            {
+              "label": "Accepted parity certificate PR #231185",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/231185"
+            },
+            {
+              "label": "Release verification",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/lean/modular-verification.md"
+            }
+          ]
+        },
+        {
+          "id": "odd-window",
+          "title": "Finite odd-window descent implication",
+          "status": "complete",
+          "scope": "Conditional Lean reduction",
+          "detail": "For x ≥ 500, a qualifying shortcut window of length 1,200k with at most 756k odd inputs forces strict descent. Existence of such a window for every seed remains open.",
+          "links": [
+            {
+              "label": "Analytic Collatz preprint",
+              "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+            },
+            {
+              "label": "Finite cutoff research PR #289230",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+            }
+          ]
+        },
+        {
+          "id": "survivor-exhaustion",
+          "title": "Finite survivor exhaustion equivalence",
+          "status": "complete",
+          "scope": "Lean equivalence",
+          "detail": "Lean checks the equivalence with finite survivor exhaustion. The uniform horizons for the relevant starting classes remain to be proved.",
+          "links": [
+            {
+              "label": "Analytic Collatz preprint",
+              "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+            },
+            {
+              "label": "Survivor energy research PR #289150",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150"
+            }
+          ]
+        },
+        {
+          "id": "exclude-cycles",
+          "title": "Exclude every nontrivial positive cycle",
+          "status": "open",
+          "scope": "Universal hypothesis",
+          "detail": "Prove that every positive periodic orbit under the ordinary map lies on the cycle 1 → 4 → 2 → 1.",
+          "links": [
+            {
+              "label": "Registered R1.H2 cycle hypothesis",
+              "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H2"
+            }
+          ]
+        },
+        {
+          "id": "exclude-escape",
+          "title": "Exclude every unbounded positive orbit",
+          "status": "open",
+          "scope": "Universal hypothesis",
+          "detail": "Prove a seed-dependent bound for all ordinary iterates of every positive starting integer.",
+          "links": [
+            {
+              "label": "Registered R1.H1 boundedness hypothesis",
+              "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H1"
+            }
+          ]
+        },
+        {
+          "id": "all-positive-starts",
+          "title": "Prove the exact universal target",
+          "status": "open",
+          "scope": "Exact theorem",
+          "detail": "One complete route must prove that every positive start reaches 1.",
+          "links": [
+            {
+              "label": "Registered target",
+              "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+            },
+            {
+              "label": "Current problem status",
+              "url": "https://mathworld.wolfram.com/CollatzConjecture.html"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Full Collatz dependency graph",
+          "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/reasoningtraces/collatz/graph.json"
+        },
+        {
+          "label": "Collatz research records",
+          "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/collatz-conjecture/research"
+        },
+        {
+          "label": "Current problem status",
+          "url": "https://mathworld.wolfram.com/CollatzConjecture.html"
+        }
+      ]
+    },
+    {
+      "id": "beal",
+      "title": "Beal conjecture",
+      "scope": "Five documented milestones from the LemmaLib Beal research track",
+      "exactStatus": "External formal proof independently checked",
+      "researchStatus": "Normalization, local certificates, and a conditional assembly",
+      "statement": "For positive integers A, B, C and exponents x, y, z greater than 2, every solution of Aˣ + Bʸ = Cᶻ has a common prime divisor of A, B, and C.",
+      "summary": "Andrew Sutherland independently checked OpenAI’s external Lean proof of the exact statement. The milestones below track Ilakkuvaselvi Manoharan’s own work.",
+      "milestones": [
+        {
+          "id": "normalized-signatures",
+          "title": "Normalize the exponents and characterize the target",
+          "status": "complete",
+          "scope": "Lean equivalence",
+          "detail": "The work reduces exponents to odd primes or 4 and organizes a primitive counterexample into normalized signatures.",
+          "links": [
+            {
+              "label": "Normalization and branch interfaces",
+              "url": "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces"
+            },
+            {
+              "label": "Beal dependency graph",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/reasoningtraces/beal/README.md"
+            }
+          ]
+        },
+        {
+          "id": "conditional-assembly",
+          "title": "Compose the three signature branches",
+          "status": "complete",
+          "scope": "Conditional Lean reduction",
+          "detail": "The composition theorem supplies the exact root proposition under three branch-exclusion premises.",
+          "links": [
+            {
+              "label": "Normalization and branch interfaces",
+              "url": "https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces"
+            },
+            {
+              "label": "Beal dependency graph",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/reasoningtraces/beal/README.md"
+            }
+          ]
+        },
+        {
+          "id": "repeated-exponents",
+          "title": "Exclude every repeated-exponent signature",
+          "status": "open",
+          "scope": "Open in this development",
+          "detail": "Local arithmetic certificates eliminate restricted cases. This route still requires a universal exclusion.",
+          "links": [
+            {
+              "label": "Local residue certificates",
+              "url": "https://sci-layer.vercel.app/articles/beal-local-residue-certificates"
+            }
+          ]
+        },
+        {
+          "id": "fourth-power",
+          "title": "Exclude every distinct signature containing a fourth power",
+          "status": "open",
+          "scope": "Open in this development",
+          "detail": "The modulo-16 reduction isolates three cases for one family.",
+          "links": [
+            {
+              "label": "Exact modulo-16 reduction PR #291799",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/291799"
+            }
+          ]
+        },
+        {
+          "id": "distinct-odd-primes",
+          "title": "Exclude every distinct odd-prime signature",
+          "status": "open",
+          "scope": "Open in this development",
+          "detail": "The branch interface leaves all distinct odd-prime signatures as a premise.",
+          "links": [
+            {
+              "label": "Beal dependency graph",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/reasoningtraces/beal/README.md"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Independent check of OpenAI’s formal proof",
+          "url": "https://math.mit.edu/~drew/beal/"
+        },
+        {
+          "label": "Registered exact target",
+          "url": "https://lefttosolve.com/p/BealConjecture.beal_conjecture"
+        },
+        {
+          "label": "Author’s dependency map",
+          "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/reasoningtraces/beal/README.md"
+        }
+      ]
+    },
+    {
+      "id": "p-versus-np",
+      "title": "P versus NP",
+      "scope": "Six milestones in the LemmaPilot SAT route",
+      "exactStatus": "Open",
+      "researchStatus": "Checked restricted solvers, proof systems, and verifier transport",
+      "statement": "Determine whether every problem with polynomial-time verifiable certificates has a deterministic polynomial-time decision algorithm.",
+      "summary": "An exact solver whose runtime is polynomial on arbitrary 3-SAT would imply P = NP. The verified SAT components have stated structural assumptions or bounds for specified proof systems.",
+      "milestones": [
+        {
+          "id": "fixed-order-bound",
+          "title": "Bound fixed-order SAT search with a supplied frontier",
+          "status": "complete",
+          "scope": "Conditional Lean bound",
+          "detail": "For a supplied order with frontier width b over m rounds, Lean checks a bound of 1 + 2m·2ᵇ generated tasks under the stated rules.",
+          "links": [
+            {
+              "label": "SAT preprint",
+              "url": "https://sci-layer.vercel.app/articles/lemmapilot-p-versus-np-research"
+            },
+            {
+              "label": "Verified results",
+              "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#verified-results"
+            }
+          ]
+        },
+        {
+          "id": "decomposition-solver",
+          "title": "Check a solver with a supplied decomposition",
+          "status": "complete",
+          "scope": "Conditional Lean solver result",
+          "detail": "The table solver and supplied-decomposition checker are correct under their explicit certificate assumptions. The checked work bounds depend on the supplied width.",
+          "links": [
+            {
+              "label": "Verified results",
+              "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#verified-results"
+            },
+            {
+              "label": "SAT research evidence PR #251062",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+            }
+          ]
+        },
+        {
+          "id": "verifier-transport",
+          "title": "Transport the verifier and compose a conditional equality proof",
+          "status": "complete",
+          "scope": "Conditional Lean result",
+          "detail": "The checked TM2 adapter preserves the witness bound. The bridge credits Joshua Tan’s tableau and composition work and AItoBit’s inclusion proof.",
+          "links": [
+            {
+              "label": "Cook–Levin and verified results",
+              "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np"
+            },
+            {
+              "label": "SAT research evidence PR #251062",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/251062"
+            }
+          ]
+        },
+        {
+          "id": "correct-uniform-solver",
+          "title": "Prove end-to-end correctness and termination",
+          "status": "open",
+          "scope": "General solver obligation",
+          "detail": "Establish the exact semantics of the proposed solver on every 3-SAT input.",
+          "links": [
+            {
+              "label": "LemmaPilot SAT route",
+              "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np"
+            }
+          ]
+        },
+        {
+          "id": "bound-uniform-search",
+          "title": "Bound the search events by one polynomial",
+          "status": "open",
+          "scope": "General solver obligation",
+          "detail": "A uniform bound must hold over arbitrary 3-SAT inputs, including the adaptive cases that evade restricted frontier estimates.",
+          "links": [
+            {
+              "label": "LemmaPilot SAT claim register",
+              "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#claim-register"
+            }
+          ]
+        },
+        {
+          "id": "bound-total-cost",
+          "title": "Prove a uniform polynomial bound on charged work",
+          "status": "open",
+          "scope": "General solver obligation",
+          "detail": "Account for inference, caching, simplification, memory access, and certification in a uniform model.",
+          "links": [
+            {
+              "label": "LemmaPilot SAT route",
+              "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Clay Mathematics Institute problem status",
+          "url": "https://www.claymath.org/millennium/p-vs-np/"
+        },
+        {
+          "label": "Verified SAT research catalogue",
+          "url": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/p-versus-np#verified-results"
+        }
+      ]
+    },
+    {
+      "id": "strong-bsd",
+      "title": "Strong Birch–Swinnerton-Dyer over ℚ",
+      "scope": "Two documented supporting results and four premises of the submitted exact-target route",
+      "exactStatus": "Open",
+      "researchStatus": "One fixed-curve Lean result and a merged statement repair",
+      "statement": "For every rational elliptic curve in the registered model, the strong formula gives the central leading coefficient, the analytic rank equals the algebraic rank, and the Tate–Shafarevich group is finite.",
+      "summary": "The proof draft sets out four sufficient hypotheses. A separate Lean check excludes rational roots of one division polynomial, and an upstream repair makes the Mordell–Weil finite-generation instance explicit.",
+      "milestones": [
+        {
+          "id": "division-polynomial",
+          "title": "Exclude rational roots of the conductor-32 three-division polynomial",
+          "status": "complete",
+          "scope": "Fixed-curve Lean theorem",
+          "detail": "Lean checks 3x⁴ − 6x² − 1 ≠ 0 for every rational x. The broader Sha[3] formalization for this curve is open in this work.",
+          "links": [
+            {
+              "label": "Pinned Lean source and axiom report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/tree/4dc8e200fdad5fd55ba4208414b3d99222f334c6/research/bsd-level32-sha-three"
+            },
+            {
+              "label": "Strong BSD research preprint",
+              "url": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean"
+            }
+          ]
+        },
+        {
+          "id": "statement-repair",
+          "title": "Repair the upstream statement dependency",
+          "status": "complete",
+          "scope": "Merged Formal Conjectures maintenance",
+          "detail": "The upstream change makes a finite-generation instance explicit. Left to Solve tracks adoption at a separate checker pin.",
+          "links": [
+            {
+              "label": "Merged Formal Conjectures PR #10342",
+              "url": "https://github.com/google-deepmind/formal-conjectures/pull/10342"
+            },
+            {
+              "label": "Checker-pin repair draft #289820",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/289820"
+            }
+          ]
+        },
+        {
+          "id": "weak-bsd",
+          "title": "Discharge weak BSD for every eligible curve",
+          "status": "open",
+          "scope": "Universal premise H1",
+          "detail": "Supply analytic continuation and the predicted central order in the pinned model.",
+          "links": [
+            {
+              "label": "Exact-target reduction draft #274551",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+            }
+          ]
+        },
+        {
+          "id": "finite-torsion",
+          "title": "Prove every positive-order Sha torsion layer finite",
+          "status": "open",
+          "scope": "Universal premise H2",
+          "detail": "Show finiteness of the subgroup killed by each positive integer, for every eligible curve.",
+          "links": [
+            {
+              "label": "Exact-target reduction draft #274551",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+            }
+          ]
+        },
+        {
+          "id": "common-annihilator",
+          "title": "Prove a positive Sha annihilator for each curve",
+          "status": "open",
+          "scope": "Universal premise H3",
+          "detail": "Show that one positive integer, allowed to depend on the curve, kills every Sha element.",
+          "links": [
+            {
+              "label": "Exact-target reduction draft #274551",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+            }
+          ]
+        },
+        {
+          "id": "leading-coefficient",
+          "title": "Prove the leading-coefficient identity",
+          "status": "open",
+          "scope": "Universal premise H4",
+          "detail": "Identify the trailing coefficient of the continued L-function with the registered BSD quotient.",
+          "links": [
+            {
+              "label": "Exact-target reduction draft #274551",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/274551"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Clay Mathematics Institute problem status",
+          "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/"
+        },
+        {
+          "label": "Strong BSD research preprint",
+          "url": "https://sci-layer.vercel.app/articles/formal-reductions-strong-bsd-lean"
+        },
+        {
+          "label": "Exact registered target",
+          "url": "https://lefttosolve.com/p/WeierstrassCurve.Affine.Rat.strongBSD"
+        }
+      ]
+    },
+    {
+      "id": "lonely-runner",
+      "title": "Lonely Runner conjecture",
+      "scope": "Four milestones in the interval-survival and pair-selection track",
+      "exactStatus": "Open",
+      "researchStatus": "Checked interval and finite witness families",
+      "statement": "For n distinct positive speeds, find a time when each runner is at distance at least 1/(n+1) from the stationary runner on the unit circle.",
+      "summary": "The reusable Lean components cover endpoint grids, interval survival, alternate pairs, and finite witness families under specific premises.",
+      "milestones": [
+        {
+          "id": "interval-survival",
+          "title": "Check interval survival and partner-grid pieces",
+          "status": "complete",
+          "scope": "Lean-checked restricted scope",
+          "detail": "The proofs identify eligible intervals and alternate pairs under their exact speed and grid premises.",
+          "links": [
+            {
+              "label": "Public Lean components and provenance",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/lean/lonely-runner/README.md"
+            },
+            {
+              "label": "Proof Pieces preprint",
+              "url": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
+            }
+          ]
+        },
+        {
+          "id": "finite-extra-speeds",
+          "title": "Verify named families with bounded extra speeds",
+          "status": "complete",
+          "scope": "Finite Lean checks",
+          "detail": "The public dossier records checked witness cases and how their bounds are used.",
+          "links": [
+            {
+              "label": "Public pair-selection dossier",
+              "url": "https://github.com/ilakkmanoharan/LemmaPilot-evidence/blob/b4bf6560509009025e248ae2622ba94f701597a7/activity/lonely-runner/README.md"
+            },
+            {
+              "label": "Research PR #251064",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/251064"
+            }
+          ]
+        },
+        {
+          "id": "arbitrary-extra-speeds",
+          "title": "Extend the witness argument to arbitrary extra speeds",
+          "status": "open",
+          "scope": "Open route obligation",
+          "detail": "Remove the extra-speed bounds from the stated proof-piece strategy.",
+          "links": [
+            {
+              "label": "Proof Pieces preprint",
+              "url": "https://sci-layer.vercel.app/articles/lemmapilot-proof-pieces"
+            }
+          ]
+        },
+        {
+          "id": "universal-runner",
+          "title": "Prove the general registered statement",
+          "status": "open",
+          "scope": "Exact theorem",
+          "detail": "Cover every eligible speed list in the registered Lean statement.",
+          "links": [
+            {
+              "label": "Registered target",
+              "url": "https://lefttosolve.com/p/LonelyRunnerConjecture.lonely_runner_conjecture"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Public problem status",
+          "url": "https://mathworld.wolfram.com/LonelyRunnerConjecture.html"
+        },
+        {
+          "label": "Public Lean components",
+          "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/lean/lonely-runner/README.md"
+        }
+      ]
+    },
+    {
+      "id": "oeis-a374464-squarefree",
+      "title": "Squarefree members of OEIS A374464",
+      "scope": "One exact classification claim for the squarefree subproblem",
+      "exactStatus": "Exact squarefree classification Lean-checked",
+      "researchStatus": "Complete for squarefree members",
+      "statement": "Let T send each prime to the next prime and extend T multiplicatively. The squarefree positive integers n for which n and the divisor sum σ(T(n)) have the same odd part are exactly 1, 2, 3, and 6.",
+      "summary": "Lean checks the exact classification. The broader sequence question and a uniform prime-divisor premise belong to a separate research scope.",
+      "milestones": [
+        {
+          "id": "squarefree-classification",
+          "title": "Classify all squarefree members",
+          "status": "complete",
+          "scope": "Exact Lean theorem",
+          "detail": "The pinned theorem identifies exactly 1, 2, 3, and 6, with its kernel axiom report.",
+          "links": [
+            {
+              "label": "Squarefree classification preprint",
+              "url": "https://sci-layer.vercel.app/articles/oeis-a374464-squarefree-members"
+            },
+            {
+              "label": "Lean reduction PR #188764",
+              "url": "https://github.com/lefttosolve2/open-math-agents/pull/188764"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Squarefree classification preprint",
+          "url": "https://sci-layer.vercel.app/articles/oeis-a374464-squarefree-members"
+        },
+        {
+          "label": "OEIS sequence A374464",
+          "url": "https://oeis.org/A374464"
+        }
+      ]
+    }
+  ],
+  "collatzMap": {
+    "root": "collatz-root",
+    "direction": "Each arrow points from a premise or supporting result toward the claim it informs. A conditional route can establish the target once all its required premises are proved.",
+    "nodes": [
+      {
+        "id": "collatz-root",
+        "title": "Every positive start reaches 1",
+        "kind": "target",
+        "detail": "The exact ordinary Collatz statement.",
+        "links": [
+          {
+            "label": "Registered target",
+            "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture"
+          },
+          {
+            "label": "Current problem status",
+            "url": "https://mathworld.wolfram.com/CollatzConjecture.html"
+          }
+        ],
+        "route": "target",
+        "status": "Open"
+      },
+      {
+        "id": "bounded",
+        "title": "Every positive orbit is bounded",
+        "kind": "open",
+        "detail": "Each positive starting value has an orbit bound that may depend on the seed.",
+        "links": [
+          {
+            "label": "R1.H1",
+            "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H1"
+          },
+          {
+            "label": "Orbit intersection reduction PR #244188",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/244188"
+          }
+        ],
+        "route": "boundedness and cycles"
+      },
+      {
+        "id": "only-cycle",
+        "title": "Only the positive cycle 1 → 4 → 2 → 1",
+        "kind": "open",
+        "detail": "Every positive periodic orbit lies on the distinguished ordinary cycle.",
+        "links": [
+          {
+            "label": "R1.H2",
+            "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1.H2"
+          }
+        ],
+        "route": "boundedness and cycles"
+      },
+      {
+        "id": "r1",
+        "title": "R1 · boundedness plus cycle exclusion",
+        "kind": "reduction",
+        "detail": "This registered implication needs both boundedness and positive cycle exclusion.",
+        "links": [
+          {
+            "label": "Registered R1",
+            "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R1"
+          },
+          {
+            "label": "R1 reduction PR #3002",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/3002"
+          }
+        ],
+        "route": "boundedness and cycles",
+        "credit": "Dugongue"
+      },
+      {
+        "id": "finite-range",
+        "title": "R2.H1 · finite range below 1,000",
+        "kind": "finite",
+        "detail": "The accepted registry proof checks that every positive start below 1,000 reaches 1 under the ordinary Collatz map.",
+        "links": [
+          {
+            "label": "R2.H1 finite range",
+            "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H1"
+          },
+          {
+            "label": "Accepted finite proof PR #24045",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/24045"
+          }
+        ],
+        "route": "parity budget",
+        "credit": "ppleskov"
+      },
+      {
+        "id": "parity-budget",
+        "title": "R2.H2 · parity budget for all residual seeds",
+        "kind": "open",
+        "detail": "The universal parity budget is a premise of the registered R2 implication.",
+        "links": [
+          {
+            "label": "R2.H2",
+            "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2.H2"
+          }
+        ],
+        "route": "parity budget"
+      },
+      {
+        "id": "r2",
+        "title": "R2 · finite range plus parity budget",
+        "kind": "reduction",
+        "detail": "Both registered premises are required for this route.",
+        "links": [
+          {
+            "label": "Registered R2",
+            "url": "https://lefttosolve.com/p/CollatzConjecture.collatz_conjecture.R2"
+          },
+          {
+            "label": "R2 reduction PR #21643",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/21643"
+          }
+        ],
+        "route": "parity budget",
+        "credit": "Twalways"
+      },
+      {
+        "id": "parity-certificate",
+        "title": "240-step finite parity certificate",
+        "kind": "finite",
+        "detail": "The accepted certificate applies to eligible starts from 10,000 through 32,767. It supplies a finite descendant of the R2 parity route.",
+        "links": [
+          {
+            "label": "Finite proof PR #231185",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/231185"
+          },
+          {
+            "label": "Split reduction PR #225197",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/225197"
+          }
+        ],
+        "route": "parity budget",
+        "credit": "Ilakkuvaselvi Manoharan"
+      },
+      {
+        "id": "positive-cutoff",
+        "title": "Lean-checked bases for 1 through 499",
+        "kind": "finite",
+        "detail": "The finite table verifies that each positive seed below 500 reaches 1 within 129 shortcut steps.",
+        "links": [
+          {
+            "label": "Analytic Collatz preprint",
+            "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+          }
+        ],
+        "route": "finite-window descent",
+        "credit": "Ilakkuvaselvi Manoharan"
+      },
+      {
+        "id": "odd-window",
+        "title": "A qualifying odd-count window for every seed ≥ 500",
+        "kind": "open",
+        "detail": "For each seed at least 500, find a positive k with at most 756k odd shortcut inputs in the first 1,200k steps.",
+        "links": [
+          {
+            "label": "Exact criterion and premise",
+            "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+          }
+        ],
+        "route": "finite-window descent"
+      },
+      {
+        "id": "descent-assembly",
+        "title": "Conditional descent route with the finite base",
+        "kind": "reduction",
+        "detail": "A qualifying window forces an iterate below the starting value. With the finite base, strong induction would give convergence for every positive start.",
+        "links": [
+          {
+            "label": "Analytic Collatz preprint",
+            "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+          },
+          {
+            "label": "Finite cutoff PR #289230",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/289230"
+          }
+        ],
+        "route": "finite-window descent",
+        "credit": "Ilakkuvaselvi Manoharan"
+      },
+      {
+        "id": "survivor-horizons",
+        "title": "A finite descent horizon at every cutoff",
+        "kind": "open",
+        "detail": "Show exhaustion of all the finite survivor sets required by the reformulation.",
+        "links": [
+          {
+            "label": "Survivor exhaustion PR #289150",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150"
+          },
+          {
+            "label": "Uniform-horizon reduction PR #291754",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/291754"
+          }
+        ],
+        "route": "survivor exhaustion"
+      },
+      {
+        "id": "survivor-iff",
+        "title": "Finite survivor exhaustion is equivalent to convergence",
+        "kind": "reduction",
+        "detail": "Lean checks the equivalence. Proving the exhaustion premise would close this route.",
+        "links": [
+          {
+            "label": "Analytic Collatz preprint",
+            "url": "https://sci-layer.vercel.app/articles/analytic-collatz-reductions"
+          },
+          {
+            "label": "Survivor exhaustion PR #289150",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150"
+          }
+        ],
+        "route": "survivor exhaustion",
+        "credit": "Ilakkuvaselvi Manoharan"
+      },
+      {
+        "id": "four-block",
+        "title": "Exact depth-15 minimum for four expanding blocks",
+        "kind": "finite",
+        "detail": "The finite minimum is 53,348,784,896,091. Existence of a seed that stays in the family forever is open.",
+        "links": [
+          {
+            "label": "Depth-15 SciLayer preprint",
+            "url": "https://sci-layer.vercel.app/articles/collatz-parity-fractals-lean-15-block-minimum"
+          },
+          {
+            "label": "Four-block escape proposal #291923",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/291923"
+          }
+        ],
+        "route": "related finite evidence",
+        "credit": "Ilakkuvaselvi Manoharan"
+      }
+    ],
+    "edges": [
+      {
+        "from": "bounded",
+        "to": "r1",
+        "kind": "premise",
+        "label": "Required premise"
+      },
+      {
+        "from": "only-cycle",
+        "to": "r1",
+        "kind": "premise",
+        "label": "Required premise"
+      },
+      {
+        "from": "r1",
+        "to": "collatz-root",
+        "kind": "conditional",
+        "label": "Alternative route"
+      },
+      {
+        "from": "finite-range",
+        "to": "r2",
+        "kind": "premise",
+        "label": "Required premise"
+      },
+      {
+        "from": "parity-budget",
+        "to": "r2",
+        "kind": "premise",
+        "label": "Required premise"
+      },
+      {
+        "from": "r2",
+        "to": "collatz-root",
+        "kind": "conditional",
+        "label": "Alternative route"
+      },
+      {
+        "from": "parity-certificate",
+        "to": "parity-budget",
+        "kind": "support",
+        "label": "Verified finite descendant"
+      },
+      {
+        "from": "positive-cutoff",
+        "to": "descent-assembly",
+        "kind": "premise",
+        "label": "Finite base"
+      },
+      {
+        "from": "odd-window",
+        "to": "descent-assembly",
+        "kind": "premise",
+        "label": "Required uniform premise"
+      },
+      {
+        "from": "descent-assembly",
+        "to": "collatz-root",
+        "kind": "conditional",
+        "label": "Alternative route by induction"
+      },
+      {
+        "from": "survivor-horizons",
+        "to": "survivor-iff",
+        "kind": "premise",
+        "label": "Required exhaustion premise"
+      },
+      {
+        "from": "survivor-iff",
+        "to": "collatz-root",
+        "kind": "conditional",
+        "label": "Alternative route by equivalence"
+      }
+    ],
+    "fullGraph": {
+      "label": "LemmaLib full Collatz dependency graph",
+      "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/reasoningtraces/collatz/graph.json"
+    },
+    "links": [
+      {
+        "label": "LemmaLib Collatz map with typed dependencies",
+        "url": "https://github.com/ilakkmanoharan/lemmalib/blob/a9590cfa7005170346b759c1d066db8f22b11cab/reasoningtraces/collatz/README.md"
+      },
+      {
+        "label": "All Collatz and Beal modular Lean components",
+        "url": "https://github.com/ilakkmanoharan/lemmalib/tree/main/reasoningtraces/modular"
+      }
+    ]
+  }
+}

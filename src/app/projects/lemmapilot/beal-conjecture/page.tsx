@@ -13,7 +13,8 @@ export default function Page() {
         <p className="mt-3 leading-7">
           Ilakkuvaselvi Manoharan formalized the reduction to primitive power sums and checked local filters
           for mixed signatures. Explicit examples survive the combined sieve for every placement of (3, 5, 11).
-          The Beal conjecture remains open.
+          OpenAI’s separate Lean proof of the exact Beal statement passed independent checks by Andrew V. Sutherland.{" "}
+          <a className="underline underline-offset-4" href="https://math.mit.edu/~drew/beal/">Independent verification</a>.
         </p>
         <ul className="mt-4 list-disc space-y-2 pl-6">
             <li><a className="underline underline-offset-4" href="https://sci-layer.vercel.app/articles/beal-normalization-and-branch-interfaces">Primitive Normalization and Branch Interfaces for the Beal Conjecture</a> · <a className="underline underline-offset-4" href="https://doi.org/10.5281/zenodo.25076495">Zenodo DOI</a> · <a className="underline underline-offset-4" href="https://www.alphaxiv.org/abs/2612.beal-conjecture-normalization-branch-interfaces">alphaXiv AI Track</a></li>

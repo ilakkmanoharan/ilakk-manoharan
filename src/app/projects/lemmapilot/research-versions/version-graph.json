@@ -3,7 +3,7 @@
   "asOf": "2026-12-16",
   "summary": {
     "pullRequests": 180,
-    "revisions": 265,
+    "revisions": 269,
     "withEarlierHistory": 36,
     "unavailableSources": 0
   },
@@ -369,7 +369,7 @@
       "url": "https://github.com/ilakkmanoharan/open-math-agents/pull/21",
       "topic": "",
       "state": "open",
-      "observedAt": "2026-12-17T00:22:42+00:00",
+      "observedAt": "2026-12-17T01:42:11Z",
       "history": "commit-history",
       "versions": [
         {
@@ -418,7 +418,7 @@
           "id": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
           "number": 3,
           "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-16T20:45:41+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
@@ -439,6 +439,70 @@
             {
               "label": "Public verification",
               "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/76c75dd345ac83e2664d264dbfa3a75f1c86dbed/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions job on this revision",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49940730790/job/153927777966"
+            }
+          ]
+        },
+        {
+          "id": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "number": 4,
+          "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "disposition": "revision",
+          "observedAt": "2026-12-17T01:40:23Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "parents": [
+            {
+              "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "nodeId": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49952852543"
+            }
+          ]
+        },
+        {
+          "id": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "number": 5,
+          "sha": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "disposition": "current",
+          "observedAt": "2026-12-17T01:42:11Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "parents": [
+            {
+              "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "nodeId": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
             }
           ]
         }
@@ -4422,7 +4486,7 @@
       "url": "https://github.com/lefttosolve2/open-math-agents/pull/303804",
       "topic": "Collatz",
       "state": "open",
-      "observedAt": "2026-12-16T20:47:39+00:00",
+      "observedAt": "2026-12-17T01:42:11Z",
       "history": "commit-history",
       "versions": [
         {
@@ -4471,7 +4535,7 @@
           "id": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
           "number": 3,
           "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
-          "disposition": "current",
+          "disposition": "revision",
           "observedAt": "2026-12-16T20:45:41+00:00",
           "sourceState": "public-source",
           "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/commit/76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
@@ -4486,7 +4550,76 @@
             "status": "unrecorded"
           },
           "reviews": [],
-          "links": []
+          "links": [
+            {
+              "label": "Hosted Actions job on this revision",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49901167400/job/153788268175"
+            }
+          ]
+        },
+        {
+          "id": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "number": 4,
+          "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "disposition": "revision",
+          "observedAt": "2026-12-17T01:40:23Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/57e385fa1c40d386ebab2377a0b25e619da40a15",
+          "parents": [
+            {
+              "sha": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "nodeId": "76c75dd345ac83e2664d264dbfa3a75f1c86dbed",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57e385fa1c40d386ebab2377a0b25e619da40a15/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Companion fork Actions run",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/actions/runs/49952852543"
+            }
+          ]
+        },
+        {
+          "id": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "number": 5,
+          "sha": "c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "disposition": "current",
+          "observedAt": "2026-12-17T01:42:11Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/ilakkmanoharan/open-math-agents/commit/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6",
+          "parents": [
+            {
+              "sha": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "nodeId": "57e385fa1c40d386ebab2377a0b25e619da40a15",
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Pinned kernel report",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/c19a1c1b455880e1159b22ef2fdf8fe491f28fc6/research/uac-symbolic-collatz/SymbolicCollatz.axioms.txt"
+            },
+            {
+              "label": "Hosted Actions run",
+              "url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/49952948387"
+            }
+          ]
         }
       ],
       "unassociatedReviews": [],

@@ -1824,6 +1824,18 @@
     "href": "https://github.com/google-deepmind/formal-papers-2026",
     "entries": [
       {
+        "number": 62,
+        "title": "Formalize Syracuse inverse-word source injection and finite weight transfer",
+        "href": "https://github.com/google-deepmind/formal-papers-2026/pull/62",
+        "status": "Open for review",
+        "links": [
+          {
+            "label": "SciLayer preprint",
+            "href": "https://sci-layer.vercel.app/articles/syracuse-inverse-word-source-injection"
+          }
+        ]
+      },
+      {
         "number": 61,
         "title": "Formalize arithmetic progression rigidity for four Collatz blocks",
         "href": "https://github.com/google-deepmind/formal-papers-2026/pull/61",

@@ -1680,10 +1680,14 @@
         "number": 6543,
         "title": "Specify a finite escape bound for circle multiplication",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6543",
-        "status": "Roadmap amendment open for review. Hosted CI requires workflow approval. The separate one-file proof checked in Codespaces.",
+        "status": "Closed without a merge on December 17, 2026. A Tau Ceti maintainer cited the project’s scope criteria for this Lonely Runner lemma. The single-file proof passed in Codespaces.",
         "links": [
           {
-            "label": "Existing Atlas roadmap · amendment pending",
+            "label": "Maintainer’s scope decision",
+            "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6543#issuecomment-7798528549"
+          },
+          {
+            "label": "Existing Atlas roadmap",
             "href": "https://taucetiproject.org/atlas/#view=roadmap&id=tauceti%3ATauCetiRoadmap%2FClassicalErgodicTheory"
           },
           {

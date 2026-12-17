@@ -233,6 +233,7 @@ export default function CollatzReductionsPage() {
           <nav aria-label="Proof record contents" className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-3 lg:grid-cols-1">
             <a className={textLink} href="#exact-target">Exact target</a>
             <a className={textLink} href="#analytic-collatz-reductions">Analytic reductions</a>
+            <a className={textLink} href="#collatz-orbit-meetings-and-cycle-residues">Orbit meetings and cycles</a>
             <a className={textLink} href="#registered">Registered reductions</a>
             <a className={textLink} href="#lemmapilot">LemmaPilot reductions</a>
             <a className={textLink} href="#atlas">59-map atlas</a>
@@ -277,6 +278,15 @@ export default function CollatzReductionsPage() {
               <p className="max-w-3xl leading-relaxed text-muted-foreground">Finite survivor exhaustion characterizes Collatz convergence. The paper derives the finite log-frequency mean and the equivalent small-energy criterion at exponent 2σ for σ &gt; 1/2.</p>
               <References links={[{"label": "Left to Solve #289150", "url": "https://github.com/lefttosolve2/open-math-agents/pull/289150"}, {"label": "LemmaPilot #26", "url": "https://github.com/ilakkmanoharan/LemmaPilot/pull/26"}, {"label": "Pinned Lean source and axiom report", "url": "https://github.com/ilakkmanoharan/open-math-agents/tree/c0229fcdbe9d8360077fe521359a8c162ce264df/research/collatz-survivor-dirichlet-energy"}]} />
             </div>
+          </Section>
+          <Section id="collatz-orbit-meetings-and-cycle-residues" title="Orbit meetings and cycle residues">
+            <p className="max-w-3xl leading-relaxed text-muted-foreground">Lean checks two new implications. The first uses finite weighted orbit meetings and positive predecessor density at 1 to reach a registered logarithmic-density step. The second excludes multiples of 3 from positive periodic orbits, removing 19 of 57 refinements modulo 768 from the registered cycle corridor. The pair estimate and both remaining cycle cases are open.</p>
+            <References links={[
+              {label: "Left to Solve batch #304872", url: "https://github.com/lefttosolve2/open-math-agents/pull/304872"},
+              {label: "LemmaPilot research PR #64", url: "https://github.com/ilakkmanoharan/LemmaPilot/pull/64"},
+              {label: "LemmaLib evidence PR #12", url: "https://github.com/ilakkmanoharan/lemmalib/pull/12"},
+              {label: "Pinned axiom report", url: "https://github.com/ilakkmanoharan/lemmalib/blob/68aa0c216d81bc53cf3cb70c2f29622de0b94db3/research/collatz-coalescence/AXIOMS.txt"},
+            ]} />
           </Section>
           <Section id="registered" title="Registered reductions">
             <p className="text-sm leading-6 text-muted-foreground">Each reduction gives an alternative route to the same conjecture. All hypotheses within the chosen reduction must hold.</p>

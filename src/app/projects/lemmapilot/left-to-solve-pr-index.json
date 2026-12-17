@@ -941,6 +941,23 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 304717,
+        "title": "Collatz research: finite-count bridges for predecessor density",
+        "description": "Codespaces checked the conditional bounds for the all-cutoff, dyadic, and odd-index density hypotheses, with prior results credited to Mazur and Lau. The original Collatz conjecture and its near-universal common-target hypothesis remain open.",
+        "reference": {
+          "label": "LemmaPilot research PR #63 (private)",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/63"
+        },
+        "relatedPapers": [
+          {
+            "title": "Pinned Lean submission",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/304717/commits/57b2a900dfda8a21a20014b9f542c6d6bef63766",
+            "relationship": "evidence"
+          }
+        ],
+        "status": "Open"
+      },
+      {
         "number": 303804,
         "title": "Collatz research: finite parity precision and the fixed-residue quotient obstruction",
         "description": "Lean checks finite parity precision and excludes a shortcut Collatz quotient via residues modulo 2^k for every k ≥ 1. The strict-descent implication replays an earlier checked theorem. The open PR contains supporting research. Universal strict descent remains open.",

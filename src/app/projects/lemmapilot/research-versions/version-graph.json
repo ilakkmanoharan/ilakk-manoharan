@@ -2,12 +2,56 @@
   "schemaVersion": 1,
   "asOf": "2026-12-16",
   "summary": {
-    "pullRequests": 179,
-    "revisions": 264,
+    "pullRequests": 180,
+    "revisions": 265,
     "withEarlierHistory": 36,
     "unavailableSources": 0
   },
   "pullRequests": [
+    {
+      "id": "lefttosolve2/open-math-agents#304717",
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 304717,
+      "venue": "Left to Solve",
+      "title": "Collatz research: finite-count bridges for predecessor density",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/304717",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T01:26:39Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "57b2a900dfda8a21a20014b9f542c6d6bef63766",
+          "number": 1,
+          "sha": "57b2a900dfda8a21a20014b9f542c6d6bef63766",
+          "disposition": "current",
+          "observedAt": "2026-12-17T01:26:35Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/pull/304717/commits/57b2a900dfda8a21a20014b9f542c6d6bef63766",
+          "parents": [
+            {
+              "sha": "1da68728e60611fb1b7c81ca9b00d8fcbe1973c0",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge/AXIOMS.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/ilakkmanoharan/open-math-agents/blob/57b2a900dfda8a21a20014b9f542c6d6bef63766/research/collatz-density-bridge/AXIOMS.txt"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
     {
       "id": "ilakkmanoharan/mathlib4#10",
       "repository": "ilakkmanoharan/mathlib4",

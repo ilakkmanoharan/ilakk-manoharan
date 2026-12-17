@@ -8,9 +8,257 @@
       {
         "label": "LemmaPilot backup",
         "href": "https://github.com/ilakkmanoharan/LemmaPilot-backup"
+      },
+      {
+        "label": "112 Universe as Computation research records",
+        "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/README.md"
       }
     ],
     "entries": [
+      {
+        "number": 59,
+        "title": "UAC-088: Universal strict descent implies cycle entry by well-founded induction",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/59",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-088 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-088.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+          }
+        ]
+      },
+      {
+        "number": 58,
+        "title": "UAC-086: Collatz shortcut parity words depend on finite residue precision",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/58",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-086 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-086.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+          }
+        ]
+      },
+      {
+        "number": 57,
+        "title": "UAC-087: Fixed finite-modulus quotient obstruction for shortcut Collatz",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/57",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-087 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-087.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/303804"
+          }
+        ]
+      },
+      {
+        "number": 56,
+        "title": "UAC-067: Distinguish gravitational acceleration and tidal gradient",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/56",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-067 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-067.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/18"
+          }
+        ]
+      },
+      {
+        "number": 55,
+        "title": "UAC-066: Earth–Mars gravity ratio from paper data",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/55",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-066 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-066.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/18"
+          }
+        ]
+      },
+      {
+        "number": 54,
+        "title": "UAC-065: Spherical Newtonian surface-gravity identity",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/54",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-065 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-065.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/18"
+          }
+        ]
+      },
+      {
+        "number": 53,
+        "title": "UAC-035: Refined error bound under a contractive macro kernel",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/53",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-035 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-035.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          }
+        ]
+      },
+      {
+        "number": 52,
+        "title": "UAC-033: One-step approximate projection identity",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/52",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-033 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-033.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          }
+        ]
+      },
+      {
+        "number": 51,
+        "title": "UAC-034: Accumulated finite-time prediction error",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/51",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-034 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-034.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          },
+          {
+            "label": "Left to Solve #304096",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/304096"
+          }
+        ]
+      },
+      {
+        "number": 50,
+        "title": "UAC-017: All-time projection theorem",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/50",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-017 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-017.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17"
+          }
+        ]
+      },
+      {
+        "number": 49,
+        "title": "UAC-018: One-step closure necessity using point masses",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/49",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-018 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-018.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17"
+          }
+        ]
+      },
+      {
+        "number": 48,
+        "title": "UAC-030: Markov kernel contraction in total variation",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/48",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-030 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-030.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/16"
+          }
+        ]
+      },
+      {
+        "number": 47,
+        "title": "UAC-015: Representative-independent macro kernel",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/47",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-015 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-015.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17"
+          }
+        ]
+      },
+      {
+        "number": 46,
+        "title": "UAC-016: One-step intertwining of microscopic and macroscopic distributions",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/46",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-016 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-016.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17"
+          }
+        ]
+      },
+      {
+        "number": 45,
+        "title": "UAC-005: One-step factorization implies all finite-time projection identities",
+        "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/45",
+        "status": "Open",
+        "links": [
+          {
+            "label": "UAC-005 public research record",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/main/reasoningtraces/universe-as-computation/UAC-005.md"
+          },
+          {
+            "label": "Public research filing",
+            "href": "https://github.com/ilakkmanoharan/open-math-agents/pull/17"
+          }
+        ]
+      },
       {
         "number": 44,
         "title": "Archive the exact mo-302997 shorter proof and target audit",

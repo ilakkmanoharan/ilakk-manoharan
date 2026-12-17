@@ -2,12 +2,56 @@
   "schemaVersion": 1,
   "asOf": "2026-12-16",
   "summary": {
-    "pullRequests": 182,
-    "revisions": 271,
+    "pullRequests": 183,
+    "revisions": 272,
     "withEarlierHistory": 36,
     "unavailableSources": 0
   },
   "pullRequests": [
+    {
+      "id": "lefttosolve2/open-math-agents#305626",
+      "repository": "lefttosolve2/open-math-agents",
+      "number": 305626,
+      "venue": "Left to Solve",
+      "title": "[batch] Two reductions for descendants of Collatz R3.H1",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/305626",
+      "topic": "Collatz",
+      "state": "open",
+      "observedAt": "2026-12-17T05:08:06Z",
+      "history": "commit-history",
+      "versions": [
+        {
+          "id": "4fb6b0c5a99bfbe57fb64d78a5c4d31cba5149cc",
+          "number": 1,
+          "sha": "4fb6b0c5a99bfbe57fb64d78a5c4d31cba5149cc",
+          "disposition": "current",
+          "observedAt": "2026-12-17T05:08:01Z",
+          "sourceState": "public-source",
+          "sourceUrl": "https://github.com/lefttosolve2/open-math-agents/pull/305626/commits/4fb6b0c5a99bfbe57fb64d78a5c4d31cba5149cc",
+          "parents": [
+            {
+              "sha": "2284bb8dec40de4bd9dbedced6f1f3ae121463a3",
+              "nodeId": null,
+              "relation": "git-parent"
+            }
+          ],
+          "verification": {
+            "status": "verified",
+            "url": "https://github.com/ilakkmanoharan/lemmalib/blob/dcd781eecf0dfc23e5ab569e0136374bc0115cd8/research/collatz-r3h1-splits/AXIOMS.txt",
+            "toolchain": "Lean 4.33.1"
+          },
+          "reviews": [],
+          "links": [
+            {
+              "label": "Public verification",
+              "url": "https://github.com/ilakkmanoharan/lemmalib/blob/dcd781eecf0dfc23e5ab569e0136374bc0115cd8/research/collatz-r3h1-splits/AXIOMS.txt"
+            }
+          ]
+        }
+      ],
+      "unassociatedReviews": [],
+      "merge": null
+    },
     {
       "id": "ilakkmanoharan/lemmalib#12",
       "repository": "ilakkmanoharan/lemmalib",

@@ -941,6 +941,28 @@
     "title": "Classical Collatz conjecture",
     "entries": [
       {
+        "number": 305626,
+        "title": "[batch] Two reductions for descendants of Collatz R3.H1",
+        "description": "Two Lean-checked reductions split a dyadic bad-start count into two lanes and remove four harmonic mismatch residues before splitting by parity. Four analytic bounds and the original conjecture remain open.",
+        "reference": {
+          "label": "LemmaPilot research PR #66 (private)",
+          "href": "https://github.com/ilakkmanoharan/LemmaPilot/pull/66"
+        },
+        "relatedPapers": [
+          {
+            "title": "Pinned Lean submission",
+            "href": "https://github.com/lefttosolve2/open-math-agents/pull/305626/commits/4fb6b0c5a99bfbe57fb64d78a5c4d31cba5149cc",
+            "relationship": "evidence"
+          },
+          {
+            "title": "Codespaces axiom report",
+            "href": "https://github.com/ilakkmanoharan/lemmalib/blob/dcd781eecf0dfc23e5ab569e0136374bc0115cd8/research/collatz-r3h1-splits/AXIOMS.txt",
+            "relationship": "evidence"
+          }
+        ],
+        "status": "Open"
+      },
+      {
         "number": 304717,
         "title": "Collatz research: finite-count bridges for predecessor density",
         "description": "Codespaces checked the conditional bounds for the all-cutoff, dyadic, and odd-index density hypotheses, with prior results credited to Mazur and Lau. The original Collatz conjecture and its near-universal common-target hypothesis remain open.",

@@ -13,11 +13,11 @@ const benchmark: BenchmarkOverview = {
   purpose: "TOMO separates site-level world knowledge from robot-level perception and movement. This benchmark turns the underlying research questions into model-neutral measurable challenges. Agents can use centralized, distributed, symbolic or learned architectures; the grader checks behavior, not the design choice.",
   stats: [
     { value: "120", label: "Scenario designs" },
-    { value: "10", label: "Runnable pilot tasks" },
-    { value: "10/10", label: "Reference solutions accepted" },
-    { value: "10/10", label: "Targeted negative controls rejected" },
+    { value: "24", label: "Runnable development tasks" },
+    { value: "24/24", label: "Reference solutions accepted" },
+    { value: "24/24", label: "Targeted negative controls rejected" },
   ],
-  validationNote: "The foundational pilot uses small deterministic synthetic scenarios and separately checked JSON artifacts. Reference solutions and targeted wrong answers were tested locally; all ten Harbor task schemas validated. The remaining 110 scenarios are designs awaiting implementation and review, not executable evaluation results. No AI-model scores or physical robot safety certification are claimed.",
+  validationNote: "The foundational pilot uses small deterministic synthetic scenarios and separately checked JSON artifacts. All 24 development reference solutions and targeted wrong answers were tested locally, and all 24 Harbor task schemas validated. The original ten also passed separate-verifier Docker oracle trials. The remaining 96 protected scenarios are designs awaiting implementation and review, not executable evaluation results. No AI-model scores or physical robot safety certification are claimed.",
   capabilities: [
     { title: "Multi-view spatial reconstruction", description: "Align observations in common coordinates, recover geometry and identities, and reason about traversability and uncertainty." },
     { title: "Persistent spatial memory", description: "Maintain time-qualified world state as objects move and observations arrive late, become stale or contradict each other." },
@@ -39,12 +39,12 @@ const benchmark: BenchmarkOverview = {
   ],
   current: [
     "A 120-scenario design catalog across five research families; development and evaluation design banks remain private.",
-    "Ten runnable foundational pilots and independent Python deterministic graders.",
-    "Ten accepted authored reference solutions, ten rejected targeted negative controls, malformed-input and replay regression tests.",
-    "Harbor task layouts validated locally; containerized oracle workflow configured for separate-verifier evaluation.",
+    "Twenty-four runnable foundational development tasks and independent Python deterministic graders.",
+    "Twenty-four accepted authored reference solutions, 24 rejected targeted negative controls, and 15 regression test groups.",
+    "A shared synthetic greenhouse environment with two robots, local site memory, network outages, versioned observations, battery and water accounting, and collision-checked discrete action replay.",
   ],
   roadmap: [
-    "Extend the abstract grid and event-replay pilot into richer procedural 2D/3D scenes and controlled sensor observations.",
+    "Extend the greenhouse grid and event replay into procedural 2D/3D scenes, controlled camera/depth observations and richer site-to-site synchronization.",
     "Implement and independently audit the remaining scenario specifications, including structurally distinct evaluation environments.",
     "Compare conventional centralized planning, local-first rule-based planning and model-driven agents under equal observability and resource limits.",
     "Release authorized development material and reproducible evaluation methodology after appropriate review.",

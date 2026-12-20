@@ -32,7 +32,7 @@ export function BenchmarkProjectOverview({ benchmark }: { benchmark: BenchmarkOv
       <header className="mt-8">
         <div className="max-w-3xl">
           <p className="text-sm font-medium text-muted-foreground">Independent research benchmark · private development</p>
-          <h1 className="mt-3 font-heading text-4xl font-semibold tracking-tight sm:text-5xl">
+          <h1 className="mt-3 font-heading text-4xl font-semibold tracking-tight [overflow-wrap:anywhere] sm:text-5xl">
             {benchmark.title}
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{benchmark.summary}</p>

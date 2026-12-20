@@ -121,7 +121,7 @@ export function ProjectGrid({ projects }: { projects: DisplayProject[] }) {
                   </Badge>
                 ))}
               </div>
-              <CardTitle className="font-heading text-xl">{p.title}</CardTitle>
+              <CardTitle className="font-heading text-xl [overflow-wrap:anywhere]">{p.title}</CardTitle>
               <CardDescription className="line-clamp-3">
                 {p.description}
               </CardDescription>
@@ -177,7 +177,8 @@ export function ProjectGrid({ projects }: { projects: DisplayProject[] }) {
                               p.slug === "asra-nfm" ||
                               p.slug === "filingtrace" ||
                               p.slug === "certiscibench" ||
-                              p.slug === "lemmapilotbench"
+                              p.slug === "lemmapilotbench" ||
+                              p.slug === "distributedspatialintelligencebench"
                             ? "Project page"
                             : "Website"}
                     </Link>

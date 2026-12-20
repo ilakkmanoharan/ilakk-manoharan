@@ -7,7 +7,7 @@ status: "Research concept / preprint"
 featured: true
 websiteUrl: "/projects/tomo"
 caseStudyUrl: "https://zenodo.org/records/23873426"
-relatedLinks: '[{"label":"Preprint (Zenodo)","url":"https://zenodo.org/records/23873426"},{"label":"Concept images","url":"https://x.com/ilakkManoharan/status/2117256931920257499"},{"label":"Original vision","url":"https://x.com/ilakkManoharan/status/2116951780634624098"}]'
+relatedLinks: '[{"label":"DistributedSpatialIntelligenceBench","url":"/projects/distributedspatialintelligencebench"},{"label":"Preprint (Zenodo)","url":"https://zenodo.org/records/23873426"},{"label":"Concept images","url":"https://x.com/ilakkManoharan/status/2117256931920257499"},{"label":"Original vision","url":"https://x.com/ilakkManoharan/status/2116951780634624098"}]'
 filterTags: '["AI / ML","Scientific AI","Distributed Systems"]'
 techStack: '["Multi-robot systems","Federated knowledge graphs","Local autonomy","Evidence provenance","Task allocation","Energy accounting"]'
 ---

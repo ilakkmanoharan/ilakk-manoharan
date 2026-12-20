@@ -121,7 +121,7 @@ export function ProjectGrid({ projects }: { projects: DisplayProject[] }) {
                   </Badge>
                 ))}
               </div>
-              <CardTitle className="font-heading text-xl [overflow-wrap:anywhere]">{p.title}</CardTitle>
+              <CardTitle className="font-heading text-xl [overflow-wrap:anywhere]">{p.slug === "distributedspatialintelligencebench" ? <>Distributed<wbr />Spatial<wbr />Intelligence<wbr />Bench</> : p.title}</CardTitle>
               <CardDescription className="line-clamp-3">
                 {p.description}
               </CardDescription>

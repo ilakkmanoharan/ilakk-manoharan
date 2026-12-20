@@ -33,7 +33,7 @@ export function BenchmarkProjectOverview({ benchmark }: { benchmark: BenchmarkOv
         <div className="max-w-3xl">
           <p className="text-sm font-medium text-muted-foreground">Independent research benchmark · private development</p>
           <h1 className="mt-3 font-heading text-4xl font-semibold tracking-tight [overflow-wrap:anywhere] sm:text-5xl">
-            {benchmark.title}
+            {benchmark.title === "DistributedSpatialIntelligenceBench" ? <>Distributed<wbr />Spatial<wbr />Intelligence<wbr />Bench</> : benchmark.title}
           </h1>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{benchmark.summary}</p>
         </div>

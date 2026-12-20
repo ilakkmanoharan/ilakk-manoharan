@@ -175,7 +175,9 @@ export function ProjectGrid({ projects }: { projects: DisplayProject[] }) {
                               p.slug === "casmi26-structure-prediction" ||
                               p.slug === "arc-agi-2-research" ||
                               p.slug === "asra-nfm" ||
-                              p.slug === "filingtrace"
+                              p.slug === "filingtrace" ||
+                              p.slug === "certiscibench" ||
+                              p.slug === "lemmapilotbench"
                             ? "Project page"
                             : "Website"}
                     </Link>
@@ -232,3 +234,4 @@ export function ProjectGrid({ projects }: { projects: DisplayProject[] }) {
     </div>
   );
 }
+

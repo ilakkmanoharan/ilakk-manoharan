@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "project": "rsna-knee-mri-classifier",
+  "competition": "rsna-knee-abnormality-detection",
+  "date": "2026-12-21",
+  "timezone": "America/Chicago",
+  "generatedAt": "2026-12-22T05:47:24.979873Z",
+  "sourceWindow": {
+    "start": "2026-12-21T06:00:00Z",
+    "end": "2026-12-22T05:59:59.999999Z"
+  },
+  "dailySummary": "0 submission(s); 0 scored. Best Not recorded. No scored submissions today \u2014 score movement Not recorded.",
+  "submissions": [],
+  "scoreSummary": {
+    "firstScored": null,
+    "lastScored": null,
+    "bestScore": null,
+    "worstScore": null,
+    "dailyAbsoluteChange": null,
+    "dailyPercentageChange": null,
+    "changeFromPreviousSubmission": null,
+    "changeFromPreviousClose": null,
+    "changeFromPriorBest": null,
+    "newAllTimeBest": false,
+    "submissionCount": 0,
+    "scoredCount": 0,
+    "failedOrPendingCount": 0,
+    "meanScore": null,
+    "medianScore": null,
+    "scoreStdDev": null,
+    "cumulativeBest": 0.534,
+    "consecutiveImprovementCount": null,
+    "daysSincePreviousAllTimeBest": null
+  },
+  "scoreMovementReason": "No scored submissions today \u2014 score movement Not recorded.",
+  "conceptsImplemented": [],
+  "research": [],
+  "hypotheses": [],
+  "experiments": [],
+  "results": {
+    "facts": [
+      "Scored submissions: 0",
+      "Best score today: None",
+      "No scored submissions today \u2014 score movement Not recorded."
+    ],
+    "whatWorked": [
+      "Not recorded"
+    ],
+    "whatDidNotWork": [
+      "Not recorded"
+    ]
+  },
+  "analysis": {
+    "facts": [
+      "No scored submissions today \u2014 score movement Not recorded."
+    ],
+    "interpretations": [
+      "Interpretations are limited to recorded strategies and artifacts; commits are associated temporally unless explicitly linked."
+    ],
+    "limitations": [
+      "Kaggle credentials missing or fetch empty \u2014 used repo Analysis JSON if present."
+    ],
+    "nextSteps": [
+      "Not recorded \u2014 fill research notes template for stronger next-day plans."
+    ]
+  },
+  "githubActivity": {
+    "commits": [],
+    "changedFiles": [],
+    "note": null
+  },
+  "provenance": [
+    {
+      "claim": "submissions",
+      "source": "Kaggle API and/or RSNA Analysis/*_submissions.json"
+    },
+    {
+      "claim": "concepts",
+      "source": "RSNA Research/*_research.json"
+    },
+    {
+      "claim": "hypotheses",
+      "source": "RSNA Hypothesis analysis/*_hypotheses.md"
+    }
+  ],
+  "warnings": [
+    "Kaggle credentials missing or fetch empty \u2014 used repo Analysis JSON if present."
+  ]
+}

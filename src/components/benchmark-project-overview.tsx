@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 
 type Item = { title: string; description: string };
 type Stat = { value: string; label: string };
@@ -20,7 +21,7 @@ export type BenchmarkOverview = {
   related: Related[];
 };
 
-export function BenchmarkProjectOverview({ benchmark }: { benchmark: BenchmarkOverview }) {
+export function BenchmarkProjectOverview({ benchmark, infographics }: { benchmark: BenchmarkOverview; infographics?: ReactNode }) {
   const headingClass = "font-heading text-2xl font-semibold tracking-tight md:text-3xl";
 
   return (
@@ -55,11 +56,19 @@ export function BenchmarkProjectOverview({ benchmark }: { benchmark: BenchmarkOv
       </header>
 
       <nav aria-label="On this page" className="mt-8 flex flex-wrap gap-x-5 gap-y-2 border-y py-4 text-sm text-primary">
+        {infographics ? <a className="hover:underline" href="#infographics">At a glance</a> : null}
         <a className="hover:underline" href="#capabilities">Capabilities</a>
         <a className="hover:underline" href="#verification">Verification workflow</a>
         <a className="hover:underline" href="#metrics">Evaluation metrics</a>
         <a className="hover:underline" href="#status">Development status</a>
       </nav>
+
+      {infographics ? (
+        <section id="infographics" className="mt-12 scroll-mt-24" aria-labelledby="infographics-title">
+          <h2 id="infographics-title" className={headingClass}>Benchmark at a glance</h2>
+          <div className="mt-5 space-y-5">{infographics}</div>
+        </section>
+      ) : null}
 
       <section id="capabilities" className="mt-12 scroll-mt-24" aria-labelledby="capabilities-title">
         <h2 id="capabilities-title" className={headingClass}>What the benchmark measures</h2>

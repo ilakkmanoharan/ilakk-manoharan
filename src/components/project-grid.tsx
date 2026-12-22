@@ -178,7 +178,8 @@ export function ProjectGrid({ projects }: { projects: DisplayProject[] }) {
                               p.slug === "filingtrace" ||
                               p.slug === "certiscibench" ||
                               p.slug === "lemmapilotbench" ||
-                              p.slug === "distributedspatialintelligencebench"
+                              p.slug === "distributedspatialintelligencebench" ||
+                              p.slug === "cryptographybench"
                             ? "Project page"
                             : "Website"}
                     </Link>

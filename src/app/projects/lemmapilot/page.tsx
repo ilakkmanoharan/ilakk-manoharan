@@ -204,7 +204,14 @@ export default async function LemmaPilotPage() {
             <a className="underline underline-offset-4" href="https://github.com/lefttosolve2/open-math-agents/pull/273896">
               Left to Solve #273896 · Strong BSD research for the conductor-32 curve
             </a>
-            {" · Supporting research draft"}
+            {" · Conditional Sha[3] lemmas checked in Lean 4.33.1 · "}
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/lemmalib/blob/research/bsd-level32-sha-three-verified-20261222/research-history/bsd-level32-sha-three-pr-273896/GRAPH.md">
+              Version graph (v1 → v2)
+            </a>
+            {" · "}
+            <a className="underline underline-offset-4" href="https://github.com/ilakkmanoharan/lemmalib/pull/22">
+              LemmaLib PR #22
+            </a>
           </li>
           {leftToSolvePrs.paired.map(({ lemmaPilot, title, leftToSolve, verification }) => (
             <li key={lemmaPilot} id={verification?.anchor} className={verification ? "scroll-mt-24" : undefined}>

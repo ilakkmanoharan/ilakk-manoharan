@@ -102,11 +102,11 @@ function CryptographyInfographics() {
           <p className="font-semibold">Synthetic calibration bank</p>
           <p className="mt-1 text-sm text-muted-foreground">10 mathematical tasks with fixed contracts</p>
         </div>
-        <div aria-hidden="true" className="mx-auto h-5 w-px bg-border" />
-        <div aria-hidden="true" className="mx-auto border-t border-border sm:w-1/2" />
-        <div className="grid gap-3 sm:grid-cols-2 sm:gap-6">
+        <div aria-hidden="true" className="mx-auto hidden h-5 w-px bg-border sm:block" />
+        <div aria-hidden="true" className="mx-auto hidden w-[calc(50%+0.75rem)] border-t border-border sm:block" />
+        <div className="mt-3 grid gap-3 sm:mt-0 sm:grid-cols-2 sm:gap-6">
           <div className="min-w-0">
-            <div aria-hidden="true" className="mx-auto h-5 w-px bg-border" />
+            <div aria-hidden="true" className="mx-auto hidden h-5 w-px bg-border sm:block" />
             <div className="rounded-xl border bg-background p-4">
               <p className="text-xs font-semibold text-primary">Python · all 10 tasks</p>
               <p className="mt-2 font-semibold">JSON artifact</p>
@@ -118,7 +118,7 @@ function CryptographyInfographics() {
             </div>
           </div>
           <div className="min-w-0">
-            <div aria-hidden="true" className="mx-auto h-5 w-px bg-border" />
+            <div aria-hidden="true" className="mx-auto hidden h-5 w-px bg-border sm:block" />
             <div className="rounded-xl border bg-background p-4">
               <p className="text-xs font-semibold text-primary">Lean · 8 arithmetic certificates</p>
               <p className="mt-2 font-semibold">Closed arithmetic claim</p>

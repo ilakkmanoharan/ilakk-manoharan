@@ -47,7 +47,7 @@ const tasks = [
   {
     "id": "P1-07",
     "title": "Exact-commit CI and PostGIS parity",
-    "status": "To do",
+    "status": "Done",
     "acceptance": "Run SQLite and PostGIS fixture contract in CI, review artifacts and parity."
   },
   {
@@ -70,7 +70,7 @@ const tasks = [
   }
 ];
 
-const columns = ["To do", "In progress", "Review"];
+const columns = ["To do", "In progress", "Review", "Done"];
 
 export default function TomoPhaseOnePage() {
   return (
@@ -83,15 +83,15 @@ export default function TomoPhaseOnePage() {
         <p className="mt-4 text-sm font-medium">In progress · Progress snapshot: December 22, 2026</p>
       </div>
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
-        {[["2", "synthetic environments"], ["200", "verified benchmark routes"], ["5", "targeted tests passed locally"]].map(([n,label])=>(
+        {[["2", "synthetic environments"], ["400", "verified CI benchmark routes"], ["83", "test cases passed on PostGIS"]].map(([n,label])=>(
           <div key={label} className="rounded-xl border bg-card p-5"><p className="font-heading text-3xl font-semibold">{n}</p><p className="mt-1 text-sm text-muted-foreground">{label}</p></div>
         ))}
       </div>
       <div className="mt-8"><PhaseOneDemo /></div>
       <section className="mt-12" aria-labelledby="roadmap">
         <h2 id="roadmap" className="font-heading text-3xl font-semibold">Sprint roadmap</h2>
-        <p className="mt-2 text-sm text-muted-foreground">JIRA-style snapshot. Review indicates implemented locally, awaiting exact-commit evidence; this is not a live feed from the private repository.</p>
-        <div className="mt-5 grid gap-4 lg:grid-cols-3">
+        <p className="mt-2 text-sm text-muted-foreground">JIRA-style snapshot. Review indicates implemented and CI verified, pending pull request review. Done indicates acceptance checked. This is not a live feed from the private repository.</p>
+        <div className="mt-5 grid gap-4 lg:grid-cols-4">
           {columns.map(status=>(
             <div key={status} className="rounded-xl border bg-muted/35 p-3">
               <h3 className="flex justify-between px-1 py-2 font-semibold">{status}<span className="text-muted-foreground">{tasks.filter(t=>t.status===status).length}</span></h3>
@@ -109,7 +109,7 @@ export default function TomoPhaseOnePage() {
         <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
           <li>Persist and recover original fixtures in both environments, with correct historical state and duplicate handling.</li>
           <li>Verify a simulated inspection mission and route replanning against an independent oracle.</li>
-          <li>Review reproducible SQLite and PostGIS results, matched baseline performance and limitations.</li>
+          <li>SQLite and PostGIS CI passed with matching traces (200 verified routes per backend); local replay remains faster on these small cold-task fixtures.</li>
           <li>Prepare a separately scoped Phase 2 plan: dataset review, sensor integration, real-network measurement, physics simulation, optional robot and site-specific deployment.</li>
         </ul>
       </section>

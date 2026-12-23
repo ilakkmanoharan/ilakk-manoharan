@@ -1227,7 +1227,7 @@ export default function PhaseOneDemo() {
             <div key={label} className="rounded-xl border p-3"><p className="text-sm font-medium">{label}</p><p className="mt-2 text-xs text-muted-foreground">Independent local replay</p><p className="font-mono">{local}</p><p className="mt-2 text-xs text-muted-foreground">Shared site node</p><p className="font-mono">{shared}</p></div>
           ))}
         </div>
-        <p className="mt-4 text-sm text-muted-foreground">Local SQLite, in-process timing; these small cold-task fixtures favor local wall latency but shared memory reduces modeled payload and client work. No real network, device CPU, battery, physical safety or production performance claim. Warm-cache baseline and PostGIS review remain pending.</p>
+        <p className="mt-4 text-sm text-muted-foreground">Local SQLite, in-process timing; these small cold-task fixtures favor local wall latency but shared memory reduces modeled payload and client work. No real network, device CPU, battery, physical safety or production performance claim. Warm-cache comparison remains pending. Separate CI runs on SQLite and PostgreSQL/PostGIS passed with identical traces.</p>
       </div>
     </section>
   );

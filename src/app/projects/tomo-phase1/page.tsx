@@ -65,12 +65,12 @@ const tasks = [
   {
     "id": "P1-10",
     "title": "Portfolio project page and status board",
-    "status": "In progress",
+    "status": "Done",
     "acceptance": "Add a Top Projects card, task board, synthetic demo replay and measured result disclosure; verify build/deployment."
   }
 ];
 
-const columns = ["To do", "In progress", "Review", "Done"];
+const columns = ["To do", "Review", "Done"];
 
 export default function TomoPhaseOnePage() {
   return (
@@ -91,7 +91,7 @@ export default function TomoPhaseOnePage() {
       <section className="mt-12" aria-labelledby="roadmap">
         <h2 id="roadmap" className="font-heading text-3xl font-semibold">Sprint roadmap</h2>
         <p className="mt-2 text-sm text-muted-foreground">JIRA-style snapshot. Review indicates implemented and CI verified, pending pull request review. Done indicates acceptance checked. This is not a live feed from the private repository.</p>
-        <div className="mt-5 grid gap-4 lg:grid-cols-4">
+        <div className="mt-5 grid gap-4 lg:grid-cols-3">
           {columns.map(status=>(
             <div key={status} className="rounded-xl border bg-muted/35 p-3">
               <h3 className="flex justify-between px-1 py-2 font-semibold">{status}<span className="text-muted-foreground">{tasks.filter(t=>t.status===status).length}</span></h3>

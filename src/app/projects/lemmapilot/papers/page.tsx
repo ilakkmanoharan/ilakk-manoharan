@@ -6,7 +6,7 @@ import { ResearchVenueIndex, researchVenueGroups } from "../research-venue-index
 
 export const metadata: Metadata = {
   title: "Research Papers | LemmaPilot",
-  description: "Ilakkuvaselvi Manoharan’s research papers, public records, and supporting Lean files.",
+  description: "A complete LemmaPilot paper catalog with publication venues and related pull requests.",
 };
 
 const venues = [
@@ -66,61 +66,63 @@ export default function PapersPage() {
         <Link className="underline underline-offset-4" href="/projects/lemmapilot/p-versus-np#publications">P versus NP</Link>
         <Link className="underline underline-offset-4" href="/projects/lemmapilot/beal-conjecture#beal-research">Beal</Link>
       </nav>
+      <p className="mt-5 text-muted-foreground">
+        Browse {papersWithPullRequests.length} papers and technical notes. Each entry links to its public venue and any related pull requests recorded here.
+      </p>
       <nav aria-label="Publication venues" className="mt-5 flex flex-wrap gap-4 text-sm">
+        <a className="underline underline-offset-4" href="#all-papers">All papers</a>
         <a className="underline underline-offset-4" href="#research-venues">Other PR venues</a>
         <Link className="underline underline-offset-4" href="/projects/lemmalib">LemmaLib</Link>
         {unassigned.length > 0 && <a className="underline underline-offset-4" href="#standalone-prs">Standalone PRs</a>}
-        {venues.map(({ name, key }) => <a key={key} className="underline underline-offset-4" href={`#${key}`}>{name}</a>)}
+        {venues.map(({ name, key, url }) => url && <a key={key} className="underline underline-offset-4" href={url}>{name}</a>)}
       </nav>
-      {venues.map(({ name, key, url, match }) => {
-        const entries = papersWithPullRequests.filter((paper) => paper.links.some(({ href }) => match(href)));
-
-        return (
-          <section key={key} id={key} className="mt-10 scroll-mt-24" aria-labelledby={`${key}-heading`}>
-            <h2 id={`${key}-heading`} className="font-heading text-2xl font-semibold">{name}</h2>
-            {url && <a className="mt-2 inline-block text-sm underline underline-offset-4" href={url}>{key === "ccc" ? "CCC bibliography · ilakkmanoharan" : "Author profile"}</a>}
-            <ul className="mt-4 grid gap-4 md:grid-cols-2">
-              {entries.map((paper) => (
-                <li key={paper.title} className="rounded-xl border p-5">
-                  <h3 className="font-semibold">{paper.title}</h3>
-                  <p className="mt-2 text-sm text-muted-foreground">{paper.summary}</p>
-                  <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-                    {paper.links.filter(({ href }) => !paper.prs.some(({ number }) => href === prBase + number)).map(({ label, href }) => (
-                      <a key={href} className="break-all underline underline-offset-4" href={href}>{label}</a>
-                    ))}
-                  </div>
-                  {paper.prs.length > 0 && (
-                    <details className="mt-4 border-t pt-3 text-sm">
-                      <summary className="cursor-pointer font-medium">Left to Solve PRs ({paper.prs.length})</summary>
-                      <ul className="mt-2 space-y-2">
-                        {paper.prs.map(({ number, title, relationship }) => (
-                          <li key={number}>
-                            <a className="underline underline-offset-4" href={prBase + number}>#{number} · {title}</a>
-                            {relationship === "related" && <span className="text-muted-foreground"> · Related research</span>}
-                          </li>
-                        ))}
-                      </ul>
-                    </details>
-                  )}
-                  {paper.venuePrs.length > 0 && (
-                    <details className="mt-4 border-t pt-3 text-sm">
-                      <summary className="cursor-pointer font-medium">Other venue PRs ({paper.venuePrs.length})</summary>
-                      <ul className="mt-2 space-y-2">
-                        {paper.venuePrs.map(({ venue, number, title, href, status }) => (
-                          <li key={href}>
-                            <a className="underline underline-offset-4" href={href}>{venue} #{number} · {title}</a>
-                            <span className="text-muted-foreground"> · {status}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </details>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </section>
-        );
-      })}
+      <section id="all-papers" className="mt-10 scroll-mt-24" aria-labelledby="all-papers-heading">
+        <h2 id="all-papers-heading" className="font-heading text-2xl font-semibold">All papers</h2>
+        <ul className="mt-4 grid gap-4 md:grid-cols-2">
+          {papersWithPullRequests.map((paper) => {
+            const article = paper.links.find(({ href }) => href.startsWith("https://sci-layer.vercel.app/articles/"));
+            return (
+              <li key={paper.title} className="rounded-xl border p-5">
+                <h3 className="font-semibold">
+                  {article ? <a className="underline underline-offset-4" href={article.href}>{paper.title}</a> : paper.title}
+                </h3>
+                {paper.summary && <p className="mt-2 text-sm text-muted-foreground">{paper.summary}</p>}
+                <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+                  {paper.links.filter(({ href }) => !paper.prs.some(({ number }) => href === prBase + number)).map(({ label, href }) => (
+                    <a key={href} className="break-all underline underline-offset-4" href={href}>{label}</a>
+                  ))}
+                </div>
+                {paper.prs.length > 0 && (
+                  <details className="mt-4 border-t pt-3 text-sm">
+                    <summary className="cursor-pointer font-medium">Related Left to Solve PRs ({paper.prs.length})</summary>
+                    <ul className="mt-2 space-y-2">
+                      {paper.prs.map(({ number, title, relationship }) => (
+                        <li key={number}>
+                          <a className="underline underline-offset-4" href={prBase + number}>#{number} · {title}</a>
+                          {relationship === "related" && <span className="text-muted-foreground"> · Related research</span>}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+                {paper.venuePrs.length > 0 && (
+                  <details className="mt-4 border-t pt-3 text-sm">
+                    <summary className="cursor-pointer font-medium">Other venue PRs ({paper.venuePrs.length})</summary>
+                    <ul className="mt-2 space-y-2">
+                      {paper.venuePrs.map(({ venue, number, title, href, status }) => (
+                        <li key={href}>
+                          <a className="underline underline-offset-4" href={href}>{venue} #{number} · {title}</a>
+                          <span className="text-muted-foreground"> · {status}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
       {unassigned.length > 0 && (
         <section id="standalone-prs" className="mt-10 scroll-mt-24" aria-labelledby="standalone-prs-heading">
           <h2 id="standalone-prs-heading" className="font-heading text-2xl font-semibold">Standalone Left to Solve PRs</h2>

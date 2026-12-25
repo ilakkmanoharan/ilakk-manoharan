@@ -1698,5 +1698,325 @@
         "href": "https://ilakk-manoharan.vercel.app/projects/lemmapilot/progress-maps"
       }
     ]
+  },
+  {
+    "title": "Adaptive Scientific Discovery Benchmark (ASDB): A Two-Track Framework for Evaluating Interactive Agents",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/adaptive-scientific-discovery-benchmark-asdb"
+      }
+    ]
+  },
+  {
+    "title": "Agent Context as a Data Layer: Beyond Chat History and RAG",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/agent-context-as-a-data-layer"
+      }
+    ]
+  },
+  {
+    "title": "ARC-AGI-3 Kaggle Gateway Deployment Specification",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/arc-agi-3-kaggle-gateway-deployment-spec"
+      }
+    ]
+  },
+  {
+    "title": "Architectures for Adaptive Scientific Reasoning Under Uncertainty",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/architectures-adaptive-scientific-reasoning-under-uncertainty"
+      }
+    ]
+  },
+  {
+    "title": "ASRA Evaluation Report — ARC-AGI-3 & Phase Benchmarks (v0)",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-arc-agi-3-evaluation-report-v0"
+      }
+    ]
+  },
+  {
+    "title": "ASRA for Decision Biology",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-for-decision-biology"
+      }
+    ]
+  },
+  {
+    "title": "ASRA Integrated Architecture — Nine-Layer Stack Reference",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-integrated-architecture"
+      }
+    ]
+  },
+  {
+    "title": "ASRA-LoRA: Adaptive Scientific Reasoning through LoRA Fine-Tuning",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-lora-adaptive-scientific-reasoning-lora-fine-tuning"
+      }
+    ]
+  },
+  {
+    "title": "ASRA Phase 2 — Original ARC Full-Dataset Evaluation Results",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-phase-2-original-arc-evaluation-results"
+      }
+    ]
+  },
+  {
+    "title": "ASRA Phase 3 — Exploration, Memory, and Navigation (Technical Specification)",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-phase-3-exploration-memory-navigation-spec"
+      }
+    ]
+  },
+  {
+    "title": "Repeated-Run Learning Evaluation for ARC-AGI-3 — Protocol and ASRA Mapping",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-repeated-run-eval-arc-agi-3"
+      }
+    ]
+  },
+  {
+    "title": "ASRA vs Buchanan–Ma: A Mathematical Theory of Memory",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/asra-vs-buchanan-mathematical-theory-of-memory"
+      }
+    ]
+  },
+  {
+    "title": "Atlas-GS: An End-to-End Implementation of Gaussian World Modeling for Embodied Robotics",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/atlas-gs-end-to-end-implementation"
+      }
+    ]
+  },
+  {
+    "title": "Causal Action Semantics: ASRA Phase 4 — From Observed Effects to Intervention Reasoning",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/causal-action-semantics-asra-phase-4"
+      }
+    ]
+  },
+  {
+    "title": "Concepts Used in the ASRA-NFM Implementation",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/concepts-used-in-asra-nfm-implementation"
+      }
+    ]
+  },
+  {
+    "title": "Decision Biology Bridge: ASRA Phase 8 — From Grid Worlds to Perturbation–Response Reasoning",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/decision-biology-bridge-asra-phase-8"
+      }
+    ]
+  },
+  {
+    "title": "Directed Exploration and Episodic Memory: ASRA Phase 3 — From Structure to Navigation",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/directed-exploration-episodic-memory-asra-phase-3"
+      }
+    ]
+  },
+  {
+    "title": "Distributed Spatial Intelligence for TOMO: A local-first architecture for parallel decisions and decoupled memory management",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/distributed-spatial-intelligence-for-tomo"
+      }
+    ]
+  },
+  {
+    "title": "Final Submission and Research Story: ASRA Phase 9 — Integrating Adaptive Scientific Reasoning",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/final-submission-research-story-asra-phase-9"
+      }
+    ]
+  },
+  {
+    "title": "From \"Databricks Meets PyTorch\" to \"Databricks Meets Keras\": AI Platform Evolution with ASRA",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/from-databricks-meets-pytorch-to-keras-ai-platform-evolution"
+      }
+    ]
+  },
+  {
+    "title": "Goal Inference and Hypothesis Ranking: ASRA Phase 5 — From Interventions to Scientific Objectives",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/goal-inference-hypothesis-ranking-asra-phase-5"
+      }
+    ]
+  },
+  {
+    "title": "Intelligence as Representation Discovery: Ontologies, Semantics, and the Foundations of Adaptive Scientific Reasoning",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/intelligence-as-representation"
+      }
+    ]
+  },
+  {
+    "title": "Nature Foundation Models: A Hierarchical Framework for Learning Worlds, Embodiment, and Scientific Intelligence",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/nature-foundation-models-hierarchical-framework"
+      }
+    ]
+  },
+  {
+    "title": "Object-Centric Adaptive Reasoning: ASRA Phase 2 — From Pixel Transitions to Symbolic Structure",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/object-centric-adaptive-reasoning-asra-phase-2"
+      }
+    ]
+  },
+  {
+    "title": "Orbit Wars Phase 4: Applying NFM, ASRA, and Atlas-GS to Multi-Agent RTS Competition",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/orbit-wars-nfm-asra-atlas-phase-4"
+      }
+    ]
+  },
+  {
+    "title": "Planning and Strategy Invention: ASRA Phase 6 — From Goals to Action Sequences",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/planning-strategy-invention-asra-phase-6"
+      }
+    ]
+  },
+  {
+    "title": "Robustness and Generalization: ASRA Phase 7 — From Capability to Reliability",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/robustness-generalization-asra-phase-7"
+      }
+    ]
+  },
+  {
+    "title": "The World as a Vector Database: Mimicking the Design of Nature",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/the-world-as-a-vector-database"
+      }
+    ]
+  },
+  {
+    "title": "Transition-Centric Experience: ASRA Phase 1 — From Unknown Actions to Empirical Reasoning",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-adaptive-reasoning-asra-phase-1"
+      }
+    ]
+  },
+  {
+    "title": "Transition-Centric Memory and Directed Exploration: Beyond Compressive Observation Memory in ASRA",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/transition-centric-memory-and-directed-exploration-asra"
+      }
+    ]
+  },
+  {
+    "title": "Understanding Action Semantics Inference Through State Transitions in ASRA",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/understanding-action-semantics-inference-through-state-transitions-in-asra"
+      }
+    ]
+  },
+  {
+    "title": "The World as a Graph Database for Distributed Robotic Intelligence and Autonomous Optimization",
+    "summary": "",
+    "links": [
+      {
+        "label": "SciLayer article",
+        "href": "https://sci-layer.vercel.app/articles/world-as-graph-database-distributed-robotic-intelligence"
+      }
+    ]
   }
 ]

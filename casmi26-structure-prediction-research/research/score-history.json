@@ -3,7 +3,7 @@
   "project": "casmi26-structure-prediction",
   "competition": "enveda-CASMI26-molecule-id-mass-spectra",
   "timezone": "America/Chicago",
-  "updatedAt": "2026-11-24T05:51:57.201759Z",
+  "updatedAt": "2026-12-28T05:55:43.348006Z",
   "points": [
     {
       "date": "2026-09-15",
@@ -144,12 +144,22 @@
       "description": "best_public_score from agent/state.json",
       "cumulativeBest": 0.143,
       "isAllTimeBest": false
+    },
+    {
+      "date": "2026-12-27",
+      "timestamp": "2026-12-27T17:20:00Z",
+      "submissionRef": "2026-12-27_best",
+      "score": 0.143,
+      "status": "COMPLETE",
+      "description": "best_public_score from agent/state.json",
+      "cumulativeBest": 0.143,
+      "isAllTimeBest": false
     }
   ],
   "bestPublicScore": 0.143,
   "bestScoreDate": "2026-09-15",
   "latestPublicScore": 0.143,
-  "latestScoreDate": "2026-11-23",
-  "totalSubmissions": 14,
-  "experimentDays": 14
+  "latestScoreDate": "2026-12-27",
+  "totalSubmissions": 15,
+  "experimentDays": 15
 }

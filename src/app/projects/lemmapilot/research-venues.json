@@ -1628,10 +1628,14 @@
         "number": 6534,
         "title": "Add finite Collatz parity itineraries and descent certificates roadmap",
         "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534",
-        "status": "Verified live in the Atlas on December 15, 2026 as a proposed roadmap. The automated review approved it and maintainer approval is pending. The six prototype statements elaborate on the pinned toolchain.",
+        "status": "Tau Ceti maintainer David Loeffler closed this roadmap proposal without a merge on December 16, 2026, citing the project’s scope. It appeared in Atlas as an open proposal on December 15 and is absent from the current Atlas. The six prototype statements elaborate on the pinned Lean toolchain.",
         "links": [
           {
-            "label": "Atlas · Finite Collatz parity itineraries and descent certificates",
+            "label": "Maintainer decision · closed December 16",
+            "href": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6534#issuecomment-7764418814"
+          },
+          {
+            "label": "Former Atlas route · open proposal shown December 15",
             "href": "https://taucetiproject.org/atlas/#view=roadmap&id=tauceti%3ATauCetiRoadmap%2FCollatzFiniteItineraries&selected=tauceti%3ATauCetiRoadmap%2FCollatzFiniteItineraries"
           },
           {

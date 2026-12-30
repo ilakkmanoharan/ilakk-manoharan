@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const title = "CareCat — A companion that moves with you";
-const description = "Meet CareCat, a walking AI companion in development for older adults, families and care settings. Designed for everyday conversation, familiar presence and easier connection to loved ones.";
+const description = "Meet CareCat, a walking AI companion in development by Bubbles & Cafe Inc. for older adults, families and care settings. Explore our product vision and the latest verified software development progress.";
 const url = "https://ilakk-manoharan.vercel.app/projects/carecat";
 const paper = "/carecat/CareCat_WhitePaper.pdf";
 
@@ -56,6 +56,7 @@ export default function CareCatPage() {
           <nav aria-label="CareCat" className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <a href="#experience" className="hover:underline">Experience</a>
             <a href="#technology" className="hover:underline">Technology</a>
+            <a href="#progress" className="hover:underline">Progress</a>
             <a href={paper} className="font-semibold hover:underline">White paper</a>
           </nav>
         </div>
@@ -69,7 +70,7 @@ export default function CareCatPage() {
               <Link href="/contact" className="rounded-full bg-[#254d43] px-6 py-3.5 font-semibold text-white transition hover:bg-[#16392f]">Connect with us</Link>
               <a href={paper} className="rounded-full border border-[#54776c] px-6 py-3.5 font-semibold hover:bg-[#e8eee7]">Read the white paper ↗</a>
             </div>
-            <p className="mt-5 text-sm leading-relaxed text-[#52675f]">In development · Four-leg software prototype · Built for companionship, not clinical care.</p>
+            <p className="mt-5 text-sm leading-relaxed text-[#52675f]">In development by Bubbles &amp; Cafe Inc. · CareCat Walk v1.0 engineering candidate · Built for companionship, not clinical care.</p>
           </div>
           <figure className="m-0">
             <div className="overflow-hidden rounded-[2rem] bg-[#e6d1c1] shadow-[0_24px_60px_#34291919]">
@@ -121,14 +122,21 @@ export default function CareCatPage() {
             <h2 className="mt-3 font-heading text-4xl font-semibold tracking-tight sm:text-5xl">Intelligence, close to home.</h2>
             <p className="mt-5 text-lg leading-relaxed text-[#485e57]">CareCat's planned NVIDIA Jetson Orin Nano Super platform is intended to help it perceive its surroundings and respond in real time, bringing AI closer to the user rather than relying on the cloud for every interaction.</p>
             <p className="mt-4 leading-relaxed text-[#485e57]">We plan to evaluate NVIDIA Isaac Sim for robot behavior and perception testing before physical deployment, and JetPack and TensorRT for efficient on-device AI. Safety-critical motion control is designed to remain independent of conversational AI.</p>
-            <p className="mt-4 text-sm text-[#52675f]">NVIDIA technologies are planned integration targets, not a claim of NVIDIA partnership, endorsement, or completed hardware integration.</p>
+            <p className="mt-4 text-sm text-[#52675f]">Host-side deployment preparation is documented. Testing on an actual NVIDIA Jetson board and ROS 2 runtime remains ahead. NVIDIA technologies are planned integration targets, not a claim of NVIDIA partnership or endorsement.</p>
           </div>
-          <div className="rounded-[2rem] bg-[#233d36] p-8 text-[#f9fbf7] sm:p-10">
+          <div id="progress" className="scroll-mt-20 rounded-[2rem] bg-[#233d36] p-8 text-[#f9fbf7] sm:p-10">
+            <p className="mb-3 text-sm font-semibold text-[#b9d8c6]">Development update · December 30, 2026</p>
             <h3 className="font-heading text-3xl font-semibold">From concept to companion.</h3>
-            <p className="mt-4 leading-relaxed text-[#d9e8dd]">CareCat Walk v0.3 has a documented four-leg software prototype, mechanical and electrical designs, and offline walking simulation. The recorded model evaluated 2,401 ideal-ground kinematic samples. That is engineering progress, not evidence of real-world walking or clinical benefit.</p>
-            <div className="mt-7 space-y-5 border-t border-white/25 pt-6">
-              <div><p className="font-semibold">Current stage</p><p className="mt-1 text-sm text-[#d9e8dd]">Design and software validation; physical hardware remains to be assembled and tested.</p></div>
-              <div><p className="font-semibold">Next milestone</p><p className="mt-1 text-sm text-[#d9e8dd]">Jetson-based perception, supervised mobility and usability in controlled environments.</p></div>
+            <p className="mt-4 leading-relaxed text-[#d9e8dd]">CareCat Walk v1.0 has advanced to simulated four-legged walking, turning and stopping, with emulated controls, firmware and a documented physical assembly plan.</p>
+            <dl className="mt-6 grid grid-cols-2 gap-5 border-y border-white/25 py-6 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
+              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">simulated physics steps</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">131,730</dd></div>
+              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">software tests passed</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">51</dd></div>
+              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">simulated movement trials</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">5</dd></div>
+            </dl>
+            <p className="mt-4 text-sm leading-relaxed text-[#d9e8dd]">Seven expected simulation outcomes include five movement trials and two protection checks. These results do not establish real-world mobility or safety.</p>
+            <div className="mt-6 space-y-5">
+              <div><p className="font-semibold">Current stage</p><p className="mt-1 text-sm text-[#d9e8dd]">Engineering candidate. Physical construction and powered operation remain pending; no robot has been manufactured or tested.</p></div>
+              <div><p className="font-semibold">Next milestone</p><p className="mt-1 text-sm text-[#d9e8dd]">Reviewed fabrication and hardware qualification, then Jetson-based perception and supervised indoor testing.</p></div>
               <div><p className="font-semibold">Commercial direction</p><p className="mt-1 text-sm text-[#d9e8dd]">Explore home companion hardware and supervised senior-living pilots, with optional connected services. No commercial availability or confirmed pilots yet.</p></div>
             </div>
           </div>
@@ -136,9 +144,9 @@ export default function CareCatPage() {
 
         <section aria-labelledby="white-paper" className="mb-16 grid items-center gap-8 rounded-[2rem] border border-[#cad8cb] bg-white/80 p-8 sm:p-12 md:grid-cols-[1fr_auto]">
           <div>
-            <p className="text-sm font-semibold text-[#41645e]">CareCat white paper · December 2026</p>
+            <p className="text-sm font-semibold text-[#41645e]">CareCat white paper · Updated December 30, 2026</p>
             <h2 id="white-paper" className="mt-3 font-heading text-3xl font-semibold tracking-tight sm:text-4xl">Companionship in the age of physical AI.</h2>
-            <p className="mt-3 max-w-2xl leading-relaxed text-[#485e57]">The opportunity, product vision, commercial pathway, NVIDIA technology fit, and responsible development approach. Authored by Ilakkuvaselvi (Ilak) Manoharan.</p>
+            <p className="mt-3 max-w-2xl leading-relaxed text-[#485e57]">The opportunity, product vision, commercial pathway, NVIDIA technology fit, and the latest CareCat Walk v1.0 development evidence. Authored by Ilakkuvaselvi (Ilak) Manoharan, founder of Bubbles &amp; Cafe Inc.</p>
           </div>
           <a href={paper} className="inline-flex w-fit rounded-full bg-[#254d43] px-6 py-3.5 font-semibold text-white transition hover:bg-[#16392f]">Download PDF</a>
         </section>
@@ -147,7 +155,9 @@ export default function CareCatPage() {
         <h2 className="font-heading text-4xl font-semibold tracking-tight sm:text-5xl">Let's build better company.</h2>
         <p className="mx-auto mt-4 max-w-xl text-lg leading-relaxed text-[#d8e7dd]">We welcome conversations with care organizations, families, robotics partners and early-stage supporters.</p>
         <Link href="/contact" className="mt-7 inline-flex rounded-full bg-white px-7 py-3.5 font-semibold text-[#254d43] hover:bg-[#e4ede6]">Contact Ilak Manoharan</Link>
+        <p className="mt-5 text-sm text-[#d8e7dd]">CareCat is a product in development by Bubbles &amp; Cafe Inc.</p>
       </section>
     </article>
   );
 }
+

@@ -3,13 +3,13 @@
 
 **Product vision and commercialization white paper | December 2026**  
 Ilakkuvaselvi (Ilak) Manoharan, Founder & Product Engineer  
-Version 1.2 (December 30, 2026 update) • Pre-commercial development • https://ilakk-manoharan.vercel.app/projects/carecat
+Version 1.3 (December 30, 2026 update) • Pre-commercial development • https://ilakk-manoharan.vercel.app/projects/carecat
 
 ### Executive summary
 
 CareCat is an original walking robotic cat being developed to make everyday companionship and communication more accessible. Its intended experience combines a friendly physical presence, natural dialogue, expressive interaction, gentle indoor mobility and hands-free access to loved ones through a paired phone. The initial focus is older adults and households seeking an approachable companion, with supervised senior-living and care environments as a potential second market. CareCat is intended to complement, not replace, human contact.
 
-CareCat Walk v1.1 builds on v1.0 simulated four-leg motion, emulated controls, firmware and assembly preparation. The new engineering study identified actuator reserve and structural changes needed before fabrication. Physical construction, hardware qualification, NVIDIA deployment, customer pilots and clinical evaluation remain future work. The commercial opportunity is to create a useful, consent-driven companion rather than a medical or monitoring device.
+CareCat Walk v1.3 demonstrates repeatable slow four-leg crawling, turning and synthetic obstacle response in selected simulations. Eight final scenarios met their criteria and 74 Python tests passed. The assembly design and actuator diagnostics advanced, while clearance and torque reserve still required redesign at the v1.3 cutoff. Physical construction, hardware qualification, NVIDIA deployment, customer pilots and clinical evaluation remain future work. The commercial opportunity is to create a useful, consent-driven companion rather than a medical or monitoring device.
 
 ### 1. The human opportunity
 
@@ -43,12 +43,13 @@ JetPack and TensorRT are planned for edge inference optimization. NVIDIA Isaac S
 NVIDIA's robotics ecosystem could help CareCat progress from a commissioning candidate toward a physically qualified device. Inception resources, developer training, technical guidance and ecosystem access would be valuable during this transition. The technologies described here are planned integration targets. CareCat is not representing NVIDIA endorsement, membership, or a completed NVIDIA deployment.
 
 ### 5. Development evidence and next milestones
+Earlier CareCat Walk versions established a dynamics model, emulated controls, cross-built firmware and physical assembly planning. Version 1.1 identified actuator and structural redesign needs; v1.2 advanced structural and walking simulation. Version 1.3 improved simulated balance and repeatability [6–8].
 
-CareCat Walk v1.0 advanced to a MuJoCo dynamics model with twelve emulated actuators, simulated navigation and hazard checks, 51 passing Python tests, six native executable suites and five cross-linked Cortex-M4 firmware images [6]. Its position-mode simulations recorded 131,730 physics steps across seven expected outcomes, including two 56-second walk/turn/stop trials, three perturbation trials, a synthetic hazard-cut request and an expected one-degree grade denial. The two nominal trials advanced about 7.2 cm each and ended stationary in simulation. These are not physical gait or safety test results.
+**Verified v1.3 software evidence:** eight final scenarios across two seeds met their criteria: six movement trials and two simulated obstacle cutoffs. All moving trials ended in stationary stand, and at least three paws supported the robot throughout active motion. The final suite recorded 226,460 physics steps. The larger development series included 24 experiments and 600,130 steps, including tuning failures; those numbers overlap and are not physical endurance. A total of 74 Python tests passed (51 legacy, 17 v1.2 and six v1.3), together with native firmware regression and STM32 object compilation.
 
-CareCat Walk v1.1 adds actuator and structural screening, 12 passing new analytical tests, a passing rerun of the 51 inherited tests, and 68 package-consistency checks [7]. Four sensitivity trials ran 105,860 simulation steps; three met the motion criterion (one saturated the provisional torque cap) and one failed. This includes repeats of v1.0 baseline motion; step counts are not combined as endurance. Engineering calculations identify inadequate actuator reserve and a link redesign, not a qualified structure. The four-leg fabrication and bench-test procedures remain unexecuted.
+The first complete neutral assembly layout and read-only actuator diagnostics are documented. At the v1.3 evidence cutoff, mechanical clearance and conservative actuator torque remained unqualified. Simulated motion is a slow crawl, not commercial animal-like walking. No physical robot has been assembled, flashed, calibrated or operated; no actual NVIDIA board, ROS runtime, or customer evaluation has occurred.
 
-Powered release remains blocked. Next: qualify sample actuators and revise the structure, obtain independent engineering review, then verify isolated bench performance and restrained motion before Jetson perception and supervised usability trials. No hardware assembly, flash, calibration, powered movement, NVIDIA or ROS runtime validation has occurred.
+**Path to a prototype:** resolve packaging clearance and actuator reserve, qualify sample actuators through measured isolated-bench tests, independently review fabrication and cutoff designs, and validate restrained movement. Then benchmark Jetson-based perception before supervised human interaction trials. These are staged development goals, not promises of delivery or medical benefit.
 
 ### 6. Responsible development
 
@@ -72,4 +73,6 @@ CareCat is seeking conversations with robotics ecosystem partners, families and 
 6. CareCat Walk v1.0, engineering verification and physical build handbook, December 30, 2026. Repository evidence snapshot: a081d2c.
 7. CareCat Walk v1.1, actuator/load and structural screening, sensitivity trials and prototype validation, December 30, 2026. Repository evidence snapshot: d84cc60. Source evidence is retained in the development audit.
 
-**Status note:** Product concept and software evidence as of December 30, 2026 (CareCat Walk v1.1, commit d84cc60; v1.0 baseline a081d2c). Product renderings are concept illustrations, not photographs of manufactured hardware. All planned capabilities are subject to development and validation.
+8. CareCat Walk v1.3, simulation validation, assembly and firmware diagnostics, December 30, 2026. Evidence snapshot: 70a5583d7f84653d59460c30d81d08940849c57d (internal development records).
+
+**Status note:** Product concept and software evidence at the CareCat Walk v1.3 cutoff, December 30, 2026. Newer engineering revisions are outside this paper’s evidence scope. Product renderings are concept illustrations, not photographs of manufactured hardware. All planned capabilities are subject to development and validation.

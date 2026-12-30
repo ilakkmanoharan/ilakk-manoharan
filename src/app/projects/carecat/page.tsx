@@ -70,7 +70,7 @@ export default function CareCatPage() {
               <Link href="/contact" className="rounded-full bg-[#254d43] px-6 py-3.5 font-semibold text-white transition hover:bg-[#16392f]">Connect with us</Link>
               <a href={paper} className="rounded-full border border-[#54776c] px-6 py-3.5 font-semibold hover:bg-[#e8eee7]">Read the white paper ↗</a>
             </div>
-            <p className="mt-5 text-sm leading-relaxed text-[#52675f]">In development by Bubbles &amp; Cafe Inc. · CareCat Walk v1.1 engineering screening · Built for companionship, not clinical care.</p>
+            <p className="mt-5 text-sm leading-relaxed text-[#52675f]">In development by Bubbles &amp; Cafe Inc. · CareCat Walk v1.3 simulation milestone · Built for companionship, not clinical care.</p>
           </div>
           <figure className="m-0">
             <div className="overflow-hidden rounded-[2rem] bg-[#e6d1c1] shadow-[0_24px_60px_#34291919]">
@@ -125,18 +125,18 @@ export default function CareCatPage() {
             <p className="mt-4 text-sm text-[#52675f]">Host-side deployment preparation is documented. Testing on an actual NVIDIA Jetson board and ROS 2 runtime remains ahead. NVIDIA technologies are planned integration targets, not a claim of NVIDIA partnership or endorsement.</p>
           </div>
           <div id="progress" className="scroll-mt-20 rounded-[2rem] bg-[#233d36] p-8 text-[#f9fbf7] sm:p-10">
-            <p className="mb-3 text-sm font-semibold text-[#b9d8c6]">Development update · December 30, 2026</p>
+            <p className="mb-3 text-sm font-semibold text-[#b9d8c6]">Development snapshot · Walk v1.3 · December 30, 2026</p>
             <h3 className="font-heading text-3xl font-semibold">From concept to companion.</h3>
-            <p className="mt-4 leading-relaxed text-[#d9e8dd]">CareCat Walk v1.1 builds on simulated four-legged walking, turning and stopping. We have now studied the loads and structural requirements for the first physical prototype and documented how it will be fabricated and tested.</p>
+            <p className="mt-4 leading-relaxed text-[#d9e8dd]">CareCat Walk v1.3 demonstrated repeatable slow four-leg movement, turning and obstacle-cutoff responses in selected simulations. The design has advanced toward a physical prototype, with a complete neutral packaging layout and actuator diagnostic preparation.</p>
             <dl className="mt-6 grid grid-cols-2 gap-5 border-y border-white/25 py-6 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
-              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">v1.0 simulated physics steps</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">131,730</dd></div>
-              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">software tests passed (51 + 12)</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">63</dd></div>
-              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">v1.1 simulation trials meeting motion criterion</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">3/4</dd></div>
+              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">v1.3 final-case simulation steps</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">226,460</dd></div>
+              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">Python tests passed (51 + 17 + 6)</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">74</dd></div>
+              <div className="flex flex-col-reverse justify-end"><dt className="mt-1 text-sm text-[#d9e8dd]">final v1.3 simulated scenarios passing</dt><dd className="font-heading text-2xl font-semibold tabular-nums sm:text-3xl">8/8</dd></div>
             </dl>
-            <p className="mt-4 text-sm leading-relaxed text-[#d9e8dd]">The v1.1 sensitivity study ran another 105,860 simulation steps, including repeated baseline runs. Three trials met the motion criterion; one failed, and actuator reserve and structural screening showed redesign is needed. These results do not establish real-world mobility or safety.</p>
+            <p className="mt-4 text-sm leading-relaxed text-[#d9e8dd]">The eight final cases include six movement trials and two synthetic obstacle cutoffs. All moving trials stopped in stationary stand with at least three supporting paws during active motion. The full development series included 24 experiments and 600,130 steps, including earlier tuning failures. These software results do not establish real-world mobility or safety.</p>
             <div className="mt-6 space-y-5">
-              <div><p className="font-semibold">Current stage</p><p className="mt-1 text-sm text-[#d9e8dd]">Engineering candidate. Physical construction and powered operation remain pending; no robot has been manufactured or tested.</p></div>
-              <div><p className="font-semibold">Next milestone</p><p className="mt-1 text-sm text-[#d9e8dd]">Qualify sample actuators and refine the structure, then reviewed fabrication, hardware qualification, Jetson-based perception and supervised indoor testing.</p></div>
+              <div><p className="font-semibold">Current stage</p><p className="mt-1 text-sm text-[#d9e8dd]">v1.3 evidence snapshot. Mechanical clearance and conservative actuator reserve remained open at this milestone. Physical construction and powered operation are still pending; no manufactured robot or customer validation is claimed.</p></div>
+              <div><p className="font-semibold">Next milestone</p><p className="mt-1 text-sm text-[#d9e8dd]">Resolve design clearance and actuator reserve, qualify samples and independent safety controls, then pursue reviewed fabrication, Jetson-based perception and supervised indoor testing.</p></div>
               <div><p className="font-semibold">Commercial direction</p><p className="mt-1 text-sm text-[#d9e8dd]">Explore home companion hardware and supervised senior-living pilots, with optional connected services. No commercial availability or confirmed pilots yet.</p></div>
             </div>
           </div>
@@ -144,9 +144,9 @@ export default function CareCatPage() {
 
         <section aria-labelledby="white-paper" className="mb-16 grid items-center gap-8 rounded-[2rem] border border-[#cad8cb] bg-white/80 p-8 sm:p-12 md:grid-cols-[1fr_auto]">
           <div>
-            <p className="text-sm font-semibold text-[#41645e]">CareCat white paper · Updated December 30, 2026</p>
+            <p className="text-sm font-semibold text-[#41645e]">CareCat white paper · Version 1.3 · December 30, 2026</p>
             <h2 id="white-paper" className="mt-3 font-heading text-3xl font-semibold tracking-tight sm:text-4xl">Companionship in the age of physical AI.</h2>
-            <p className="mt-3 max-w-2xl leading-relaxed text-[#485e57]">The opportunity, product vision, commercial pathway, NVIDIA technology fit, and the latest CareCat Walk v1.1 development evidence. Authored by Ilakkuvaselvi (Ilak) Manoharan, founder of Bubbles &amp; Cafe Inc.</p>
+            <p className="mt-3 max-w-2xl leading-relaxed text-[#485e57]">The opportunity, product vision, commercial pathway, NVIDIA technology fit, and the latest CareCat Walk v1.3 development evidence. Authored by Ilakkuvaselvi (Ilak) Manoharan, founder of Bubbles &amp; Cafe Inc.</p>
           </div>
           <a href={paper} className="inline-flex w-fit rounded-full bg-[#254d43] px-6 py-3.5 font-semibold text-white transition hover:bg-[#16392f]">Download PDF</a>
         </section>

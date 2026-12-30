@@ -3,13 +3,13 @@
 
 **Product vision and commercialization white paper | December 2026**  
 Ilakkuvaselvi (Ilak) Manoharan, Founder & Product Engineer  
-Version 1.1 (December 30, 2026 update) • Pre-commercial development • https://ilakk-manoharan.vercel.app/projects/carecat
+Version 1.2 (December 30, 2026 update) • Pre-commercial development • https://ilakk-manoharan.vercel.app/projects/carecat
 
 ### Executive summary
 
 CareCat is an original walking robotic cat being developed to make everyday companionship and communication more accessible. Its intended experience combines a friendly physical presence, natural dialogue, expressive interaction, gentle indoor mobility and hands-free access to loved ones through a paired phone. The initial focus is older adults and households seeking an approachable companion, with supervised senior-living and care environments as a potential second market. CareCat is intended to complement, not replace, human contact.
 
-CareCat Walk v1.0 is a physical commissioning candidate. Software-in-the-loop four-leg dynamics, emulated actuator control, cross-built STM32 firmware, a Jetson deployment dry run and a physical assembly handbook are documented. Physical construction, hardware qualification, NVIDIA deployment, customer pilots and clinical evaluation remain future work. The commercial opportunity is to create a useful, consent-driven companion rather than a medical or monitoring device.
+CareCat Walk v1.1 builds on v1.0 simulated four-leg motion, emulated controls, firmware and assembly preparation. The new engineering study identified actuator reserve and structural changes needed before fabrication. Physical construction, hardware qualification, NVIDIA deployment, customer pilots and clinical evaluation remain future work. The commercial opportunity is to create a useful, consent-driven companion rather than a medical or monitoring device.
 
 ### 1. The human opportunity
 
@@ -46,7 +46,9 @@ NVIDIA's robotics ecosystem could help CareCat progress from a commissioning can
 
 CareCat Walk v1.0 advanced to a MuJoCo dynamics model with twelve emulated actuators, simulated navigation and hazard checks, 51 passing Python tests, six native executable suites and five cross-linked Cortex-M4 firmware images [6]. Its position-mode simulations recorded 131,730 physics steps across seven expected outcomes, including two 56-second walk/turn/stop trials, three perturbation trials, a synthetic hazard-cut request and an expected one-degree grade denial. The two nominal trials advanced about 7.2 cm each and ended stationary in simulation. These are not physical gait or safety test results.
 
-The physical assembly handbook defines staged procurement, wiring, reviewed fabrication, calibration and commissioning records [6]. The physical evidence audit reports 33 unresolved checks and denies powered release. Next: qualified engineering review, unpowered assembly and isolated bench qualification; then measured cutoff, calibration and restrained four-legged motion; then Jetson perception, controlled indoor trials and permissioned calls; then supervised usability research. No actual assembly, hardware flashing, calibration, powered movement, Jetson or ROS runtime validation has occurred.
+CareCat Walk v1.1 adds actuator and structural screening, 12 passing new analytical tests, a passing rerun of the 51 inherited tests, and 68 package-consistency checks [7]. Four sensitivity trials ran 105,860 simulation steps; three met the motion criterion (one saturated the provisional torque cap) and one failed. This includes repeats of v1.0 baseline motion; step counts are not combined as endurance. Engineering calculations identify inadequate actuator reserve and a link redesign, not a qualified structure. The four-leg fabrication and bench-test procedures remain unexecuted.
+
+Powered release remains blocked. Next: qualify sample actuators and revise the structure, obtain independent engineering review, then verify isolated bench performance and restrained motion before Jetson perception and supervised usability trials. No hardware assembly, flash, calibration, powered movement, NVIDIA or ROS runtime validation has occurred.
 
 ### 6. Responsible development
 
@@ -67,6 +69,7 @@ CareCat is seeking conversations with robotics ecosystem partners, families and 
 3. NVIDIA, Jetson Orin Nano Developer Kit User Guide: https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/index.html
 4. NVIDIA, Isaac AI Robot Development Platform: https://developer.nvidia.com/isaac
 5. NVIDIA, Inception Program: https://www.nvidia.com/en-us/startups/
-6. CareCat Walk v1.0, engineering verification and physical build handbook, December 30, 2026. Repository evidence snapshot: a081d2c. See the application packet development evidence audit for the source records.
+6. CareCat Walk v1.0, engineering verification and physical build handbook, December 30, 2026. Repository evidence snapshot: a081d2c.
+7. CareCat Walk v1.1, actuator/load and structural screening, sensitivity trials and prototype validation, December 30, 2026. Repository evidence snapshot: d84cc60. Source evidence is retained in the development audit.
 
-**Status note:** Product concept and software evidence as of December 30, 2026 (CareCat Walk v1.0, commit a081d2c). Product renderings are concept illustrations, not photographs of manufactured hardware. All planned capabilities are subject to development and validation.
+**Status note:** Product concept and software evidence as of December 30, 2026 (CareCat Walk v1.1, commit d84cc60; v1.0 baseline a081d2c). Product renderings are concept illustrations, not photographs of manufactured hardware. All planned capabilities are subject to development and validation.

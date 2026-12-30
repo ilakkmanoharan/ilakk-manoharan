@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import fs from "node:fs";
 import Link from "next/link";
+import Image from "next/image";
 import path from "node:path";
 import { OpenSourceContributions } from "@/components/open-source-contributions";
 import { ProjectGrid } from "@/components/project-grid";
@@ -56,12 +57,31 @@ export default async function ProjectsPage() {
         </p>
         <section className="mt-10" aria-labelledby="top-projects">
           <h2 id="top-projects" className="font-heading text-2xl font-semibold tracking-tight">Top Projects</h2>
-          <Link href="/projects/tomo-phase1" className="mt-4 block rounded-xl border bg-card p-5 transition-colors hover:border-foreground/40 md:p-6">
-            <p className="text-sm font-medium text-muted-foreground">TOMO · In progress</p>
-            <h3 className="mt-2 font-heading text-2xl font-semibold">Phase 1 — Spatial Intelligence Validation</h3>
-            <p className="mt-2 max-w-3xl text-sm text-muted-foreground">Shared site memory for representative construction and agriculture environments, simulated robot inspection, measured benchmarks and a sprint roadmap.</p>
-            <p className="mt-4 text-sm font-medium">Explore the demo, results and task board →</p>
-          </Link>
+          <div className="mt-4 grid gap-4 md:grid-cols-3">
+            <Link href="/projects/carecat" className="group block overflow-hidden rounded-xl border bg-card transition-colors hover:border-primary/50">
+              <div className="relative aspect-[3/2] overflow-hidden bg-[#ead9cb]">
+                <Image src="/carecat/carecat-walk-concept.jpg" alt="CareCat four-legged companion robot design concept" fill sizes="(min-width: 768px) 33vw, 90vw" className="object-cover transition-transform group-hover:scale-[1.03]" />
+              </div>
+              <div className="p-5">
+                <p className="text-sm font-medium text-muted-foreground">Physical AI · Prototype development</p>
+                <h3 className="mt-2 font-heading text-2xl font-semibold">CareCat</h3>
+                <p className="mt-2 text-sm text-muted-foreground">A walking AI companion designed to bring everyday conversation, comfort, and connection closer to older adults and their families.</p>
+                <p className="mt-4 text-sm font-medium text-primary">Discover CareCat →</p>
+              </div>
+            </Link>
+            <Link href="/projects/lemmapilot" className="flex flex-col rounded-xl border bg-card p-5 transition-colors hover:border-primary/50 md:p-6">
+              <p className="text-sm font-medium text-muted-foreground">Scientific AI · Active research</p>
+              <h3 className="mt-2 font-heading text-2xl font-semibold">LemmaPilot</h3>
+              <p className="mt-3 text-sm text-muted-foreground">AI-assisted mathematical research, proof search, and reusable lemmas verified with Lean. Explore the research, evidence, and papers.</p>
+              <p className="mt-auto pt-6 text-sm font-medium text-primary">Explore LemmaPilot →</p>
+            </Link>
+            <Link href="/projects/tomo-phase1" className="flex flex-col rounded-xl border bg-card p-5 transition-colors hover:border-primary/50 md:p-6">
+              <p className="text-sm font-medium text-muted-foreground">TOMO · In progress</p>
+              <h3 className="mt-2 font-heading text-2xl font-semibold">Phase 1 — Spatial Intelligence Validation</h3>
+              <p className="mt-3 text-sm text-muted-foreground">Shared site memory for representative construction and agriculture environments, simulated robot inspection, measured benchmarks and a sprint roadmap.</p>
+              <p className="mt-auto pt-6 text-sm font-medium text-primary">Explore the demo and results →</p>
+            </Link>
+          </div>
         </section>
         <div className="mt-10">
           <ProjectGrid projects={projects} />
@@ -72,3 +92,4 @@ export default async function ProjectsPage() {
     </>
   );
 }
+
